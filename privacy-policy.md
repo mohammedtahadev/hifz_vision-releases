@@ -1,6 +1,6 @@
 # hifz_vision Privacy Policy
 
-**Effective date:** 21 October 2026
+**Effective date:** 26 October 2026
 
 hifz_vision is a free Quran reading, listening and memorisation app for Android, made to work well with screen readers. This policy explains what information the app uses, why, and the choices you have.
 
@@ -12,7 +12,7 @@ Contact: **hifzvision@gmail.com**
 - If you **sign in with Google**, your profile, bookmarks and last reading and listening place are saved online, so you can get them back on a new phone.
 - We do **not** sell your information, show ads or use advertising trackers.
 - You can **delete your account and online data** at any time from inside the app.
-- **Hifzy**, the in-app helper, answers from the app's own guide without internet. When you are online, the question you type is sent to our server so Hifzy can answer it in its own words, and the question is kept for 30 days (see below).
+- **Hifzy**, the in-app helper, answers from the app's own guide without internet. When you are online, your question, typed or spoken, is sent to our server with a short description of where you are in the app, so Hifzy can answer in its own words and do what you ask in the app. The question is kept for 30 days, and a problem you report through Hifzy for 90 days (see below).
 - **Prayer times** use the city you type, or your approximate location if you choose "Use my location". Your location is used only to work out prayer times and is not saved online.
 
 ## Information saved online when you sign in with Google
@@ -46,7 +46,8 @@ Each time the app opens with internet, it tells our server (server.swarupbaral.i
 - your phone's Android ID, a number Android gives each app on each phone, which stays the same if the app is reinstalled;
 - the phone's maker and model, its Android version, and the app version;
 - the country from your profile, or your phone's region, and your phone's language;
-- your Google account's email address, only if you signed in to the app.
+- your Google account's email address, only if you signed in to the app;
+- the random number your copy of the app uses with Hifzy (see "Hifzy, the in-app helper"), so the team can give this phone, or your account, more Hifzy questions each day.
 
 We use this to count how many people use the app and on which phones and versions, and to stop the app on a phone that misuses it: the team can block a phone, and the app then stops working on it. The server answers only whether the phone is blocked. Only the hifz_vision team can see this information, in an admin app protected by a name and PIN for each team member.
 
@@ -61,11 +62,23 @@ Hifzy answers questions about using the app. Without internet, it answers on you
 When you are online, Hifzy first asks our server (server.swarupbaral.in), so it can answer in its own words. For that, the app sends:
 
 - the question you typed, and your last few questions and answers to Hifzy, so a follow-up question makes sense;
-- a random number made once for your copy of the app, used only to limit how many questions can be asked each day. It is not linked to your name, your Google account or your phone.
+- where you are in the app, so that "this ayah" or "pause it" makes sense: where you last read, what is playing and with which reciter, your reader and translation settings, how many bookmarks and Memorize items you have and how many are due for revision, the app's colours, your prayer times city, and the short notes Hifzy keeps about you (below);
+- whether the question was spoken in a voice conversation, which has its own daily number;
+- a random number made once for your copy of the app, used to count how many questions it asks each day. The team's admin app links it to your phone's record, so a phone, or everyone signed in with one Google account, can be given more questions. Our Hifzy server itself does not know your phone or your email address: to apply an account's number it keeps only a scrambled form of the account (a hash) that cannot be turned back into the address.
 
 Our server passes the question to Claude, an AI model made by Anthropic, to write the answer, and sends the answer back to your phone. Anthropic processes it as our service provider under its commercial terms, which do not allow it to use the question to train its models. Anthropic's privacy policy: https://www.anthropic.com/legal/privacy
 
-Our server keeps each question for 30 days, so the team can see what people ask and make the app and Hifzy's answers better: the question, when it was asked, its language, and the random number above. It does not keep the answers, and it never keeps your IP address with a question. It also keeps daily counts of questions (per random number and per IP address, to stop misuse) and the size of each answer, to track the cost. Questions older than 30 days are deleted. Please do not type personal information into Hifzy.
+Our server keeps each question for 30 days, so the team can see what people ask and make the app and Hifzy's answers better: the question, when it was asked, its language, and the random number above. It does not keep the answers or the description of where you were in the app, and it never keeps your IP address with a question. When Hifzy does something in the app for you, the conversation is held in the server's memory for up to ten minutes, then forgotten. The server also keeps daily counts of questions (per random number, per voice conversation and per IP address, to stop misuse) and the size of each answer, to track the cost. Questions older than 30 days are deleted. Please do not tell Hifzy personal information.
+
+**Doing things in the app.** When you ask Hifzy to open a surah, play a recitation, add a bookmark or change a setting, the app itself does it on your phone. Before changing a setting or removing something, it asks you.
+
+**Voice conversations.** "Speak your question" and "Start voice conversation" use your phone's own speech recognition (on most phones, Google's) to turn what you say into text; that service handles the sound under its own terms, and the app does not record or keep your voice. The text is then sent like a typed question. Hifzy's answers are spoken by your phone's own text-to-speech voice, on your phone.
+
+**What Hifzy remembers.** When you tell Hifzy something lasting, like the part of the Quran you are memorizing, it keeps a short note on your phone, and sends the notes with each question so it can use them. The notes are not stored on our server. Ask Hifzy what it remembers, or to forget it, at any time. It never keeps anything about health, money, family or passwords.
+
+**Problems you report.** When you ask Hifzy to send a problem to the team, and say yes, the app sends your description, a one-line summary, the description of where you were in the app (as above), the app version, your phone's maker, model and Android version, and the random number above. The team sees it in the admin app. Reports are deleted after 90 days.
+
+**Revision reminders.** If you ask for a daily revision reminder, it is set and shown on your phone only; nothing is sent.
 
 ## Prayer times and your location
 
@@ -80,7 +93,7 @@ Recite and check listens to you recite through the microphone, only while you ha
 ## Other services the app connects to
 
 - **Quran recitation audio** is streamed from cdn.islamic.network, everyayah.com and cdn.mp3quran.net, depending on the reciter. As with any website, these services receive your device's IP address when audio is played.
-- **Quran translations** are downloaded once from Al Quran Cloud (api.alquran.cloud) when you choose one.
+- **Quran translations** are downloaded once from Tanzil (tanzil.net) when you choose one; translations chosen in earlier versions came from Al Quran Cloud (api.alquran.cloud).
 - **App updates** and the Recite and check model are downloaded from GitHub (github.com and raw.githubusercontent.com), which likewise receives your device's IP address.
 
 These requests do not include your profile, bookmarks or Memorize list.
@@ -93,6 +106,7 @@ We keep your online information for as long as your account exists. When you del
 
 - **Use the app without signing in.** Your profile, bookmarks and Memorize list are then never saved online; only the phone details described under "Your phone and the app" are.
 - **Use Hifzy offline.** With no internet, Hifzy's answers come from your phone and nothing is sent.
+- **Type instead of speaking** to Hifzy, if you prefer your voice not to go through your phone's speech recognition.
 - **Type your city** for prayer times instead of sharing your location.
 - **Sign out** at any time in You → Profile → Account. What was already saved online stays there until you delete it.
 - **Delete your account and online data** in You → Profile → Account → Delete my account and online data.

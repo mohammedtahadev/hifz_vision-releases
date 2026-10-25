@@ -1,0 +1,2531 @@
+# Hifz Vision help guide.
+#
+# Read by the Help screen (offline) and by the online helper on the server, as its knowledge.
+# Format: see HelpGuide.kt. Languages: en = English, hi = Hindi, rhi = Roman Hindi/Urdu,
+# ur = Urdu. Button names stay in English, as the app shows them.
+#
+# Synonyms: every word on the right means the left word. Spelling variants of Roman Hindi
+# are folded automatically (kaise / kese / kaisay), so list only real alternatives.
+
+@synonyms
+repeat = repeat, repeats, repeating, repet, repeet, rpt, loop, again and again, dohrana, doharana, dohrao, dohraye, dohraen, dohrai, baar baar, bar bar, phir se, takrar, दोहराना, दोहराएं, दोहराऊं, दोहराओ, दोहराए, बार बार, फिर से, دہرانا, دہرائیں, دہراؤں, بار بار, تکرار, پھر سے
+ayah = ayah, ayat, ayahs, ayaat, aayat, aayaat, aya, aaya, verse, verses, आयत, आयतें, आयात, آیت, آیات, آیتیں
+surah = surah, surahs, sura, surat, soorah, soora, suraah, chapter, सूरह, सूरा, सूरत, सूरतें, سورہ, سورت, سورتیں, سورة
+para = para, paras, parah, sipara, siparah, sipaara, juz, juzz, juzu, पारा, पारे, सिपारा, जुज़, جز, پارہ, پارے, سپارہ, سیپارہ
+ruku = ruku, rukus, rukoo, rukooh, रुकू, रुकु, رکوع
+reciter = reciter, reciters, qari, qaari, qaris, kari, qariyon, sheikh, shaikh, voice, awaz, aawaz, tilawat karne wale, क़ारी, कारी, आवाज़, आवाज, शेख़, قاری, قراء, آواز, شیخ
+change = change, changing, badalna, badlo, badle, badlu, badal, badlna, switch, tabdeel, दूसरा, बदलना, बदलें, बदलो, बदलूं, बदल, تبدیل, بدلنا, بدلیں, بدلوں, بدل
+listen = listen, listening, play, playing, hear, sunna, suno, sune, sunu, sunen, sunao, sunai, tilawat, recitation, audio, sound, सुनना, सुनें, सुनो, सुनूं, तिलावत, ऑडियो, سننا, سنیں, سنو, سنوں, تلاوت, آڈیو
+read = read, reading, padhna, padhe, padho, padhu, padhen, parhna, parhe, parho, parhun, पढ़ना, पढ़ें, पढ़ो, पढ़ूं, पढ़ने, پڑھنا, پڑھیں, پڑھو, پڑھوں, پڑھنے
+quran = quran, koran, quraan, quran sharif, quran majeed, कुरान, क़ुरआन, क़ुरान, कुरआन, قرآن, قران
+download = download, downloads, downloading, dawnload, donload, downlod, डाउनलोड, ڈاؤن لوڈ, ڈاؤنلوڈ, ڈانلوڈ
+offline = offline, without internet, bina internet, bina net, no internet, net nahi, internet nahi, without net, ऑफलाइन, ऑफ़लाइन, बिना इंटरनेट, बिना नेट, आफलाइन, آف لائن, بغیر انٹرنیٹ, بغیر نیٹ
+delete = delete, deleting, remove, removing, hatana, hatao, hataye, hatau, mitana, mitao, erase, clear, हटाना, हटाओ, हटाएं, हटाऊं, डिलीट, मिटाना, ڈیلیٹ, ہٹانا, ہٹائیں, ہٹاؤں, حذف, مٹانا
+cancel = cancel, cancelling, rokna, roko, stop download, कैंसल, रद्द, کینسل, منسوخ
+speed = speed, fast, faster, slow, slower, slowly, tez, dheere, dhire, dheema, aahista, ahista, raftar, रफ़्तार, रफ्तार, स्पीड, तेज़, तेज, धीरे, धीमा, آہستہ, تیز, رفتار, سپیڈ, اسپیڈ
+translation = translation, translations, translate, tarjuma, tarjama, tarjumah, meaning, meanings, matlab, mani, language, languages, bhasha, zaban, zuban, english, urdu, hindi, अनुवाद, तर्जुमा, मतलब, भाषा, ज़बान, इंग्लिश, उर्दू, हिंदी, ترجمہ, معنی, مطلب, زبان, انگریزی, اردو, ہندی
+arabic = arabic, arbi, arabi, original, asli, अरबी, असली, عربی, اصل
+bookmark = bookmark, bookmarks, bookmarked, nishan, nishani, nishaan, निशान, बुकमार्क, بک مارک, بُک مارک, نشان, نشانی
+memorize = memorize, memorise, memorizing, memorising, memorization, memorisation, hifz, hifaz, hifzh, hafiz, yaad, yad, learn by heart, ratna, याद, हिफ़्ज़, हिफ्ज, हिफ़ज़, हाफ़िज़, रटना, حفظ, یاد, حافظ, رٹنا
+practice = practice, practise, practicing, practising, practice tab, mashq, revise, revision, dohraai, अभ्यास, प्रैक्टिस, मश्क़, रिवीजन, مشق, پریکٹس, دہرائی
+prayer = prayer, prayers, namaz, namaaz, namaj, salah, salat, salaat, salaah, नमाज़, नमाज, सलात, نماز, صلاة, صلوۃ
+time = time, times, timing, timings, waqt, vakt, auqat, samay, टाइम, वक़्त, वक्त, समय, औक़ात, وقت, اوقات, ٹائم
+city = city, shahar, sheher, shehar, town, place, शहर, जगह, شہر, جگہ
+location = location, gps, current location, lokeshan, lokesan, मेरी जगह, लोकेशन, لوکیشن, مقام
+sleep = sleep timer, sleep, sona, neend, auto stop, stop after, band ho jaye, नींद, सोना, स्लीप, نیند, سونا, سلیپ
+font = font, text size, size, letters, akshar, huroof, zoom, bigger, smaller, bada, chota, फॉन्ट, अक्षर, साइज़, बड़ा, छोटा, فونٹ, سائز, حروف, بڑا, چھوٹا
+page = page, pages, panna, safha, safa, पन्ना, पेज, सफ़्हा, صفحہ, صفحے, پیج
+next = next, agla, agli, agle, aage, आगे, अगला, अगली, अगले, اگلا, اگلی, اگلے, آگے
+previous = previous, pichla, pichli, pichle, peeche, piche, back, पिछला, पिछली, पीछे, پچھلا, پچھلی, پیچھے
+dark = dark mode, night mode, dark, black, kala, raat, theme, डार्क, नाइट, काला, ڈارک, نائٹ, کالا
+account = account, login, log in, signin, sign in, google, gmail, khata, अकाउंट, लॉगिन, साइन इन, गूगल, اکاؤنٹ, لاگ ان, سائن ان, گوگل
+update = update, updates, new version, naya version, latest, अपडेट, नया वर्जन, اپڈیٹ, اپ ڈیٹ, نیا ورژن
+mistake = mistake, mistakes, galti, ghalti, galtiyan, galat, ghalat, error, errors, wrong, गलती, ग़लती, गलतियां, गलत, غلطی, غلطیاں, غلط
+recite = recite, reciting, recitation check, mic, microphone, bolkar, bol kar, zabani, sunana, test, check, माइक, ज़बानी, सुनाना, टेस्ट, चेक, مائیک, زبانی, سنانا, ٹیسٹ, چیک
+hijri = hijri, islamic date, chand, moon, tareekh, tarikh, date, islami tareekh, हिजरी, तारीख़, तारीख, चांद, इस्लामी, ہجری, تاریخ, چاند, اسلامی
+background = background, screen off, screen band, lock screen, phone lock, locked, minimize, notification, बैकग्राउंड, स्क्रीन बंद, लॉक, نوٹیفکیشن, لاک, بیک گراؤنڈ
+quality = quality, data, data saver, mb, kharcha, internet use, क्वालिटी, डेटा, کوالٹی, ڈیٹا
+sync = sync, backup, new phone, naya phone, transfer, restore, सिंक, बैकअप, नया फोन, بیک اپ, نیا فون
+help = help, hifzy, hifzi, madad, sahayta, guide, tutorial, मदद, सहायता, गाइड, مدد, رہنمائی
+hello = salam, salaam, assalamualaikum, assalamu alaikum, asalamualaikum, aoa, hi, hello, hey, namaste, adab, सलाम, अस्सलामु अलैकुम, नमस्ते, السلام علیکم, سلام, آداب
+thanks = thanks, thank you, thankyou, thanku, thx, shukriya, shukria, jazakallah, jazak allah, jazakallahu khair, dhanyavad, शुक्रिया, धन्यवाद, जज़ाकल्लाह, شکریہ, جزاک اللہ
+pause = pause, gap, break, wait, vakfa, waqfa, thehrav, ठहराव, वक़्फ़ा, रुकावट, وقفہ, ٹھہراؤ
+stop = stop, band, bandh, roko, ruko, khatam, बंद, रोको, ख़त्म, بند, روکیں, ختم
+count = how many times, how often, kitni baar, kitne baar, kitni dafa, number of times, कितनी बार, कितनी दफ़ा, کتنی بار, کتنی دفعہ
+search = search, find, dhundna, dhundo, khojna, talash, ढूंढना, ढूंढो, खोजना, तलाश, سرچ, ڈھونڈنا, تلاش
+seconds = seconds, second, sec, secs, 10 seconds, das second, सेकंड, سیکنڈ
+skip = skip, jump, forward, rewind, aage karna, peeche karna, fast forward, आगे करना, पीछे करना, چھوڑنا, آگے کرنا, پیچھے کرنا
+go = go to, jump to, seedha, direct, jana, jaun, पर जाना, सीधे, جانا, سیدھا
+slider = slider, sliders, bar, सलाइडर, स्लाइडर, سلائیڈر
+method = method, calculation, hanafi, shafi, fiqh, maslak, तरीक़ा, हनफ़ी, शाफ़ई, حنفی, شافعی, طریقہ
+asr = asr, asar, असर, अस्र, عصر
+fajr = fajr, fajar, फ़ज्र, फजर, فجر
+adhan = adhan, azan, azaan, athan, alarm, reminder, alert, अज़ान, अलार्म, اذان, الارم
+profile = profile, name, bio, gender, country, mulk, desh, प्रोफ़ाइल, नाम, देश, پروفائل, نام, ملک
+settings = settings, setting, options, setings, सेटिंग, सेटिंग्स, سیٹنگ, سیٹنگز, ترتیبات
+free = free, paisa, paise, price, cost, paid, muft, फ्री, पैसा, मुफ़्त, مفت, پیسے, قیمت
+talkback = talkback, talk back, screen reader, blind, nabina, andha, visually impaired, accessibility, टॉकबैक, स्क्रीन रीडर, नाबीना, ٹاک بیک, نابینا, سکرین ریڈر
+feedback = feedback, suggestion, complain, complaint, shikayat, contact, email, mail, फीडबैक, सुझाव, शिकायत, ईमेल, فیڈ بیک, شکایت, ای میل, تجویز
+space = space, free space, free up space, make space, storage, memory, jagah khatam, gb, जगह, स्टोरेज, میموری, اسٹوریج
+continue = continue, resume, last place, wahi se, jahan chhoda, jaha choda, left off, जारी, वहीं से, जहां छोड़ा, جاری, وہیں سے, جہاں چھوڑا
+whole = whole, full, poora, pura, complete, sara, saara, entire, पूरा, पूरी, सारा, پورا, پوری, سارا, مکمل
+problem = problem, not working, nahi chal raha, nahi chalta, issue, bug, kharab, dikkat, pareshani, प्रॉब्लम, दिक्कत, नहीं चल रहा, ख़राब, مسئلہ, نہیں چل رہا, خراب
+
+# ============================================================================================
+# Small talk (no section: not listed under "All help topics")
+# ============================================================================================
+
+@topic hello
+title.en = Hello
+title.hi = सलाम
+title.rhi = Salam
+title.ur = سلام
+q = salam
+q = assalamualaikum
+q = hi
+q = hello
+q = hey there
+q = aoa
+q = namaste
+q = who are you
+q = what is hifzy
+q = hi hifzy
+q = tum kaun ho
+q = aap kaun hain
+q = आप कौन हैं
+q = آپ کون ہیں
+q = अस्सलामु अलैकुम
+q = السلام علیکم
+a.en = Wa alaikum assalam! I'm Hifzy, the Hifz Vision helper. Ask me how to do anything in the app: reading, listening, repeating an ayah, downloads, memorizing, prayer times and more. For example: "how do I repeat an ayah?"
+a.hi = व अलैकुम अस्सलाम! मैं Hifzy हूँ, Hifz Vision का मददगार। ऐप में कुछ भी कैसे करें, मुझसे पूछिए: पढ़ना, सुनना, आयत दोहराना, डाउनलोड, याद करना, नमाज़ के वक़्त वगैरह। जैसे: "आयत बार बार कैसे सुनें?"
+a.rhi = Wa alaikum assalam! Main Hifzy hoon, Hifz Vision ka madadgar. App mein kuch bhi kaise karein, mujhse poochiye: padhna, sunna, ayat repeat karna, download, yaad karna, namaz ke waqt wagairah. Jaise: "ayat baar baar kaise sunu?"
+a.ur = وعلیکم السلام! میں Hifzy ہوں، Hifz Vision کا مددگار۔ ایپ میں کچھ بھی کیسے کریں، مجھ سے پوچھیے: پڑھنا، سننا، آیت دہرانا، ڈاؤن لوڈ، یاد کرنا، نماز کے اوقات وغیرہ۔ جیسے: "آیت بار بار کیسے سنوں؟"
+related = about_app, all_tabs, help_how
+
+@topic thanks
+title.en = You're welcome
+title.hi = शुक्रिया
+title.rhi = Shukriya
+title.ur = شکریہ
+q = thanks
+q = thank you
+q = jazakallah khair
+q = shukriya
+q = bahut shukriya
+q = धन्यवाद
+q = شکریہ
+a.en = Wa iyyakum! I'm glad it helped. Ask me anything else about the app whenever you like.
+a.hi = व इय्याकुम! ख़ुशी हुई कि काम आया। ऐप के बारे में कुछ और पूछना हो तो कभी भी पूछिए।
+a.rhi = Wa iyyakum! Khushi hui ki kaam aaya. App ke baare mein kuch aur poochna ho to kabhi bhi poochiye.
+a.ur = وایاکم! خوشی ہوئی کہ کام آیا۔ ایپ کے بارے میں کچھ اور پوچھنا ہو تو کبھی بھی پوچھیے۔
+
+# ============================================================================================
+# Getting started
+# ============================================================================================
+
+@topic help_how
+section = Getting started | शुरुआत | Shuruaat | شروعات
+title.en = How to ask Hifzy
+title.hi = Hifzy से कैसे पूछें
+title.rhi = Hifzy se kaise poochein
+title.ur = Hifzy سے کیسے پوچھیں
+q = how does this help work
+q = how to use help
+q = what can I ask
+q = help kaise use kare
+q = kya pooch sakte hai
+q = मदद कैसे काम करती है
+q = میں کیا پوچھ سکتا ہوں
+q = can I talk to hifzy
+q = hifzy ko bol ke pooch sakte hai
+a.en = Type your question in the box at the top and press "Ask", or press "Speak your question" and say it. You can ask in English, Hindi, Roman Hindi or Urdu, and the answer comes in the same language.
+| • With internet, I can also do things for you, like opening a surah or playing a recitation. Ask "What can you do?" to hear more.
+| • "Start voice conversation" lets you talk with me without touching the screen: I answer aloud and listen again.
+| • Without internet, I answer from this guide. Short questions work best then, like "repeat ayah" or "change reciter". "See all help topics" lists everything I can explain.
+a.hi = ऊपर वाले बॉक्स में अपना सवाल लिखिए और "Ask" दबाइए, या "Speak your question" दबाकर बोलिए। आप अंग्रेज़ी, हिंदी, रोमन हिंदी या उर्दू में पूछ सकते हैं, जवाब उसी ज़बान में आएगा।
+| • इंटरनेट हो तो मैं आपके लिए काम भी कर सकता हूँ, जैसे सूरह खोलना या तिलावत चलाना। ज़्यादा जानने के लिए पूछिए "तुम क्या कर सकते हो?"
+| • "Start voice conversation" से आप स्क्रीन छुए बिना मुझसे बात कर सकते हैं: मैं जवाब बोलता हूँ और फिर सुनता हूँ।
+| • बिना इंटरनेट के मैं इसी गाइड से जवाब देता हूँ। तब छोटे सवाल सबसे अच्छे चलते हैं, जैसे "आयत दोहराना" या "क़ारी बदलना"। "See all help topics" में सारे विषय हैं।
+a.rhi = Upar wale box mein apna sawal likhiye aur "Ask" dabaiye, ya "Speak your question" dabakar boliye. Aap English, Hindi, Roman Hindi ya Urdu mein pooch sakte hain, jawab usi zaban mein aayega.
+| • Internet ho to main aapke liye kaam bhi kar sakta hoon, jaise surah kholna ya tilawat chalana. Zyada jaanne ke liye poochiye "tum kya kar sakte ho?"
+| • "Start voice conversation" se aap screen chhuye bina mujhse baat kar sakte hain: main jawab bolta hoon aur phir sunta hoon.
+| • Bina internet ke main isi guide se jawab deta hoon. Tab chhote sawal sabse achhe chalte hain, jaise "ayat repeat" ya "qari badlo". "See all help topics" mein saare topics hain.
+a.ur = اوپر والے خانے میں اپنا سوال لکھیے اور "Ask" دبائیے، یا "Speak your question" دبا کر بولیے۔ آپ انگریزی، ہندی، رومن ہندی یا اردو میں پوچھ سکتے ہیں، جواب اسی زبان میں آئے گا۔
+| • انٹرنیٹ ہو تو میں آپ کے لیے کام بھی کر سکتا ہوں، جیسے سورہ کھولنا یا تلاوت چلانا۔ زیادہ جاننے کے لیے پوچھیے "تم کیا کر سکتے ہو؟"
+| • "Start voice conversation" سے آپ اسکرین چھوئے بغیر مجھ سے بات کر سکتے ہیں: میں جواب بولتا ہوں اور پھر سنتا ہوں۔
+| • بغیر انٹرنیٹ کے میں اسی گائیڈ سے جواب دیتا ہوں۔ تب چھوٹے سوال سب سے اچھے چلتے ہیں، جیسے "آیت دہرانا" یا "قاری بدلنا"۔ "See all help topics" میں سارے موضوعات ہیں۔
+related = hifzy_actions, voice_conversation, about_app
+
+@topic hifzy_actions
+section = Getting started | शुरुआत | Shuruaat | شروعات
+title.en = What Hifzy can do for you
+title.hi = Hifzy आपके लिए क्या कर सकता है
+title.rhi = Hifzy aapke liye kya kar sakta hai
+title.ur = Hifzy آپ کے لیے کیا کر سکتا ہے
+q = what can you do
+q = can hifzy open a surah for me
+q = hifzy can play for me
+q = tum kya kar sakte ho
+q = mere liye surah khol do
+q = तुम क्या कर सकते हो
+q = تم کیا کر سکتے ہو
+a.en = With internet, ask me to do it and I do it in the app:
+| • Reading: "Open Surah Yasin at ayah 10", "Go to page 50", "Show the Urdu translation by Junagarhi", "Make the text bigger".
+| • Listening: "Play Surah Mulk from ayah 5, each ayah three times, by Sudais", "Pause", "Next ayah", "Stop after 20 minutes".
+| • Bookmarks and Memorize: "Bookmark this ayah", "Add Ayat al-Kursi to Memorize", "What is on my Memorize list?"
+| • Revision: "What should I revise today?", "Test me on Surah Mulk".
+| • Settings: "Download Surah Kahf", "Turn on dark mode", "Set prayer times to Hyderabad, India".
+| Opening and playing happen straight away. Before I change a setting or remove something, I ask you first.
+| I don't explain the meaning of ayat or give religious rulings; for the meaning, I can show you a translation.
+a.hi = इंटरनेट हो तो मुझसे कहिए और मैं ऐप में कर देता हूँ:
+| • पढ़ना: "सूरह यासीन आयत 10 पर खोलो", "पेज 50 पर जाओ", "जूनागढ़ी का उर्दू तर्जुमा दिखाओ", "अक्षर बड़े करो"।
+| • सुनना: "सूरह मुल्क आयत 5 से चलाओ, हर आयत तीन बार, सुदैस की आवाज़ में", "रोको", "अगली आयत", "20 मिनट बाद बंद कर दो"।
+| • बुकमार्क और Memorize: "इस आयत पर बुकमार्क लगाओ", "आयतुल कुर्सी Memorize में जोड़ो", "मेरी Memorize लिस्ट में क्या है?"
+| • दौर: "आज क्या दोहराना है?", "सूरह मुल्क पर मेरा टेस्ट लो"।
+| • सेटिंग: "सूरह कहफ़ डाउनलोड करो", "डार्क मोड चालू करो", "नमाज़ के वक़्त हैदराबाद, भारत के रखो"।
+| खोलना और चलाना फ़ौरन होता है। कोई सेटिंग बदलने या कुछ हटाने से पहले मैं आपसे पूछता हूँ।
+| मैं आयतों का मतलब या दीनी मसले नहीं बताता; मतलब के लिए तर्जुमा दिखा सकता हूँ।
+a.rhi = Internet ho to mujhse kahiye aur main app mein kar deta hoon:
+| • Padhna: "Surah Yasin ayat 10 par kholo", "page 50 par jao", "Junagarhi ka Urdu tarjuma dikhao", "akshar bade karo".
+| • Sunna: "Surah Mulk ayat 5 se chalao, har ayat teen baar, Sudais ki awaz mein", "roko", "agli ayat", "20 minute baad band kar do".
+| • Bookmark aur Memorize: "is ayat par bookmark lagao", "Ayatul Kursi Memorize mein jodo", "meri Memorize list mein kya hai?"
+| • Daur: "aaj kya dohrana hai?", "Surah Mulk par mera test lo".
+| • Settings: "Surah Kahf download karo", "dark mode chalu karo", "namaz ke waqt Hyderabad, India ke rakho".
+| Kholna aur chalana foran hota hai. Koi setting badalne ya kuch hatane se pehle main aapse poochta hoon.
+| Main ayaton ka matlab ya deeni masle nahi batata; matlab ke liye tarjuma dikha sakta hoon.
+a.ur = انٹرنیٹ ہو تو مجھ سے کہیے اور میں ایپ میں کر دیتا ہوں:
+| • پڑھنا: "سورہ یٰسین آیت 10 پر کھولو"، "صفحہ 50 پر جاؤ"، "جوناگڑھی کا اردو ترجمہ دکھاؤ"، "حروف بڑے کرو"۔
+| • سننا: "سورہ ملک آیت 5 سے چلاؤ، ہر آیت تین بار، سدیس کی آواز میں"، "روکو"، "اگلی آیت"، "20 منٹ بعد بند کر دو"۔
+| • بک مارک اور Memorize: "اس آیت پر بک مارک لگاؤ"، "آیت الکرسی Memorize میں جوڑو"، "میری Memorize فہرست میں کیا ہے؟"
+| • دور: "آج کیا دہرانا ہے؟"، "سورہ ملک پر میرا ٹیسٹ لو"۔
+| • سیٹنگ: "سورہ کہف ڈاؤن لوڈ کرو"، "ڈارک موڈ چالو کرو"، "نماز کے اوقات حیدرآباد، انڈیا کے رکھو"۔
+| کھولنا اور چلانا فوراً ہوتا ہے۔ کوئی سیٹنگ بدلنے یا کچھ ہٹانے سے پہلے میں آپ سے پوچھتا ہوں۔
+| میں آیتوں کا مطلب یا دینی مسائل نہیں بتاتا؛ مطلب کے لیے ترجمہ دکھا سکتا ہوں۔
+related = help_how, voice_conversation, hifz_coach
+
+@topic voice_conversation
+section = Getting started | शुरुआत | Shuruaat | شروعات
+title.en = Talk with Hifzy: voice conversation
+title.hi = Hifzy से बात करना: वॉइस बातचीत
+title.rhi = Hifzy se baat karna: voice conversation
+title.ur = Hifzy سے بات کرنا: وائس گفتگو
+q = start voice conversation
+q = talk to hifzy without typing
+q = hifzy voice is not good
+q = hifzy se bol ke baat
+q = awaz se baat kaise kare
+q = आवाज़ से बात कैसे करें
+q = آواز سے بات کیسے کریں
+a.en = Press "Start voice conversation" on the Hifzy screen. Ask your question aloud; I answer aloud, then listen again, so you don't need to touch the screen.
+| • When I ask "yes or no", say "yes" or "haan", or "no" or "nahi".
+| • To finish, say "stop" or "bas", or press "End voice conversation". It also ends if you say nothing twice.
+| • Each phone has a daily number of voice questions (15 unless the team gives you more). After that you can still type to me, and talk again tomorrow.
+| • My voice is your phone's own text-to-speech voice. For the most natural voice, install "Speech Services by Google" from the Play Store and download its Hindi, Urdu and English voices; it is free. Then in the phone's Settings, Accessibility, Text-to-speech output, choose it as the engine.
+| • The microphone is needed; the phone's own speech recognition writes down what you say.
+a.hi = Hifzy स्क्रीन पर "Start voice conversation" दबाइए। सवाल बोलकर पूछिए; मैं जवाब बोलता हूँ और फिर सुनता हूँ, स्क्रीन छूने की ज़रूरत नहीं।
+| • जब मैं "हाँ या ना" पूछूँ, तो "हाँ" या "yes", या "नहीं" या "no" कहिए।
+| • ख़त्म करने के लिए "बस" या "stop" कहिए, या "End voice conversation" दबाइए। दो बार कुछ न बोलें तो भी ख़त्म हो जाती है।
+| • हर फ़ोन के लिए रोज़ के कुछ वॉइस सवाल होते हैं (15, जब तक टीम ज़्यादा न दे)। उसके बाद भी आप लिखकर पूछ सकते हैं, और कल फिर बात कर सकते हैं।
+| • मेरी आवाज़ आपके फ़ोन की अपनी text-to-speech आवाज़ है। सबसे क़ुदरती आवाज़ के लिए Play Store से "Speech Services by Google" इंस्टॉल कीजिए और उसकी हिंदी, उर्दू और अंग्रेज़ी आवाज़ें डाउनलोड कीजिए; ये मुफ़्त है। फिर फ़ोन की Settings, Accessibility, Text-to-speech output में उसे इंजन चुनिए।
+| • माइक्रोफ़ोन चाहिए; फ़ोन की अपनी speech recognition आपकी बात लिखती है।
+a.rhi = Hifzy screen par "Start voice conversation" dabaiye. Sawal bolkar poochiye; main jawab bolta hoon aur phir sunta hoon, screen chhoone ki zaroorat nahi.
+| • Jab main "haan ya na" poochoon, to "haan" ya "yes", ya "nahi" ya "no" kahiye.
+| • Khatam karne ke liye "bas" ya "stop" kahiye, ya "End voice conversation" dabaiye. Do baar kuch na bolein to bhi khatam ho jaati hai.
+| • Har phone ke liye roz ke kuch voice sawal hote hain (15, jab tak team zyada na de). Uske baad bhi aap likhkar pooch sakte hain, aur kal phir baat kar sakte hain.
+| • Meri awaz aapke phone ki apni text-to-speech awaz hai. Sabse natural awaz ke liye Play Store se "Speech Services by Google" install kijiye aur uski Hindi, Urdu aur English awazein download kijiye; ye free hai. Phir phone ki Settings, Accessibility, Text-to-speech output mein use engine chuniye.
+| • Microphone chahiye; phone ki apni speech recognition aapki baat likhti hai.
+a.ur = Hifzy اسکرین پر "Start voice conversation" دبائیے۔ سوال بول کر پوچھیے؛ میں جواب بولتا ہوں اور پھر سنتا ہوں، اسکرین چھونے کی ضرورت نہیں۔
+| • جب میں "ہاں یا نہیں" پوچھوں تو "ہاں" یا "yes"، یا "نہیں" یا "no" کہیے۔
+| • ختم کرنے کے لیے "بس" یا "stop" کہیے، یا "End voice conversation" دبائیے۔ دو بار کچھ نہ بولیں تو بھی ختم ہو جاتی ہے۔
+| • ہر فون کے لیے روزانہ کچھ وائس سوال ہوتے ہیں (15، جب تک ٹیم زیادہ نہ دے)۔ اس کے بعد بھی آپ لکھ کر پوچھ سکتے ہیں، اور کل پھر بات کر سکتے ہیں۔
+| • میری آواز آپ کے فون کی اپنی text-to-speech آواز ہے۔ سب سے قدرتی آواز کے لیے Play Store سے "Speech Services by Google" انسٹال کیجیے اور اس کی اردو، ہندی اور انگریزی آوازیں ڈاؤن لوڈ کیجیے؛ یہ مفت ہے۔ پھر فون کی Settings، Accessibility، Text-to-speech output میں اسے انجن چنیے۔
+| • مائیکروفون چاہیے؛ فون کی اپنی speech recognition آپ کی بات لکھتی ہے۔
+related = help_how, hifzy_actions, talkback
+
+@topic hifzy_remember
+section = Getting started | शुरुआत | Shuruaat | شروعات
+title.en = What Hifzy remembers about you
+title.hi = Hifzy आपके बारे में क्या याद रखता है
+title.rhi = Hifzy aapke baare mein kya yaad rakhta hai
+title.ur = Hifzy آپ کے بارے میں کیا یاد رکھتا ہے
+q = what do you remember about me
+q = forget what you know about me
+q = remember my goal
+q = mere baare mein kya yaad hai
+q = ye yaad rakhna
+q = मेरे बारे में क्या याद है
+q = میرے بارے میں کیا یاد ہے
+a.en = When you tell me something lasting, like "I'm memorizing Juz 30" or "I like Sudais slowly", I keep a short note and use it in later answers.
+| • Ask "What do you remember about me?" to hear the notes.
+| • Say "Forget that I like Sudais", or "Forget everything", to remove them. I ask you first.
+| • The notes are kept on your phone only. They are sent with each question so I can use them, and are not stored on the server.
+| • I never keep anything about health, money, family or passwords.
+a.hi = जब आप कोई पक्की बात बताते हैं, जैसे "मैं पारा 30 याद कर रहा हूँ" या "मुझे सुदैस धीरे पसंद है", तो मैं एक छोटा नोट रखता हूँ और आगे के जवाबों में काम लेता हूँ।
+| • नोट सुनने के लिए पूछिए "मेरे बारे में क्या याद है?"
+| • हटाने के लिए कहिए "भूल जाओ कि मुझे सुदैस पसंद है", या "सब भूल जाओ"। मैं पहले आपसे पूछता हूँ।
+| • नोट सिर्फ़ आपके फ़ोन में रहते हैं। हर सवाल के साथ भेजे जाते हैं ताकि मैं उन्हें काम ले सकूँ, सर्वर पर रखे नहीं जाते।
+| • सेहत, पैसा, घरवाले या पासवर्ड के बारे में मैं कभी कुछ नहीं रखता।
+a.rhi = Jab aap koi pakki baat batate hain, jaise "main para 30 yaad kar raha hoon" ya "mujhe Sudais dheere pasand hai", to main ek chhota note rakhta hoon aur aage ke jawabon mein kaam leta hoon.
+| • Note sunne ke liye poochiye "mere baare mein kya yaad hai?"
+| • Hatane ke liye kahiye "bhool jao ki mujhe Sudais pasand hai", ya "sab bhool jao". Main pehle aapse poochta hoon.
+| • Note sirf aapke phone mein rehte hain. Har sawal ke saath bheje jaate hain taaki main unhe kaam le sakoon, server par rakhe nahi jaate.
+| • Sehat, paisa, gharwale ya password ke baare mein main kabhi kuch nahi rakhta.
+a.ur = جب آپ کوئی پکی بات بتاتے ہیں، جیسے "میں پارہ 30 یاد کر رہا ہوں" یا "مجھے سدیس آہستہ پسند ہے"، تو میں ایک چھوٹا نوٹ رکھتا ہوں اور آگے کے جوابوں میں کام لیتا ہوں۔
+| • نوٹ سننے کے لیے پوچھیے "میرے بارے میں کیا یاد ہے؟"
+| • ہٹانے کے لیے کہیے "بھول جاؤ کہ مجھے سدیس پسند ہے"، یا "سب بھول جاؤ"۔ میں پہلے آپ سے پوچھتا ہوں۔
+| • نوٹ صرف آپ کے فون میں رہتے ہیں۔ ہر سوال کے ساتھ بھیجے جاتے ہیں تاکہ میں انہیں کام لے سکوں، سرور پر نہیں رکھے جاتے۔
+| • صحت، پیسہ، گھر والے یا پاس ورڈ کے بارے میں میں کبھی کچھ نہیں رکھتا۔
+related = hifzy_actions, hifz_coach
+
+@topic report_problem
+section = Getting started | शुरुआत | Shuruaat | شروعات
+title.en = Report a problem
+title.hi = कोई ख़राबी बताना
+title.rhi = Koi kharabi batana
+title.ur = کوئی خرابی بتانا
+q = report a problem
+q = something is not working
+q = the app is not working properly
+q = problem report kaise bheje
+q = app kharab chal raha hai
+q = ख़राबी कैसे बताएं
+q = خرابی کیسے بتائیں
+a.en = Tell Hifzy what went wrong, in your own words, for example "The player stops when I lock the phone". Hifzy asks you before sending, then sends it to the team with what the app was doing, so we can find the cause. Nothing personal is sent.
+| You can also email us: in You, Settings, choose "Send feedback or a suggestion", or write to hifzvision@gmail.com.
+| New features are tested with your help, so every report helps.
+a.hi = Hifzy को अपने लफ़्ज़ों में बताइए कि क्या ख़राब हुआ, जैसे "फ़ोन लॉक करने पर प्लेयर रुक जाता है"। Hifzy भेजने से पहले आपसे पूछता है, फिर टीम को भेजता है, साथ में यह भी कि ऐप उस वक़्त क्या कर रहा था, ताकि हम वजह ढूँढ सकें। कोई निजी बात नहीं भेजी जाती।
+| आप हमें ईमेल भी कर सकते हैं: You, Settings में "Send feedback or a suggestion" चुनिए, या hifzvision@gmail.com पर लिखिए।
+| नई चीज़ें आपकी मदद से टेस्ट होती हैं, इसलिए हर रिपोर्ट काम आती है।
+a.rhi = Hifzy ko apne lafzon mein bataiye ki kya kharab hua, jaise "phone lock karne par player ruk jaata hai". Hifzy bhejne se pehle aapse poochta hai, phir team ko bhejta hai, saath mein ye bhi ki app us waqt kya kar raha tha, taaki hum wajah dhoondh sakein. Koi personal baat nahi bheji jaati.
+| Aap hume email bhi kar sakte hain: You, Settings mein "Send feedback or a suggestion" chuniye, ya hifzvision@gmail.com par likhiye.
+| Nayi cheezein aapki madad se test hoti hain, isliye har report kaam aati hai.
+a.ur = Hifzy کو اپنے لفظوں میں بتائیے کہ کیا خراب ہوا، جیسے "فون لاک کرنے پر پلیئر رک جاتا ہے"۔ Hifzy بھیجنے سے پہلے آپ سے پوچھتا ہے، پھر ٹیم کو بھیجتا ہے، ساتھ میں یہ بھی کہ ایپ اس وقت کیا کر رہی تھی، تاکہ ہم وجہ ڈھونڈ سکیں۔ کوئی ذاتی بات نہیں بھیجی جاتی۔
+| آپ ہمیں ای میل بھی کر سکتے ہیں: You، Settings میں "Send feedback or a suggestion" چنیے، یا hifzvision@gmail.com پر لکھیے۔
+| نئی چیزیں آپ کی مدد سے ٹیسٹ ہوتی ہیں، اس لیے ہر رپورٹ کام آتی ہے۔
+related = feedback, hifzy_actions
+
+@topic about_app
+section = Getting started | शुरुआत | Shuruaat | شروعات
+title.en = What Hifz Vision can do
+title.hi = Hifz Vision क्या-क्या कर सकता है
+title.rhi = Hifz Vision kya kya kar sakta hai
+title.ur = Hifz Vision کیا کیا کر سکتا ہے
+q = what is this app
+q = what can this app do
+q = features of the app
+q = what is hifz vision
+q = ye app kya hai
+q = is app mein kya kya hai
+q = app ke features
+q = यह ऐप क्या है
+q = इस ऐप में क्या क्या है
+q = یہ ایپ کیا ہے
+q = اس ایپ میں کیا کیا ہے
+a.en = Hifz Vision is a calm place to read, listen to and memorize the Quran, made to work well with TalkBack. You can:
+| • Read the whole Quran in Arabic, or in a translation (English, Urdu, Hindi and many more).
+| • Listen to any surah or para from 21 reciters, with repeat, speed and a sleep timer.
+| • Repeat an ayah, a ruku or a whole surah as many times as you like, to memorize it.
+| • Download recitations to listen without internet.
+| • Keep your own list of ayat and rukus to practise, in the "Memorize" tab.
+| • Test yourself with "Recite and check": recite from memory and the phone tells you your mistakes.
+| • See prayer times for your city.
+| • Bookmark ayat and save everything online with Google sign-in.
+a.hi = Hifz Vision क़ुरआन पढ़ने, सुनने और याद करने की एक सुकून वाली जगह है, जो TalkBack के साथ अच्छे से चलती है। आप यह कर सकते हैं:
+| • पूरा क़ुरआन अरबी में, या तर्जुमे में पढ़ें (अंग्रेज़ी, उर्दू, हिंदी और कई ज़बानें)।
+| • कोई भी सूरह या पारा 21 क़ारियों की आवाज़ में सुनें, दोहराने, रफ़्तार और स्लीप टाइमर के साथ।
+| • याद करने के लिए आयत, रुकू या पूरी सूरह जितनी बार चाहें दोहराएं।
+| • तिलावत डाउनलोड करके बिना इंटरनेट सुनें।
+| • "Memorize" टैब में अपनी आयतें और रुकू की लिस्ट रखें।
+| • "Recite and check" से अपना इम्तिहान लें: ज़बानी पढ़िए, फ़ोन ग़लतियां बताएगा।
+| • अपने शहर के नमाज़ के वक़्त देखें।
+| • आयतों पर बुकमार्क लगाएं और Google से साइन इन करके सब कुछ ऑनलाइन महफ़ूज़ रखें।
+a.rhi = Hifz Vision Quran padhne, sunne aur yaad karne ki ek sukoon wali jagah hai, jo TalkBack ke saath achhe se chalti hai. Aap ye kar sakte hain:
+| • Poora Quran Arabic mein, ya tarjume mein padhein (English, Urdu, Hindi aur kai zabanein).
+| • Koi bhi surah ya para 21 qariyon ki awaz mein sunein, repeat, speed aur sleep timer ke saath.
+| • Yaad karne ke liye ayat, ruku ya poori surah jitni baar chahein repeat karein.
+| • Tilawat download karke bina internet sunein.
+| • "Memorize" tab mein apni ayaton aur rukuon ki list rakhein.
+| • "Recite and check" se apna test lein: zabani padhiye, phone galtiyan batayega.
+| • Apne shehar ke namaz ke waqt dekhein.
+| • Ayaton par bookmark lagayein aur Google se sign in karke sab kuch online safe rakhein.
+a.ur = Hifz Vision قرآن پڑھنے، سننے اور یاد کرنے کی ایک پرسکون جگہ ہے، جو TalkBack کے ساتھ اچھی طرح چلتی ہے۔ آپ یہ کر سکتے ہیں:
+| • پورا قرآن عربی میں، یا ترجمے میں پڑھیں (انگریزی، اردو، ہندی اور کئی زبانیں)۔
+| • کوئی بھی سورہ یا پارہ 21 قاریوں کی آواز میں سنیں، دہرانے، رفتار اور سلیپ ٹائمر کے ساتھ۔
+| • یاد کرنے کے لیے آیت، رکوع یا پوری سورہ جتنی بار چاہیں دہرائیں۔
+| • تلاوت ڈاؤن لوڈ کر کے بغیر انٹرنیٹ سنیں۔
+| • "Memorize" ٹیب میں اپنی آیات اور رکوع کی فہرست رکھیں۔
+| • "Recite and check" سے اپنا امتحان لیں: زبانی پڑھیے، فون غلطیاں بتائے گا۔
+| • اپنے شہر کے نماز کے اوقات دیکھیں۔
+| • آیات پر بک مارک لگائیں اور Google سے سائن ان کر کے سب کچھ آن لائن محفوظ رکھیں۔
+related = all_tabs, help_how, offline_what
+
+@topic all_tabs
+section = Getting started | शुरुआत | Shuruaat | شروعات
+title.en = The five tabs at the bottom
+title.hi = नीचे के पांच टैब
+title.rhi = Neeche ke paanch tabs
+title.ur = نیچے کے پانچ ٹیب
+q = what are the tabs
+q = where is everything
+q = how do I move around the app
+q = navigation menu
+q = bottom tabs
+q = home read listen practice you
+q = tabs kya hai
+q = kaha kya milega
+q = app mein kaise ghume
+q = टैब क्या हैं
+q = कहाँ क्या मिलेगा
+q = ٹیب کیا ہیں
+q = کہاں کیا ملے گا
+a.en = At the bottom of the screen there are five tabs:
+| • "Home": today's Hijri and normal date, Continue reading or listening, the Ayah of the day, and the buttons for Prayer times and Help.
+| • "Read": open any surah or para to read.
+| • "Listen": play any surah or para.
+| • "Memorize": your own list of ayat and rukus to memorize, and "Recite and check".
+| • "You": your profile and Google account, and "Settings".
+| Bookmarks are in the "Read" tab, and Prayer times are on "Home".
+a.hi = स्क्रीन के नीचे पांच टैब हैं:
+| • "Home": आज की हिजरी और आम तारीख़, पढ़ना या सुनना जारी रखना, आज की आयत, और Prayer times और Help के बटन।
+| • "Read": कोई भी सूरह या पारा पढ़ने के लिए।
+| • "Listen": कोई भी सूरह या पारा सुनने के लिए।
+| • "Memorize": याद करने वाली आयतों और रुकू की आपकी लिस्ट, और "Recite and check"।
+| • "You": आपकी प्रोफ़ाइल, Google अकाउंट, और "Settings"।
+| बुकमार्क "Read" टैब में हैं, और नमाज़ के वक़्त "Home" पर।
+a.rhi = Screen ke neeche paanch tabs hain:
+| • "Home": aaj ki Hijri aur aam tareekh, padhna ya sunna jaari rakhna, aaj ki ayat, aur Prayer times aur Help ke button.
+| • "Read": koi bhi surah ya para padhne ke liye.
+| • "Listen": koi bhi surah ya para sunne ke liye.
+| • "Memorize": yaad karne wali ayaton aur rukuon ki aapki list, aur "Recite and check".
+| • "You": aapki profile, Google account, aur "Settings".
+| Bookmarks "Read" tab mein hain, aur namaz ke waqt "Home" par.
+a.ur = اسکرین کے نیچے پانچ ٹیب ہیں:
+| • "Home": آج کی ہجری اور عام تاریخ، پڑھنا یا سننا جاری رکھنا، آج کی آیت، اور Prayer times اور Help کے بٹن۔
+| • "Read": کوئی بھی سورہ یا پارہ پڑھنے کے لیے۔
+| • "Listen": کوئی بھی سورہ یا پارہ سننے کے لیے۔
+| • "Memorize": یاد کرنے والی آیات اور رکوع کی آپ کی فہرست، اور "Recite and check"۔
+| • "You": آپ کی پروفائل، Google اکاؤنٹ، اور "Settings"۔
+| بک مارک "Read" ٹیب میں ہیں، اور نماز کے اوقات "Home" پر۔
+related = about_app, settings_where, bookmarks_open
+
+@topic talkback
+section = Getting started | शुरुआत | Shuruaat | شروعات
+title.en = Using the app with TalkBack
+title.hi = TalkBack के साथ ऐप चलाना
+title.rhi = TalkBack ke saath app chalana
+title.ur = TalkBack کے ساتھ ایپ چلانا
+q = does it work with talkback
+q = screen reader support
+q = I am blind how do I use it
+q = talkback actions menu
+q = how do I use sliders with talkback
+q = talkback ke saath kaise chalaye
+q = nabina log kaise use kare
+q = टॉकबैक के साथ कैसे चलाएं
+q = ٹاک بیک کے ساتھ کیسے چلائیں
+a.en = Yes, the whole app is made for TalkBack.
+| • Long press actions are also in the TalkBack actions menu. On an ayah, a surah row, a bookmark or the Play button, open the actions menu (swipe up then right, or tap with three fingers, depending on your phone) and choose, for example, "Add bookmark" or "Download for offline".
+| • In the reader, use TalkBack's "Read from next item": it reads ayah after ayah and goes on to the next page and surah by itself.
+| • Sliders in the player (time, ayah, ruku, para, speed): swipe up or down to move one step. They speak the value in words, like "Ayah 5" or "1.25 times".
+| • Arabic text is marked as Arabic, so TalkBack reads it with an Arabic voice if you have one installed.
+| • Important changes are spoken, like "Bookmark added" or "Repeating Ayah 5".
+a.hi = हाँ, पूरा ऐप TalkBack के लिए बनाया गया है।
+| • लंबा दबाने वाले काम TalkBack के actions मेन्यू में भी हैं। किसी आयत, सूरह की लाइन, बुकमार्क या Play बटन पर actions मेन्यू खोलिए (फ़ोन के हिसाब से ऊपर फिर दाएं स्वाइप, या तीन उंगलियों से टैप) और चुनिए, जैसे "Add bookmark" या "Download for offline"।
+| • रीडर में TalkBack का "Read from next item" इस्तेमाल कीजिए: यह आयत के बाद आयत पढ़ता है और ख़ुद अगले पेज और सूरह पर चला जाता है।
+| • प्लेयर के स्लाइडर (time, ayah, ruku, para, speed): एक क़दम हिलाने के लिए ऊपर या नीचे स्वाइप कीजिए। ये क़ीमत लफ़्ज़ों में बोलते हैं, जैसे "Ayah 5" या "1.25 times"।
+| • अरबी टेक्स्ट अरबी के तौर पर मार्क है, इसलिए अगर अरबी आवाज़ इंस्टॉल है तो TalkBack उसी से पढ़ेगा।
+| • ज़रूरी बदलाव बोले जाते हैं, जैसे "Bookmark added" या "Repeating Ayah 5"।
+a.rhi = Haan, poora app TalkBack ke liye banaya gaya hai.
+| • Long press wale kaam TalkBack ke actions menu mein bhi hain. Kisi ayat, surah ki line, bookmark ya Play button par actions menu kholiye (phone ke hisaab se upar phir right swipe, ya teen ungliyon se tap) aur chuniye, jaise "Add bookmark" ya "Download for offline".
+| • Reader mein TalkBack ka "Read from next item" use kijiye: ye ayat ke baad ayat padhta hai aur khud agle page aur surah par chala jaata hai.
+| • Player ke sliders (time, ayah, ruku, para, speed): ek step hilane ke liye upar ya neeche swipe kijiye. Ye value lafzon mein bolte hain, jaise "Ayah 5" ya "1.25 times".
+| • Arabic text Arabic ke taur par mark hai, isliye agar Arabic awaz install hai to TalkBack usi se padhega.
+| • Zaroori badlav bole jaate hain, jaise "Bookmark added" ya "Repeating Ayah 5".
+a.ur = جی ہاں، پوری ایپ TalkBack کے لیے بنائی گئی ہے۔
+| • لمبا دبانے والے کام TalkBack کے actions مینو میں بھی ہیں۔ کسی آیت، سورہ کی لائن، بک مارک یا Play بٹن پر actions مینو کھولیے (فون کے حساب سے اوپر پھر دائیں سوائپ، یا تین انگلیوں سے ٹیپ) اور چنیے، جیسے "Add bookmark" یا "Download for offline"۔
+| • ریڈر میں TalkBack کا "Read from next item" استعمال کیجیے: یہ آیت کے بعد آیت پڑھتا ہے اور خود اگلے صفحے اور سورہ پر چلا جاتا ہے۔
+| • پلیئر کے سلائیڈر (time، ayah، ruku، para، speed): ایک قدم ہلانے کے لیے اوپر یا نیچے سوائپ کیجیے۔ یہ قیمت لفظوں میں بولتے ہیں، جیسے "Ayah 5" یا "1.25 times"۔
+| • عربی متن عربی کے طور پر مارک ہے، اس لیے اگر عربی آواز انسٹال ہے تو TalkBack اسی سے پڑھے گا۔
+| • ضروری تبدیلیاں بولی جاتی ہیں، جیسے "Bookmark added" یا "Repeating Ayah 5"۔
+related = reader_talkback, sliders, bookmark_add
+
+@topic offline_what
+section = Getting started | शुरुआत | Shuruaat | شروعات
+title.en = What works without internet
+title.hi = बिना इंटरनेट क्या-क्या चलता है
+title.rhi = Bina internet kya kya chalta hai
+title.ur = بغیر انٹرنیٹ کیا کیا چلتا ہے
+q = does the app work offline
+q = what works without internet
+q = do I need internet
+q = bina internet chalega kya
+q = internet zaroori hai kya
+q = offline kya kya chalta hai
+q = क्या बिना इंटरनेट चलेगा
+q = کیا بغیر انٹرنیٹ چلے گی
+q = bina net quran sun sakte hai
+q = can I use it in airplane mode
+a.en = Without internet you can still:
+| • Read the whole Quran in Arabic, and any translation you've opened before.
+| • Use Bookmarks, the Memorize list and this Help.
+| • Listen to anything you've downloaded, with every player control (repeat, speed, sleep timer, Go to ayah).
+| • Use "Recite and check", once its model is downloaded.
+| • See prayer times for the month already loaded.
+| You need internet to stream recitations that aren't downloaded, to download, to get a new translation, to load prayer times for a new month or city, to sign in, and to check for updates.
+a.hi = बिना इंटरनेट भी आप यह कर सकते हैं:
+| • पूरा क़ुरआन अरबी में पढ़ना, और जो तर्जुमा पहले खोल चुके हैं वह भी।
+| • बुकमार्क, Memorize लिस्ट और यह Help इस्तेमाल करना।
+| • जो कुछ डाउनलोड किया है उसे सुनना, प्लेयर के हर कंट्रोल के साथ (दोहराना, रफ़्तार, स्लीप टाइमर, Go to ayah)।
+| • "Recite and check" चलाना, जब उसका मॉडल डाउनलोड हो जाए।
+| • इस महीने के नमाज़ के वक़्त देखना, जो पहले लोड हो चुके हैं।
+| इंटरनेट चाहिए: बिना डाउनलोड वाली तिलावत सुनने, डाउनलोड करने, नया तर्जुमा लाने, नए महीने या शहर के नमाज़ के वक़्त लाने, साइन इन करने और अपडेट देखने के लिए।
+a.rhi = Bina internet bhi aap ye kar sakte hain:
+| • Poora Quran Arabic mein padhna, aur jo tarjuma pehle khol chuke hain wo bhi.
+| • Bookmarks, Memorize list aur ye Help use karna.
+| • Jo kuch download kiya hai use sunna, player ke har control ke saath (repeat, speed, sleep timer, Go to ayah).
+| • "Recite and check" chalana, jab uska model download ho jaye.
+| • Is mahine ke namaz ke waqt dekhna, jo pehle load ho chuke hain.
+| Internet chahiye: bina download wali tilawat sunne, download karne, naya tarjuma laane, naye mahine ya shehar ke namaz ke waqt laane, sign in karne aur update dekhne ke liye.
+a.ur = بغیر انٹرنیٹ بھی آپ یہ کر سکتے ہیں:
+| • پورا قرآن عربی میں پڑھنا، اور جو ترجمہ پہلے کھول چکے ہیں وہ بھی۔
+| • بک مارک، Memorize فہرست اور یہ Help استعمال کرنا۔
+| • جو کچھ ڈاؤن لوڈ کیا ہے اسے سننا، پلیئر کے ہر کنٹرول کے ساتھ (دہرانا، رفتار، سلیپ ٹائمر، Go to ayah)۔
+| • "Recite and check" چلانا، جب اس کا ماڈل ڈاؤن لوڈ ہو جائے۔
+| • اس مہینے کے نماز کے اوقات دیکھنا، جو پہلے لوڈ ہو چکے ہیں۔
+| انٹرنیٹ چاہیے: بغیر ڈاؤن لوڈ والی تلاوت سننے، ڈاؤن لوڈ کرنے، نیا ترجمہ لانے، نئے مہینے یا شہر کے نماز کے اوقات لانے، سائن ان کرنے اور اپڈیٹ دیکھنے کے لیے۔
+related = download_surah, download_whole_quran, translation
+
+# ============================================================================================
+# Reading
+# ============================================================================================
+
+@topic open_surah
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Read a surah or para
+title.hi = सूरह या पारा पढ़ना
+title.rhi = Surah ya para padhna
+title.ur = سورہ یا پارہ پڑھنا
+q = how do I read quran
+q = how to open a surah
+q = read a para
+q = open juz 30
+q = find a surah to read
+q = search surah
+q = quran kaise padhe
+q = surah kaise khole
+q = para kaise padhu
+q = surah yaseen kaha hai
+q = क़ुरान कैसे पढ़ें
+q = सूरह कैसे खोलें
+q = पारा कैसे पढ़ें
+q = قرآن کیسے پڑھیں
+q = سورہ کیسے کھولیں
+q = پارہ کیسے پڑھوں
+open = quran
+a.en = 1. Open the "Read" tab at the bottom.
+| 2. Use the drop-down at the top to choose what the list shows: "Paras 1–30", "Surahs 1–30", "Surahs 31–60", "Surahs 61–90" or "Surahs 91–114".
+| 3. Tap a surah or para to open it in the reader.
+| To find a surah by name, press "Search surah", type part of its name (for example "yasin" or "36") and pick it.
+| The reader remembers your page, so next time it opens where you stopped.
+a.hi = 1. नीचे "Read" टैब खोलिए।
+| 2. ऊपर वाली ड्रॉप-डाउन से चुनिए कि लिस्ट में क्या दिखे: "Paras 1–30", "Surahs 1–30", "Surahs 31–60", "Surahs 61–90" या "Surahs 91–114"।
+| 3. किसी सूरह या पारे पर टैप कीजिए, वह पढ़ने के लिए खुल जाएगा।
+| नाम से सूरह ढूंढने के लिए "Search surah" दबाइए, नाम का कुछ हिस्सा लिखिए (जैसे "yasin" या "36") और चुन लीजिए।
+| रीडर आपका पन्ना याद रखता है, अगली बार वहीं से खुलेगा जहां छोड़ा था।
+a.rhi = 1. Neeche "Read" tab kholiye.
+| 2. Upar wali drop-down se chuniye ki list mein kya dikhe: "Paras 1–30", "Surahs 1–30", "Surahs 31–60", "Surahs 61–90" ya "Surahs 91–114".
+| 3. Kisi surah ya para par tap kijiye, wo padhne ke liye khul jayega.
+| Naam se surah dhoondhne ke liye "Search surah" dabaiye, naam ka kuch hissa likhiye (jaise "yasin" ya "36") aur chun lijiye.
+| Reader aapka page yaad rakhta hai, agli baar wahin se khulega jahan chhoda tha.
+a.ur = 1. نیچے "Read" ٹیب کھولیے۔
+| 2. اوپر والی ڈراپ ڈاؤن سے چنیے کہ فہرست میں کیا دکھے: "Paras 1–30"، "Surahs 1–30"، "Surahs 31–60"، "Surahs 61–90" یا "Surahs 91–114"۔
+| 3. کسی سورہ یا پارے پر ٹیپ کیجیے، وہ پڑھنے کے لیے کھل جائے گا۔
+| نام سے سورہ ڈھونڈنے کے لیے "Search surah" دبائیے، نام کا کچھ حصہ لکھیے (جیسے "yasin" یا "36") اور چن لیجیے۔
+| ریڈر آپ کا صفحہ یاد رکھتا ہے، اگلی بار وہیں سے کھلے گا جہاں چھوڑا تھا۔
+related = turn_page, font_size, translation
+
+@topic turn_page
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Turn pages in the reader
+title.hi = रीडर में पन्ना पलटना
+title.rhi = Reader mein page palatna
+title.ur = ریڈر میں صفحہ پلٹنا
+q = how do I go to the next page
+q = turn the page
+q = previous page
+q = how many pages
+q = agla page kaise
+q = page kaise palte
+q = pichla page
+q = अगला पन्ना कैसे
+q = पन्ना कैसे पलटें
+q = اگلا صفحہ کیسے
+q = صفحہ کیسے پلٹیں
+a.en = The reader shows the 604 pages of the Madinah mushaf, or the ayat as flowing text (see "Reading mode").
+| • Mushaf pages, without TalkBack: swipe sideways to turn a page, as in a printed mushaf, or tap near the left edge for the next page and near the right edge for the page before. A long page scrolls up and down within itself.
+| • Flowing text: scroll up and down.
+| • "Previous" and "Next" at the bottom go a page back or forward in Mushaf pages, and a surah in Flowing text.
+| • With TalkBack, the reader is one long list: swipe through it, or use "Read from next item", which goes on to the next page by itself.
+| Under the surah name you'll see where you are, like "Page 3 of 604".
+a.hi = रीडर मदीना मुसहफ़ के 604 पन्ने दिखाता है, या आयतें बहते टेक्स्ट में ("Reading mode" देखिए)।
+| • मुसहफ़ के पन्ने, बिना TalkBack: पन्ना पलटने के लिए साइड में स्वाइप कीजिए, जैसे छपे मुसहफ़ में, या अगले पन्ने के लिए बाएं किनारे के पास और पिछले के लिए दाएं किनारे के पास टैप कीजिए। लंबा पन्ना अपने अंदर ऊपर नीचे स्क्रॉल होता है।
+| • बहता टेक्स्ट: ऊपर नीचे स्क्रॉल कीजिए।
+| • नीचे "Previous" और "Next" मुसहफ़ के पन्नों में एक पन्ना पीछे या आगे ले जाते हैं, और बहते टेक्स्ट में एक सूरह।
+| • TalkBack के साथ रीडर एक लंबी लिस्ट है: उसमें स्वाइप कीजिए, या "Read from next item" इस्तेमाल कीजिए, जो ख़ुद अगले पन्ने पर चला जाता है।
+| सूरह के नाम के नीचे लिखा होता है आप कहाँ हैं, जैसे "Page 3 of 604"।
+a.rhi = Reader Madinah mushaf ke 604 page dikhata hai, ya ayatein behte text mein ("Reading mode" dekhiye).
+| • Mushaf pages, bina TalkBack: page palatne ke liye side mein swipe kijiye, jaise chhape mushaf mein, ya agle page ke liye left kinare ke paas aur pichhle ke liye right kinare ke paas tap kijiye. Lamba page apne andar upar neeche scroll hota hai.
+| • Flowing text: upar neeche scroll kijiye.
+| • Neeche "Previous" aur "Next" Mushaf pages mein ek page peeche ya aage le jaate hain, aur Flowing text mein ek surah.
+| • TalkBack ke saath reader ek lambi list hai: usmein swipe kijiye, ya "Read from next item" use kijiye, jo khud agle page par chala jaata hai.
+| Surah ke naam ke neeche likha hota hai aap kahan hain, jaise "Page 3 of 604".
+a.ur = ریڈر مدینہ مصحف کے 604 صفحات دکھاتا ہے، یا آیات بہتے متن میں ("Reading mode" دیکھیے)۔
+| • مصحف کے صفحات، بغیر TalkBack: صفحہ پلٹنے کے لیے سائیڈ میں سوائپ کیجیے، جیسے چھپے مصحف میں، یا اگلے صفحے کے لیے بائیں کنارے کے پاس اور پچھلے کے لیے دائیں کنارے کے پاس ٹیپ کیجیے۔ لمبا صفحہ اپنے اندر اوپر نیچے اسکرول ہوتا ہے۔
+| • بہتا متن: اوپر نیچے اسکرول کیجیے۔
+| • نیچے "Previous" اور "Next" مصحف کے صفحات میں ایک صفحہ پیچھے یا آگے لے جاتے ہیں، اور بہتے متن میں ایک سورہ۔
+| • TalkBack کے ساتھ ریڈر ایک لمبی فہرست ہے: اس میں سوائپ کیجیے، یا "Read from next item" استعمال کیجیے، جو خود اگلے صفحے پر چلا جاتا ہے۔
+| سورہ کے نام کے نیچے لکھا ہوتا ہے آپ کہاں ہیں، جیسے "Page 3 of 604"۔
+related = reading_mode, reader_go_to, reader_talkback
+
+@topic reading_mode
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Reading mode: mushaf pages or flowing text
+title.hi = पढ़ने का तरीक़ा: मुसहफ़ के पन्ने या बहता टेक्स्ट
+title.rhi = Padhne ka tareeqa: mushaf pages ya flowing text
+title.ur = پڑھنے کا طریقہ: مصحف کے صفحات یا بہتا متن
+q = mushaf page mode
+q = flowing text mode
+q = change reading mode
+q = 604 pages madinah mushaf
+q = mushaf wale page kaise dekhe
+q = मुसहफ़ के पन्ने कैसे देखें
+q = مصحف کے صفحات کیسے دیکھیں
+a.en = In the reader, press "Settings" and choose "Reading mode":
+| • "Mushaf pages": the 604 pages of the Madinah mushaf, each page with the same ayat as the printed one. Each page starts with its number, surah and para.
+| • "Flowing text": the ayat one after another, which suits large text sizes.
+| The reader stays on the same ayah when you switch. Your bookmarks and place are the same in both.
+a.hi = रीडर में "Settings" दबाइए और "Reading mode" चुनिए:
+| • "Mushaf pages": मदीना मुसहफ़ के 604 पन्ने, हर पन्ने पर वही आयतें जो छपे हुए पर हैं। हर पन्ना अपने नंबर, सूरह और पारे से शुरू होता है।
+| • "Flowing text": आयतें एक के बाद एक, जो बड़े अक्षरों के लिए अच्छा है।
+| बदलने पर रीडर उसी आयत पर रहता है। बुकमार्क और आपकी जगह दोनों में एक ही रहते हैं।
+a.rhi = Reader mein "Settings" dabaiye aur "Reading mode" chuniye:
+| • "Mushaf pages": Madinah mushaf ke 604 page, har page par wahi ayatein jo chhape hue par hain. Har page apne number, surah aur pare se shuru hota hai.
+| • "Flowing text": ayatein ek ke baad ek, jo bade akshar ke liye achha hai.
+| Badalne par reader usi ayat par rehta hai. Bookmark aur aapki jagah dono mein ek hi rehte hain.
+a.ur = ریڈر میں "Settings" دبائیے اور "Reading mode" چنیے:
+| • "Mushaf pages": مدینہ مصحف کے 604 صفحات، ہر صفحے پر وہی آیات جو چھپے ہوئے پر ہیں۔ ہر صفحہ اپنے نمبر، سورہ اور پارے سے شروع ہوتا ہے۔
+| • "Flowing text": آیات ایک کے بعد ایک، جو بڑے حروف کے لیے اچھا ہے۔
+| بدلنے پر ریڈر اسی آیت پر رہتا ہے۔ بک مارک اور آپ کی جگہ دونوں میں ایک ہی رہتے ہیں۔
+related = turn_page, font_size, translation
+
+@topic reader_go_to
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Go to a surah, ayah, page or para in the reader
+title.hi = रीडर में किसी सूरह, आयत, पन्ने या पारे पर जाना
+title.rhi = Reader mein kisi surah, ayat, page ya pare par jaana
+title.ur = ریڈر میں کسی سورہ، آیت، صفحے یا پارے پر جانا
+q = go to page in reader
+q = jump to a surah while reading
+q = go to ayah in reader
+q = page number par kaise jaye
+q = reader mein para par jao
+q = पन्ने पर कैसे जाएं
+q = صفحے پر کیسے جائیں
+a.en = In the reader, press "Go to" at the top and choose "A surah…", "An ayah of …" (the surah you're reading), "A mushaf page…" or "A para…". The lists can be searched, for example type "50" for page 50.
+| The reader opens there, and TalkBack moves to it.
+| You can also ask Hifzy, like "Go to page 50".
+a.hi = रीडर में ऊपर "Go to" दबाइए और "A surah…", "An ayah of …" (जो सूरह आप पढ़ रहे हैं), "A mushaf page…" या "A para…" चुनिए। लिस्ट में ढूँढ भी सकते हैं, जैसे पन्ना 50 के लिए "50" लिखिए।
+| रीडर वहीं खुलता है, और TalkBack वहीं पहुँच जाता है।
+| आप Hifzy से भी कह सकते हैं, जैसे "पेज 50 पर जाओ"।
+a.rhi = Reader mein upar "Go to" dabaiye aur "A surah…", "An ayah of …" (jo surah aap padh rahe hain), "A mushaf page…" ya "A para…" chuniye. List mein dhoondh bhi sakte hain, jaise page 50 ke liye "50" likhiye.
+| Reader wahin khulta hai, aur TalkBack wahin pahunch jaata hai.
+| Aap Hifzy se bhi keh sakte hain, jaise "page 50 par jao".
+a.ur = ریڈر میں اوپر "Go to" دبائیے اور "A surah…"، "An ayah of …" (جو سورہ آپ پڑھ رہے ہیں)، "A mushaf page…" یا "A para…" چنیے۔ فہرست میں ڈھونڈ بھی سکتے ہیں، جیسے صفحہ 50 کے لیے "50" لکھیے۔
+| ریڈر وہیں کھلتا ہے، اور TalkBack وہیں پہنچ جاتا ہے۔
+| آپ Hifzy سے بھی کہہ سکتے ہیں، جیسے "صفحہ 50 پر جاؤ"۔
+related = turn_page, open_surah, hifzy_actions
+
+@topic reader_talkback
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Reading the Quran with TalkBack
+title.hi = TalkBack से क़ुरआन पढ़ना
+title.rhi = TalkBack se Quran padhna
+title.ur = TalkBack سے قرآن پڑھنا
+q = read continuously with talkback
+q = talkback reads ayah numbers
+q = where is this ayah
+q = copy an ayah
+q = talkback ayat number bolta hai
+q = लगातार कैसे पढ़वाएं
+q = مسلسل کیسے پڑھوائیں
+a.en = Put TalkBack on an ayah and start "Read from next item" (from TalkBack's menu). It reads ayah after ayah and moves on to the next page and surah by itself. Each ayah is read as one item: the Arabic, then the translation if one is shown.
+| • TalkBack reads only the text. To hear "Ayah 2" before each ayah, turn on "In the reader, TalkBack reads ayah numbers aloud" in You, Settings, Accessibility, or in the reader's Settings.
+| • To know where you are, open the actions menu on an ayah and choose "Where is this ayah": it says the surah, ayah, page and para. "Copy ayah" copies it with its reference.
+| • If the Arabic sounds wrong in your voice, in the reader's Settings choose "TalkBack reads the Arabic: in simple spelling". The screen stays the same.
+| • When TalkBack reaches the end of the screen, you hear one scrolling sound, then it goes on.
+a.hi = TalkBack को किसी आयत पर रखिए और TalkBack के मेन्यू से "Read from next item" चालू कीजिए। यह आयत के बाद आयत पढ़ता है और ख़ुद अगले पन्ने और सूरह पर चला जाता है। हर आयत एक साथ पढ़ी जाती है: अरबी, फिर तर्जुमा अगर दिख रहा हो।
+| • TalkBack सिर्फ़ टेक्स्ट पढ़ता है। हर आयत से पहले "Ayah 2" सुनना हो तो You, Settings, Accessibility में, या रीडर की Settings में "In the reader, TalkBack reads ayah numbers aloud" चालू कीजिए।
+| • आप कहाँ हैं जानने के लिए किसी आयत पर actions मेन्यू खोलिए और "Where is this ayah" चुनिए: यह सूरह, आयत, पन्ना और पारा बताता है। "Copy ayah" उसे हवाले के साथ कॉपी करता है।
+| • अगर आपकी आवाज़ में अरबी ग़लत लगे, तो रीडर की Settings में "TalkBack reads the Arabic: in simple spelling" चुनिए। स्क्रीन वैसी ही रहती है।
+| • जब TalkBack स्क्रीन के आख़िर पर पहुँचता है, तो एक स्क्रॉल की आवाज़ आती है, फिर वह आगे पढ़ता है।
+a.rhi = TalkBack ko kisi ayat par rakhiye aur TalkBack ke menu se "Read from next item" chalu kijiye. Ye ayat ke baad ayat padhta hai aur khud agle page aur surah par chala jaata hai. Har ayat ek saath padhi jaati hai: Arabic, phir tarjuma agar dikh raha ho.
+| • TalkBack sirf text padhta hai. Har ayat se pehle "Ayah 2" sunna ho to You, Settings, Accessibility mein, ya reader ki Settings mein "In the reader, TalkBack reads ayah numbers aloud" chalu kijiye.
+| • Aap kahan hain jaanne ke liye kisi ayat par actions menu kholiye aur "Where is this ayah" chuniye: ye surah, ayat, page aur para batata hai. "Copy ayah" use hawale ke saath copy karta hai.
+| • Agar aapki awaz mein Arabic galat lage, to reader ki Settings mein "TalkBack reads the Arabic: in simple spelling" chuniye. Screen waisi hi rehti hai.
+| • Jab TalkBack screen ke aakhir par pahunchta hai, to ek scroll ki awaz aati hai, phir wo aage padhta hai.
+a.ur = TalkBack کو کسی آیت پر رکھیے اور TalkBack کے مینو سے "Read from next item" چالو کیجیے۔ یہ آیت کے بعد آیت پڑھتا ہے اور خود اگلے صفحے اور سورہ پر چلا جاتا ہے۔ ہر آیت ایک ساتھ پڑھی جاتی ہے: عربی، پھر ترجمہ اگر دکھ رہا ہو۔
+| • TalkBack صرف متن پڑھتا ہے۔ ہر آیت سے پہلے "Ayah 2" سننا ہو تو You، Settings، Accessibility میں، یا ریڈر کی Settings میں "In the reader, TalkBack reads ayah numbers aloud" چالو کیجیے۔
+| • آپ کہاں ہیں جاننے کے لیے کسی آیت پر actions مینو کھولیے اور "Where is this ayah" چنیے: یہ سورہ، آیت، صفحہ اور پارہ بتاتا ہے۔ "Copy ayah" اسے حوالے کے ساتھ کاپی کرتا ہے۔
+| • اگر آپ کی آواز میں عربی غلط لگے تو ریڈر کی Settings میں "TalkBack reads the Arabic: in simple spelling" چنیے۔ اسکرین ویسی ہی رہتی ہے۔
+| • جب TalkBack اسکرین کے آخر پر پہنچتا ہے تو ایک اسکرول کی آواز آتی ہے، پھر وہ آگے پڑھتا ہے۔
+related = talkback, turn_page, reading_mode
+
+@topic font_size
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Make the Quran text bigger or smaller
+title.hi = क़ुरआन के अक्षर बड़े या छोटे करना
+title.rhi = Quran ke akshar bade ya chhote karna
+title.ur = قرآن کے حروف بڑے یا چھوٹے کرنا
+q = how do I make the text bigger
+q = change font size
+q = increase text size
+q = text is too small
+q = letters too big
+q = font bada kaise kare
+q = akshar chhote hai
+q = text size kaise badle
+q = अक्षर बड़े कैसे करें
+q = फॉन्ट छोटा है
+q = حروف بڑے کیسے کریں
+q = فونٹ سائز
+q = line spacing
+q = side margins
+a.en = In the reader, use "A−" and "A+" in the bottom row. "A+" makes the text bigger and "A−" smaller. Each press says the new size, like "Text size 28".
+| In the reader's "Settings" you can also choose the text size from a list, the "Line spacing" (Tight, Normal, Wide, Wider) and the "Side margins" (Narrow, Normal, Wide).
+| The reader stays on the same ayah, and your choice is remembered. A translation shown beside the Arabic is a little smaller; a translation shown alone takes the full size.
+a.hi = रीडर में नीचे वाली लाइन में "A−" और "A+" इस्तेमाल कीजिए। "A+" अक्षर बड़े करता है और "A−" छोटे। हर बार नया साइज़ बोला जाता है, जैसे "Text size 28"।
+| रीडर की "Settings" में आप लिस्ट से साइज़, "Line spacing" (Tight, Normal, Wide, Wider) और "Side margins" (Narrow, Normal, Wide) भी चुन सकते हैं।
+| रीडर उसी आयत पर रहता है, और आपकी पसंद याद रहती है। अरबी के साथ तर्जुमा थोड़ा छोटा दिखता है; अकेला तर्जुमा पूरे साइज़ में।
+a.rhi = Reader mein neeche wali line mein "A−" aur "A+" use kijiye. "A+" akshar bade karta hai aur "A−" chhote. Har baar naya size bola jata hai, jaise "Text size 28".
+| Reader ki "Settings" mein aap list se size, "Line spacing" (Tight, Normal, Wide, Wider) aur "Side margins" (Narrow, Normal, Wide) bhi chun sakte hain.
+| Reader usi ayat par rehta hai, aur aapki pasand yaad rehti hai. Arabic ke saath tarjuma thoda chhota dikhta hai; akela tarjuma poore size mein.
+a.ur = ریڈر میں نیچے والی لائن میں "A−" اور "A+" استعمال کیجیے۔ "A+" حروف بڑے کرتا ہے اور "A−" چھوٹے۔ ہر بار نیا سائز بولا جاتا ہے، جیسے "Text size 28"۔
+| ریڈر کی "Settings" میں آپ فہرست سے سائز، "Line spacing" (Tight، Normal، Wide، Wider) اور "Side margins" (Narrow، Normal، Wide) بھی چن سکتے ہیں۔
+| ریڈر اسی آیت پر رہتا ہے، اور آپ کی پسند یاد رہتی ہے۔ عربی کے ساتھ ترجمہ تھوڑا چھوٹا دکھتا ہے؛ اکیلا ترجمہ پورے سائز میں۔
+related = reading_mode, translation, dark_mode
+
+@topic translation
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Read a translation (English, Urdu, Hindi and more)
+title.hi = तर्जुमा पढ़ना (अंग्रेज़ी, उर्दू, हिंदी और भी)
+title.rhi = Tarjuma padhna (English, Urdu, Hindi aur bhi)
+title.ur = ترجمہ پڑھنا (انگریزی، اردو، ہندی اور بھی)
+q = how do I read the translation
+q = change language
+q = read quran in urdu
+q = read quran in english
+q = read in hindi
+q = meaning of the quran
+q = other languages
+q = go back to arabic
+q = tarjuma kaise padhe
+q = urdu mein kaise padhe
+q = hindi mein quran
+q = language kaise badle
+q = matlab kaise dekhe
+q = wapas arabic kaise kare
+q = तर्जुमा कैसे पढ़ें
+q = उर्दू में कैसे पढ़ें
+q = हिंदी में क़ुरान
+q = भाषा कैसे बदलें
+q = ترجمہ کیسے پڑھیں
+q = اردو میں کیسے پڑھیں
+q = زبان کیسے بدلیں
+q = translation only without arabic
+q = sirf tarjuma dikhao
+a.en = 1. Open a surah or para in the reader and press "Settings".
+| 2. Choose "Translation language" and pick a language. There are 103 translations in 42 languages, among them 16 in English, 8 in Urdu, 2 in Hindi, 2 in Bengali, 2 in Malayalam and 1 in Tamil. Where a language has several, choose the translator.
+| 3. Choose "Show": "Arabic only", "Arabic and translation" (the translation under each ayah), or "Translation only, without the Arabic".
+| The first time, a translation downloads once (1 to 4 MB, needs internet), then it works offline. The reader stays on the same ayah. Translations come from Tanzil (tanzil.net); each translator is named at the bottom of the reader.
+| Telugu, Marathi, Gujarati, Kannada and Punjabi are not available yet.
+a.hi = 1. रीडर में कोई सूरह या पारा खोलिए और "Settings" दबाइए।
+| 2. "Translation language" चुनिए और ज़बान चुनिए। 42 ज़बानों में 103 तर्जुमे हैं, जिनमें 16 अंग्रेज़ी, 8 उर्दू, 2 हिंदी, 2 बांग्ला, 2 मलयालम और 1 तमिल। जहाँ एक ज़बान में कई हों, तर्जुमा करने वाले को चुनिए।
+| 3. "Show" चुनिए: "Arabic only", "Arabic and translation" (हर आयत के नीचे तर्जुमा), या "Translation only, without the Arabic"।
+| पहली बार तर्जुमा एक बार डाउनलोड होता है (1 से 4 MB, इंटरनेट चाहिए), फिर बिना इंटरनेट चलता है। रीडर उसी आयत पर रहता है। तर्जुमे Tanzil (tanzil.net) से हैं; हर तर्जुमा करने वाले का नाम रीडर में नीचे लिखा है।
+| तेलुगु, मराठी, गुजराती, कन्नड़ और पंजाबी अभी नहीं हैं।
+a.rhi = 1. Reader mein koi surah ya para kholiye aur "Settings" dabaiye.
+| 2. "Translation language" chuniye aur zaban chuniye. 42 zabanon mein 103 tarjume hain, jinmein 16 English, 8 Urdu, 2 Hindi, 2 Bangla, 2 Malayalam aur 1 Tamil. Jahan ek zaban mein kai hon, tarjuma karne wale ko chuniye.
+| 3. "Show" chuniye: "Arabic only", "Arabic and translation" (har ayat ke neeche tarjuma), ya "Translation only, without the Arabic".
+| Pehli baar tarjuma ek baar download hota hai (1 se 4 MB, internet chahiye), phir bina internet chalta hai. Reader usi ayat par rehta hai. Tarjume Tanzil (tanzil.net) se hain; har tarjuma karne wale ka naam reader mein neeche likha hai.
+| Telugu, Marathi, Gujarati, Kannada aur Punjabi abhi nahi hain.
+a.ur = 1. ریڈر میں کوئی سورہ یا پارہ کھولیے اور "Settings" دبائیے۔
+| 2. "Translation language" چنیے اور زبان چنیے۔ 42 زبانوں میں 103 ترجمے ہیں، جن میں 16 انگریزی، 8 اردو، 2 ہندی، 2 بنگالی، 2 ملیالم اور 1 تامل۔ جہاں ایک زبان میں کئی ہوں، مترجم کو چنیے۔
+| 3. "Show" چنیے: "Arabic only"، "Arabic and translation" (ہر آیت کے نیچے ترجمہ)، یا "Translation only, without the Arabic"۔
+| پہلی بار ترجمہ ایک بار ڈاؤن لوڈ ہوتا ہے (1 سے 4 MB، انٹرنیٹ چاہیے)، پھر بغیر انٹرنیٹ چلتا ہے۔ ریڈر اسی آیت پر رہتا ہے۔ ترجمے Tanzil (tanzil.net) سے ہیں؛ ہر مترجم کا نام ریڈر میں نیچے لکھا ہے۔
+| تیلگو، مراٹھی، گجراتی، کنڑ اور پنجابی ابھی نہیں ہیں۔
+related = reading_mode, open_surah, offline_what
+
+@topic bookmark_add
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Bookmark an ayah
+title.hi = आयत पर बुकमार्क लगाना
+title.rhi = Ayat par bookmark lagana
+title.ur = آیت پر بک مارک لگانا
+q = how do I bookmark an ayah
+q = add bookmark
+q = save an ayah
+q = mark my place
+q = bookmark kaise lagaye
+q = ayat save kaise kare
+q = nishan kaise lagaye
+q = बुकमार्क कैसे लगाएं
+q = आयत कैसे सेव करें
+q = بک مارک کیسے لگائیں
+q = آیت کیسے محفوظ کریں
+a.en = In the reader, long press the ayah and choose "Add bookmark". With TalkBack, open the actions menu on the ayah and choose "Add bookmark".
+| You'll hear "Bookmark added." The ayah then says "bookmarked" and shows a bookmark mark.
+| To remove it, do the same and choose "Remove bookmark".
+a.hi = रीडर में आयत को लंबा दबाइए और "Add bookmark" चुनिए। TalkBack के साथ, आयत पर actions मेन्यू खोलिए और "Add bookmark" चुनिए।
+| "Bookmark added." सुनाई देगा। फिर आयत के साथ "bookmarked" बोला जाएगा और निशान दिखेगा।
+| हटाने के लिए यही कीजिए और "Remove bookmark" चुनिए।
+a.rhi = Reader mein ayat ko long press kijiye aur "Add bookmark" chuniye. TalkBack ke saath, ayat par actions menu kholiye aur "Add bookmark" chuniye.
+| "Bookmark added." sunai dega. Phir ayat ke saath "bookmarked" bola jayega aur nishan dikhega.
+| Hatane ke liye yahi kijiye aur "Remove bookmark" chuniye.
+a.ur = ریڈر میں آیت کو لمبا دبائیے اور "Add bookmark" چنیے۔ TalkBack کے ساتھ، آیت پر actions مینو کھولیے اور "Add bookmark" چنیے۔
+| "Bookmark added." سنائی دے گا۔ پھر آیت کے ساتھ "bookmarked" بولا جائے گا اور نشان دکھے گا۔
+| ہٹانے کے لیے یہی کیجیے اور "Remove bookmark" چنیے۔
+related = bookmarks_open, memorize_add
+
+@topic bookmarks_open
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = See and remove your bookmarks
+title.hi = अपने बुकमार्क देखना और हटाना
+title.rhi = Apne bookmarks dekhna aur hatana
+title.ur = اپنے بک مارک دیکھنا اور ہٹانا
+q = where are my bookmarks
+q = open bookmarks
+q = remove a bookmark
+q = delete bookmark
+q = bookmarks kaha hai
+q = bookmark kaise hataye
+q = save ki hui ayat kaha milegi
+q = मेरे बुकमार्क कहाँ हैं
+q = बुकमार्क कैसे हटाएं
+q = میرے بک مارک کہاں ہیں
+q = بک مارک کیسے ہٹائیں
+a.en = Open the "Read" tab and press "Bookmarks". Your bookmarks are listed in the order of the Quran, each with its reference (like "Al-Baqarah 2:255") and the Arabic text.
+| • Tap a bookmark to open the reader at that ayah.
+| • To remove one, long press it, or use the TalkBack action "Remove bookmark". Careful: a long press removes it straight away.
+| If you sign in with Google, your bookmarks are also saved online.
+a.hi = "Read" टैब खोलिए और "Bookmarks" दबाइए। आपके बुकमार्क क़ुरआन की तरतीब में दिखते हैं, हर एक के साथ उसका हवाला (जैसे "Al-Baqarah 2:255") और अरबी टेक्स्ट।
+| • किसी बुकमार्क पर टैप करने से रीडर उसी आयत पर खुलेगा।
+| • हटाने के लिए उसे लंबा दबाइए, या TalkBack का action "Remove bookmark" चुनिए। ध्यान रहे: लंबा दबाते ही वह फ़ौरन हट जाता है।
+| Google से साइन इन करेंगे तो बुकमार्क ऑनलाइन भी महफ़ूज़ रहेंगे।
+a.rhi = "Read" tab kholiye aur "Bookmarks" dabaiye. Aapke bookmarks Quran ki tarteeb mein dikhte hain, har ek ke saath uska hawala (jaise "Al-Baqarah 2:255") aur Arabic text.
+| • Kisi bookmark par tap karne se reader usi ayat par khulega.
+| • Hatane ke liye use long press kijiye, ya TalkBack ka action "Remove bookmark" chuniye. Dhyaan rahe: long press karte hi wo foran hat jata hai.
+| Google se sign in karenge to bookmarks online bhi safe rahenge.
+a.ur = "Read" ٹیب کھولیے اور "Bookmarks" دبائیے۔ آپ کے بک مارک قرآن کی ترتیب میں دکھتے ہیں، ہر ایک کے ساتھ اس کا حوالہ (جیسے "Al-Baqarah 2:255") اور عربی متن۔
+| • کسی بک مارک پر ٹیپ کرنے سے ریڈر اسی آیت پر کھلے گا۔
+| • ہٹانے کے لیے اسے لمبا دبائیے، یا TalkBack کا action "Remove bookmark" چنیے۔ دھیان رہے: لمبا دباتے ہی وہ فوراً ہٹ جاتا ہے۔
+| Google سے سائن ان کریں گے تو بک مارک آن لائن بھی محفوظ رہیں گے۔
+related = bookmark_add, sign_in
+
+@topic continue_reading
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Continue where you stopped
+title.hi = जहां छोड़ा था वहीं से जारी रखना
+title.rhi = Jahan chhoda tha wahin se jaari rakhna
+title.ur = جہاں چھوڑا تھا وہیں سے جاری رکھنا
+q = continue reading where I left off
+q = resume listening
+q = last place
+q = where did I stop
+q = jahan chhoda tha wahi se kaise padhe
+q = pichli baar kaha tha
+q = continue kaise kare
+q = जहां छोड़ा था वहीं से
+q = جہاں چھوڑا تھا وہیں سے
+open = home
+a.en = On the "Home" tab, under "Continue", there are two buttons:
+| • "Continue reading …" opens the reader at the ayah where you stopped.
+| • "Continue listening to …" opens the player and carries on playing.
+| The reader keeps your place by the ayah itself, in every surah and para, and keeps it when you change the reading mode, text size or translation. It is saved as you read, not only when you close the app.
+a.hi = "Home" टैब पर "Continue" के नीचे दो बटन हैं:
+| • "Continue reading …" रीडर को उसी आयत पर खोलता है जहां आप रुके थे।
+| • "Continue listening to …" प्लेयर खोलकर वहीं से चलाता है।
+| रीडर आपकी जगह आयत के हिसाब से याद रखता है, हर सूरह और पारे में, और पढ़ने का तरीक़ा, अक्षरों का साइज़ या तर्जुमा बदलने पर भी। यह पढ़ते हुए ही सेव होती है, सिर्फ़ ऐप बंद करने पर नहीं।
+a.rhi = "Home" tab par "Continue" ke neeche do button hain:
+| • "Continue reading …" reader ko usi ayat par kholta hai jahan aap ruke the.
+| • "Continue listening to …" player kholkar wahin se chalata hai.
+| Reader aapki jagah ayat ke hisaab se yaad rakhta hai, har surah aur pare mein, aur reading mode, text size ya tarjuma badalne par bhi. Ye padhte hue hi save hoti hai, sirf app band karne par nahi.
+a.ur = "Home" ٹیب پر "Continue" کے نیچے دو بٹن ہیں:
+| • "Continue reading …" ریڈر کو اسی آیت پر کھولتا ہے جہاں آپ رکے تھے۔
+| • "Continue listening to …" پلیئر کھول کر وہیں سے چلاتا ہے۔
+| ریڈر آپ کی جگہ آیت کے حساب سے یاد رکھتا ہے، ہر سورہ اور پارے میں، اور پڑھنے کا طریقہ، حروف کا سائز یا ترجمہ بدلنے پر بھی۔ یہ پڑھتے ہوئے ہی محفوظ ہوتی ہے، صرف ایپ بند کرنے پر نہیں۔
+related = open_surah, listen_surah
+
+@topic ayah_of_day
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = The Ayah of the day
+title.hi = आज की आयत
+title.rhi = Aaj ki ayat
+title.ur = آج کی آیت
+q = what is ayah of the day
+q = daily ayah
+q = verse of the day
+q = aaj ki ayat kya hai
+q = roz ki ayat
+q = आज की आयत क्या है
+q = آج کی آیت کیا ہے
+open = home
+a.en = On "Home" there is an "Ayah of the day" card with one ayah in Arabic and its reference. It changes every day, going through the whole Quran in order, and everyone sees the same ayah on the same day.
+| Press "Open in reader" to read it in its place.
+a.hi = "Home" पर "Ayah of the day" कार्ड में एक आयत अरबी में और उसका हवाला होता है। यह रोज़ बदलती है, पूरे क़ुरआन में तरतीब से आगे बढ़ती है, और एक दिन सबको एक ही आयत दिखती है।
+| "Open in reader" दबाकर उसे उसकी जगह पर पढ़िए।
+a.rhi = "Home" par "Ayah of the day" card mein ek ayat Arabic mein aur uska hawala hota hai. Ye roz badalti hai, poore Quran mein tarteeb se aage badhti hai, aur ek din sabko ek hi ayat dikhti hai.
+| "Open in reader" dabakar use uski jagah par padhiye.
+a.ur = "Home" پر "Ayah of the day" کارڈ میں ایک آیت عربی میں اور اس کا حوالہ ہوتا ہے۔ یہ روز بدلتی ہے، پورے قرآن میں ترتیب سے آگے بڑھتی ہے، اور ایک دن سب کو ایک ہی آیت دکھتی ہے۔
+| "Open in reader" دبا کر اسے اس کی جگہ پر پڑھیے۔
+related = open_surah, hijri_date
+
+@topic follow_along
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Read along while listening
+title.hi = सुनते हुए साथ-साथ पढ़ना
+title.rhi = Sunte hue saath saath padhna
+title.ur = سنتے ہوئے ساتھ ساتھ پڑھنا
+q = read along with the recitation
+q = highlight the ayah being recited
+q = follow the qari in the reader
+q = sunte hue saath mein padhna
+q = qari ke saath padhna
+q = सुनते हुए साथ में पढ़ना
+q = سنتے ہوئے ساتھ پڑھنا
+a.en = Start a recitation in "Listen", then open the same surah or para in "Read". The ayah being recited is marked ("now playing") and the reader turns the page by itself to follow it.
+| If you turn a page yourself, it waits 5 seconds before following again.
+a.hi = "Listen" में तिलावत चलाइए, फिर वही सूरह या पारा "Read" में खोलिए। जो आयत पढ़ी जा रही है वह मार्क होती है ("now playing") और रीडर ख़ुद पन्ना पलटता है।
+| अगर आप ख़ुद पन्ना पलटें, तो वह 5 सेकंड रुककर फिर साथ चलता है।
+a.rhi = "Listen" mein tilawat chalaiye, phir wahi surah ya para "Read" mein kholiye. Jo ayat padhi ja rahi hai wo mark hoti hai ("now playing") aur reader khud page palatta hai.
+| Agar aap khud page palatein, to wo 5 second rukkar phir saath chalta hai.
+a.ur = "Listen" میں تلاوت چلائیے، پھر وہی سورہ یا پارہ "Read" میں کھولیے۔ جو آیت پڑھی جا رہی ہے وہ مارک ہوتی ہے ("now playing") اور ریڈر خود صفحہ پلٹتا ہے۔
+| اگر آپ خود صفحہ پلٹیں تو وہ 5 سیکنڈ رک کر پھر ساتھ چلتا ہے۔
+related = listen_surah, background_play
+
+# ============================================================================================
+# Listening
+# ============================================================================================
+
+@topic listen_surah
+section = Listening | सुनना | Sunna | سننا
+title.en = Listen to a surah or para
+title.hi = सूरह या पारा सुनना
+title.rhi = Surah ya para sunna
+title.ur = سورہ یا پارہ سننا
+q = how do I listen to quran
+q = play a surah
+q = play para 30
+q = listen to recitation
+q = how to play audio
+q = quran kaise sune
+q = surah kaise chalaye
+q = tilawat kaise sune
+q = para sunna hai
+q = audio kaise chalaye
+q = क़ुरान कैसे सुनें
+q = सूरह कैसे चलाएं
+q = तिलावत कैसे सुनें
+q = قرآن کیسے سنیں
+q = سورہ کیسے چلائیں
+q = تلاوت کیسے سنیں
+open = audio
+q = listen to surah mulk
+q = surah yaseen sunni hai
+q = सूरह मुल्क सुननी है
+a.en = 1. Open the "Listen" tab at the bottom.
+| 2. Choose "Paras 1–30" or a range of surahs from the drop-down at the top, or press "Search surah" and type its name.
+| 3. Tap the surah or para. The player ("Now Playing") opens and starts playing.
+| In the player, the big button in the middle is "Play" / "Pause". A para plays all its ayat, across surahs.
+| Each row also tells you if it's downloaded for the reciter you've chosen.
+a.hi = 1. नीचे "Listen" टैब खोलिए।
+| 2. ऊपर की ड्रॉप-डाउन से "Paras 1–30" या सूरतों की रेंज चुनिए, या "Search surah" दबाकर नाम लिखिए।
+| 3. सूरह या पारे पर टैप कीजिए। प्लेयर ("Now Playing") खुलेगा और चलने लगेगा।
+| प्लेयर में बीच वाला बड़ा बटन "Play" / "Pause" है। पारा उसकी सारी आयतें चलाता है, सूरतों के आर-पार।
+| हर लाइन यह भी बताती है कि आपके चुने हुए क़ारी के लिए वह डाउनलोड है या नहीं।
+a.rhi = 1. Neeche "Listen" tab kholiye.
+| 2. Upar ki drop-down se "Paras 1–30" ya surahon ki range chuniye, ya "Search surah" dabakar naam likhiye.
+| 3. Surah ya para par tap kijiye. Player ("Now Playing") khulega aur chalne lagega.
+| Player mein beech wala bada button "Play" / "Pause" hai. Para uski saari ayatein chalata hai, surahon ke aar paar.
+| Har line ye bhi batati hai ki aapke chune hue qari ke liye wo download hai ya nahi.
+a.ur = 1. نیچے "Listen" ٹیب کھولیے۔
+| 2. اوپر کی ڈراپ ڈاؤن سے "Paras 1–30" یا سورتوں کی رینج چنیے، یا "Search surah" دبا کر نام لکھیے۔
+| 3. سورہ یا پارے پر ٹیپ کیجیے۔ پلیئر ("Now Playing") کھلے گا اور چلنے لگے گا۔
+| پلیئر میں بیچ والا بڑا بٹن "Play" / "Pause" ہے۔ پارہ اس کی ساری آیات چلاتا ہے، سورتوں کے آر پار۔
+| ہر لائن یہ بھی بتاتی ہے کہ آپ کے چنے ہوئے قاری کے لیے وہ ڈاؤن لوڈ ہے یا نہیں۔
+related = change_reciter, repeat_ayah, player_buttons
+
+@topic player_buttons
+section = Listening | सुनना | Sunna | سننا
+title.en = The player's buttons
+title.hi = प्लेयर के बटन
+title.rhi = Player ke button
+title.ur = پلیئر کے بٹن
+q = what are the buttons in the player
+q = player controls
+q = next surah
+q = previous surah
+q = pause the recitation
+q = stop the audio
+q = player ke button kya hai
+q = agli surah kaise chalaye
+q = pichli surah
+q = audio kaise roke
+q = pause kaise kare
+q = प्लेयर के बटन
+q = अगली सूरह
+q = ऑडियो कैसे रोकें
+q = پلیئر کے بٹن
+q = اگلی سورہ
+q = آڈیو کیسے روکیں
+a.en = From top to bottom, the player ("Now Playing") has:
+| • The title, then the reciter button (tap to change the reciter).
+| • "Go to ayah number": type a number and press Go.
+| • Five buttons: "Previous surah", "Rewind 10 seconds", "Play"/"Pause", "Forward 10 seconds", "Next surah". In a para they say "Previous para"/"Next para".
+| • Sliders: time, ayah, ruku and para (you can hide any of them in Settings).
+| • "Repeat ayah" and "Repeat whole surah" switches.
+| • The speed slider and the "Sleep timer" button.
+| Long press "Play" for more: add this ayah or ruku to Memorize, or download what's playing.
+a.hi = प्लेयर ("Now Playing") में ऊपर से नीचे:
+| • टाइटल, फिर क़ारी वाला बटन (क़ारी बदलने के लिए टैप कीजिए)।
+| • "Go to ayah number": नंबर लिखिए और Go दबाइए।
+| • पांच बटन: "Previous surah", "Rewind 10 seconds", "Play"/"Pause", "Forward 10 seconds", "Next surah"। पारे में ये "Previous para"/"Next para" होते हैं।
+| • स्लाइडर: time, ayah, ruku और para (Settings में किसी को भी छुपा सकते हैं)।
+| • "Repeat ayah" और "Repeat whole surah" स्विच।
+| • रफ़्तार वाला स्लाइडर और "Sleep timer" बटन।
+| "Play" को लंबा दबाइए तो और भी है: यह आयत या रुकू Memorize में डालना, या जो चल रहा है उसे डाउनलोड करना।
+a.rhi = Player ("Now Playing") mein upar se neeche:
+| • Title, phir qari wala button (qari badalne ke liye tap kijiye).
+| • "Go to ayah number": number likhiye aur Go dabaiye.
+| • Paanch button: "Previous surah", "Rewind 10 seconds", "Play"/"Pause", "Forward 10 seconds", "Next surah". Para mein ye "Previous para"/"Next para" hote hain.
+| • Sliders: time, ayah, ruku aur para (Settings mein kisi ko bhi chhupa sakte hain).
+| • "Repeat ayah" aur "Repeat whole surah" switch.
+| • Speed wala slider aur "Sleep timer" button.
+| "Play" ko long press kijiye to aur bhi hai: ye ayat ya ruku Memorize mein daalna, ya jo chal raha hai use download karna.
+a.ur = پلیئر ("Now Playing") میں اوپر سے نیچے:
+| • عنوان، پھر قاری والا بٹن (قاری بدلنے کے لیے ٹیپ کیجیے)۔
+| • "Go to ayah number": نمبر لکھیے اور Go دبائیے۔
+| • پانچ بٹن: "Previous surah"، "Rewind 10 seconds"، "Play"/"Pause"، "Forward 10 seconds"، "Next surah"۔ پارے میں یہ "Previous para"/"Next para" ہوتے ہیں۔
+| • سلائیڈر: time، ayah، ruku اور para (Settings میں کسی کو بھی چھپا سکتے ہیں)۔
+| • "Repeat ayah" اور "Repeat whole surah" سوئچ۔
+| • رفتار والا سلائیڈر اور "Sleep timer" بٹن۔
+| "Play" کو لمبا دبائیے تو اور بھی ہے: یہ آیت یا رکوع Memorize میں ڈالنا، یا جو چل رہا ہے اسے ڈاؤن لوڈ کرنا۔
+related = sliders, go_to_ayah, skip_seconds
+
+@topic change_reciter
+section = Listening | सुनना | Sunna | سننا
+title.en = Change the reciter (qari)
+title.hi = क़ारी बदलना
+title.rhi = Qari badalna
+title.ur = قاری بدلنا
+q = how do I change the reciter
+q = change qari
+q = choose another voice
+q = which reciters are there
+q = sudais recitation
+q = mishary alafasy
+q = qari kaise badle
+q = dusre qari ki awaz
+q = kaun kaun se qari hai
+q = awaz kaise badle
+q = क़ारी कैसे बदलें
+q = आवाज़ कैसे बदलें
+q = कौन कौन से क़ारी हैं
+q = قاری کیسے بدلیں
+q = آواز کیسے بدلیں
+q = کون کون سے قاری ہیں
+a.en = There are two ways:
+| • In the player, tap the reciter button just under the title and pick a reciter. Playback stays at the same place.
+| • Or go to "You", then "Settings", then "Reciter".
+| Both change the same setting. There are 21 reciters, including Mishary Rashid Alafasy (the default), Abdul Basit, Al-Husary, Al-Minshawi, Maher Al-Muaiqly, Abdul Rahman Al-Sudais, Saud Al-Shuraim, Saad Al-Ghamdi, Yasser Al-Dosari, Abu Bakr Al-Shatri, Ahmed Al-Ajmi and more. Some names have a note, like "older recording" or "recorded with echo", so you know what to expect.
+| Downloads are kept per reciter.
+a.hi = दो तरीक़े हैं:
+| • प्लेयर में टाइटल के ठीक नीचे क़ारी वाले बटन पर टैप कीजिए और क़ारी चुनिए। तिलावत उसी जगह से चलती रहेगी।
+| • या "You" में जाइए, फिर "Settings", फिर "Reciter"।
+| दोनों एक ही सेटिंग बदलते हैं। 21 क़ारी हैं, जैसे मिशारी राशिद अलअफ़ासी (पहले से चुने हुए), अब्दुल बासित, अल-हुसरी, अल-मिनशावी, माहिर अल-मुऐक़ली, अब्दुर्रहमान अस-सुदैस, सऊद अश-शुरैम, साद अल-ग़ामिदी, यासिर अद-दोसरी, अबू बक्र अश-शातिरी, अहमद अल-अजमी और भी। कुछ नामों के साथ नोट है, जैसे "older recording" या "recorded with echo", ताकि आपको पता रहे।
+| डाउनलोड हर क़ारी के अलग रहते हैं।
+a.rhi = Do tareeqe hain:
+| • Player mein title ke theek neeche qari wale button par tap kijiye aur qari chuniye. Tilawat usi jagah se chalti rahegi.
+| • Ya "You" mein jaiye, phir "Settings", phir "Reciter".
+| Dono ek hi setting badalte hain. 21 qari hain, jaise Mishary Rashid Alafasy (pehle se chune hue), Abdul Basit, Al-Husary, Al-Minshawi, Maher Al-Muaiqly, Abdul Rahman Al-Sudais, Saud Al-Shuraim, Saad Al-Ghamdi, Yasser Al-Dosari, Abu Bakr Al-Shatri, Ahmed Al-Ajmi aur bhi. Kuch naamon ke saath note hai, jaise "older recording" ya "recorded with echo", taaki aapko pata rahe.
+| Downloads har qari ke alag rehte hain.
+a.ur = دو طریقے ہیں:
+| • پلیئر میں عنوان کے ٹھیک نیچے قاری والے بٹن پر ٹیپ کیجیے اور قاری چنیے۔ تلاوت اسی جگہ سے چلتی رہے گی۔
+| • یا "You" میں جائیے، پھر "Settings"، پھر "Reciter"۔
+| دونوں ایک ہی سیٹنگ بدلتے ہیں۔ 21 قاری ہیں، جیسے مشاری راشد العفاسی (پہلے سے چنے ہوئے)، عبدالباسط، الحصری، المنشاوی، ماہر المعیقلی، عبدالرحمن السدیس، سعود الشریم، سعد الغامدی، یاسر الدوسری، ابوبکر الشاطری، احمد العجمی اور بھی۔ کچھ ناموں کے ساتھ نوٹ ہے، جیسے "older recording" یا "recorded with echo"، تاکہ آپ کو پتا رہے۔
+| ڈاؤن لوڈ ہر قاری کے الگ رہتے ہیں۔
+related = listen_surah, download_surah
+
+@topic go_to_ayah
+section = Listening | सुनना | Sunna | سننا
+title.en = Jump to an ayah number
+title.hi = किसी आयत नंबर पर जाना
+title.rhi = Kisi ayat number par jana
+title.ur = کسی آیت نمبر پر جانا
+q = how do I go to a specific ayah
+q = jump to ayah 255
+q = start from an ayah
+q = play from ayah number
+q = ayat number par kaise jaye
+q = seedha ayat 100 se sunna
+q = beech se kaise chalaye
+q = आयत नंबर पर कैसे जाएं
+q = بیچ کی آیت سے کیسے سنیں
+q = آیت نمبر پر کیسے جائیں
+a.en = In the player, type the number in the "Go to ayah number" box and press Go on the keyboard. It jumps there, plays, and says the ayah, like "Al-Baqarah, Ayah 255".
+| In a para or ruku, the number is an ayah of the surah being recited right now.
+| You can also move with the ayah slider: swipe up or down on it with TalkBack, or drag it.
+a.hi = प्लेयर में "Go to ayah number" वाले बॉक्स में नंबर लिखिए और कीबोर्ड पर Go दबाइए। वहीं पहुंचकर चलने लगेगा और आयत बोलेगा, जैसे "Al-Baqarah, Ayah 255"।
+| पारे या रुकू में, नंबर उस सूरह की आयत का होता है जो अभी चल रही है।
+| आयत वाले स्लाइडर से भी जा सकते हैं: TalkBack में उस पर ऊपर या नीचे स्वाइप कीजिए, या खींचिए।
+a.rhi = Player mein "Go to ayah number" wale box mein number likhiye aur keyboard par Go dabaiye. Wahin pahunchkar chalne lagega aur ayat bolega, jaise "Al-Baqarah, Ayah 255".
+| Para ya ruku mein, number us surah ki ayat ka hota hai jo abhi chal rahi hai.
+| Ayat wale slider se bhi ja sakte hain: TalkBack mein us par upar ya neeche swipe kijiye, ya kheenchiye.
+a.ur = پلیئر میں "Go to ayah number" والے خانے میں نمبر لکھیے اور کی بورڈ پر Go دبائیے۔ وہیں پہنچ کر چلنے لگے گا اور آیت بولے گا، جیسے "Al-Baqarah, Ayah 255"۔
+| پارے یا رکوع میں، نمبر اس سورہ کی آیت کا ہوتا ہے جو ابھی چل رہی ہے۔
+| آیت والے سلائیڈر سے بھی جا سکتے ہیں: TalkBack میں اس پر اوپر یا نیچے سوائپ کیجیے، یا کھینچیے۔
+related = sliders, repeat_ayah
+
+@topic skip_seconds
+section = Listening | सुनना | Sunna | سننا
+title.en = Rewind or forward 10 seconds
+title.hi = 10 सेकंड पीछे या आगे करना
+title.rhi = 10 second peeche ya aage karna
+title.ur = 10 سیکنڈ پیچھے یا آگے کرنا
+q = rewind 10 seconds
+q = skip forward
+q = go back a little
+q = change the skip interval
+q = 10 second peeche kaise kare
+q = thoda aage kaise kare
+q = rewind ka time kaise badle
+q = 10 सेकंड पीछे
+q = 10 سیکنڈ پیچھے
+a.en = In the player, use "Rewind 10 seconds" and "Forward 10 seconds", on either side of Play.
+| To change how far they jump, go to "You" → "Settings" → "Rewind and forward interval, in seconds" and choose 5, 10, 15, 20, 30, 45 or 60. This also sets the step of the time slider.
+a.hi = प्लेयर में Play के दोनों तरफ़ "Rewind 10 seconds" और "Forward 10 seconds" बटन हैं।
+| ये कितना कूदें, यह बदलने के लिए "You" → "Settings" → "Rewind and forward interval, in seconds" में जाकर 5, 10, 15, 20, 30, 45 या 60 चुनिए। इससे time slider का क़दम भी बदलता है।
+a.rhi = Player mein Play ke dono taraf "Rewind 10 seconds" aur "Forward 10 seconds" button hain.
+| Ye kitna koodein, ye badalne ke liye "You" → "Settings" → "Rewind and forward interval, in seconds" mein jaakar 5, 10, 15, 20, 30, 45 ya 60 chuniye. Isse time slider ka step bhi badalta hai.
+a.ur = پلیئر میں Play کے دونوں طرف "Rewind 10 seconds" اور "Forward 10 seconds" بٹن ہیں۔
+| یہ کتنا کودیں، یہ بدلنے کے لیے "You" → "Settings" → "Rewind and forward interval, in seconds" میں جا کر 5، 10، 15، 20، 30، 45 یا 60 چنیے۔ اس سے time slider کا قدم بھی بدلتا ہے۔
+related = sliders, player_buttons
+
+@topic sliders
+section = Listening | सुनना | Sunna | سننا
+title.en = The time, ayah, ruku and para sliders
+title.hi = time, ayah, ruku और para स्लाइडर
+title.rhi = Time, ayah, ruku aur para slider
+title.ur = time، ayah، ruku اور para سلائیڈر
+q = what are the sliders
+q = how do I use the ayah slider
+q = ruku slider
+q = para slider ruba nisf
+q = hide a slider
+q = slider kaise use kare
+q = slider chhupana hai
+q = ruku slider kya hai
+q = स्लाइडर कैसे इस्तेमाल करें
+q = سلائیڈر کیسے استعمال کریں
+a.en = The player has four sliders that all show the same place in the recitation, so moving one moves the others:
+| • Time slider: "12:30 / 47:05". Each step is the rewind interval.
+| • Ayah slider: "Ayah 5 of 286". Moves by ayat.
+| • Ruku slider: "Ruku 37". Moves by ruku.
+| • Para slider: start, past Ruba, past Nisf, past Thalatha Arba, Khatm.
+| With TalkBack, swipe up or down on a slider to move one step. Without TalkBack, tap or drag on it.
+| In "You" → "Settings" you can change the ayah and ruku steps ("Ayah slider step", "Ruku slider step") and hide any slider under "Sliders in the player".
+a.hi = प्लेयर में चार स्लाइडर हैं जो तिलावत की एक ही जगह दिखाते हैं, इसलिए एक को हिलाने से बाक़ी भी हिलते हैं:
+| • Time slider: "12:30 / 47:05"। हर क़दम rewind के वक़्फ़े जितना।
+| • Ayah slider: "Ayah 5 of 286"। आयत के हिसाब से चलता है।
+| • Ruku slider: "Ruku 37"। रुकू के हिसाब से।
+| • Para slider: शुरू, रुबा के बाद, निस्फ़ के बाद, सुलुस के बाद, ख़त्म।
+| TalkBack में स्लाइडर पर ऊपर या नीचे स्वाइप करने से एक क़दम हिलता है। बिना TalkBack, उस पर टैप करें या खींचें।
+| "You" → "Settings" में आयत और रुकू के क़दम बदल सकते हैं ("Ayah slider step", "Ruku slider step") और "Sliders in the player" में कोई भी स्लाइडर छुपा सकते हैं।
+a.rhi = Player mein chaar slider hain jo tilawat ki ek hi jagah dikhate hain, isliye ek ko hilane se baaki bhi hilte hain:
+| • Time slider: "12:30 / 47:05". Har step rewind ke waqfe jitna.
+| • Ayah slider: "Ayah 5 of 286". Ayat ke hisaab se chalta hai.
+| • Ruku slider: "Ruku 37". Ruku ke hisaab se.
+| • Para slider: shuru, Ruba ke baad, Nisf ke baad, Suls ke baad, Khatm.
+| TalkBack mein slider par upar ya neeche swipe karne se ek step hilta hai. Bina TalkBack, us par tap karein ya kheenchein.
+| "You" → "Settings" mein ayat aur ruku ke step badal sakte hain ("Ayah slider step", "Ruku slider step") aur "Sliders in the player" mein koi bhi slider chhupa sakte hain.
+a.ur = پلیئر میں چار سلائیڈر ہیں جو تلاوت کی ایک ہی جگہ دکھاتے ہیں، اس لیے ایک کو ہلانے سے باقی بھی ہلتے ہیں:
+| • Time slider: "12:30 / 47:05"۔ ہر قدم rewind کے وقفے جتنا۔
+| • Ayah slider: "Ayah 5 of 286"۔ آیت کے حساب سے چلتا ہے۔
+| • Ruku slider: "Ruku 37"۔ رکوع کے حساب سے۔
+| • Para slider: شروع، ربع کے بعد، نصف کے بعد، ثلث کے بعد، ختم۔
+| TalkBack میں سلائیڈر پر اوپر یا نیچے سوائپ کرنے سے ایک قدم ہلتا ہے۔ بغیر TalkBack، اس پر ٹیپ کریں یا کھینچیں۔
+| "You" → "Settings" میں آیت اور رکوع کے قدم بدل سکتے ہیں ("Ayah slider step"، "Ruku slider step") اور "Sliders in the player" میں کوئی بھی سلائیڈر چھپا سکتے ہیں۔
+related = go_to_ayah, skip_seconds, talkback
+
+@topic repeat_ayah
+section = Listening | सुनना | Sunna | سننا
+title.en = Repeat an ayah
+title.hi = आयत दोहराना
+title.rhi = Ayat repeat karna
+title.ur = آیت دہرانا
+q = how do I repeat an ayah
+q = repeat one verse
+q = play an ayah again and again
+q = loop an ayah
+q = listen to the same ayah many times
+q = ayat repeat kaise kare
+q = ek ayat baar baar kaise sune
+q = ayat ko dohrana hai
+q = ek hi ayat chalti rahe
+q = आयत बार बार कैसे सुनें
+q = आयत कैसे दोहराएं
+q = एक आयत रिपीट
+q = آیت بار بار کیسے سنیں
+q = آیت کیسے دہرائیں
+q = ایک آیت ریپیٹ
+q = repeat each ayah 3 times then move to the next
+q = ayat 3 baar repeat karke agli ayat
+q = har ayat teen baar
+a.en = 1. Start the surah in the player and go to the ayah (with "Go to ayah number" or the ayah slider).
+| 2. Turn on the "Repeat ayah" switch. With TalkBack you can also use the action "Repeat this ayah" on the ayah slider.
+| You'll hear "Repeating Ayah 5". The ayah plays the number of times set in Settings, then the next ayah is repeated the same way, and so on. That's ideal for memorizing ayah by ayah.
+| To stop, turn the switch off (or choose "Stop repeating").
+| How many times, a pause between repeats, and playing the ayah before it first are all in "You" → "Settings" → "Repeat".
+a.hi = 1. प्लेयर में सूरह चलाइए और उस आयत पर जाइए ("Go to ayah number" या ayah slider से)।
+| 2. "Repeat ayah" स्विच ऑन कीजिए। TalkBack में ayah slider पर "Repeat this ayah" action भी है।
+| "Repeating Ayah 5" सुनाई देगा। आयत Settings में तय की हुई बार चलेगी, फिर अगली आयत इसी तरह दोहराई जाएगी, और आगे भी। आयत-आयत याद करने के लिए यह बेहतरीन है।
+| रोकने के लिए स्विच बंद कीजिए (या "Stop repeating" चुनिए)।
+| कितनी बार, हर बार के बीच ठहराव, और पहले पिछली आयत चलाना, ये सब "You" → "Settings" → "Repeat" में है।
+a.rhi = 1. Player mein surah chalaiye aur us ayat par jaiye ("Go to ayah number" ya ayah slider se).
+| 2. "Repeat ayah" switch on kijiye. TalkBack mein ayah slider par "Repeat this ayah" action bhi hai.
+| "Repeating Ayah 5" sunai dega. Ayat Settings mein tay ki hui baar chalegi, phir agli ayat isi tarah repeat hogi, aur aage bhi. Ayat-ayat yaad karne ke liye ye behtareen hai.
+| Rokne ke liye switch band kijiye (ya "Stop repeating" chuniye).
+| Kitni baar, har baar ke beech gap, aur pehle pichli ayat chalana, ye sab "You" → "Settings" → "Repeat" mein hai.
+a.ur = 1. پلیئر میں سورہ چلائیے اور اس آیت پر جائیے ("Go to ayah number" یا ayah slider سے)۔
+| 2. "Repeat ayah" سوئچ آن کیجیے۔ TalkBack میں ayah slider پر "Repeat this ayah" action بھی ہے۔
+| "Repeating Ayah 5" سنائی دے گا۔ آیت Settings میں طے کی ہوئی بار چلے گی، پھر اگلی آیت اسی طرح دہرائی جائے گی، اور آگے بھی۔ آیت آیت یاد کرنے کے لیے یہ بہترین ہے۔
+| روکنے کے لیے سوئچ بند کیجیے (یا "Stop repeating" چنیے)۔
+| کتنی بار، ہر بار کے بیچ وقفہ، اور پہلے پچھلی آیت چلانا، یہ سب "You" → "Settings" → "Repeat" میں ہے۔
+related = repeat_settings, repeat_whole, memorize_add
+
+@topic repeat_whole
+section = Listening | सुनना | Sunna | سننا
+title.en = Repeat a whole surah, para or ruku
+title.hi = पूरी सूरह, पारा या रुकू दोहराना
+title.rhi = Poori surah, para ya ruku repeat karna
+title.ur = پوری سورہ، پارہ یا رکوع دہرانا
+q = repeat the whole surah
+q = loop a surah
+q = repeat a ruku
+q = repeat the para
+q = play surah again when it ends
+q = poori surah repeat kaise kare
+q = surah baar baar chalti rahe
+q = ruku repeat kaise kare
+q = पूरी सूरह दोहराना
+q = रुकू कैसे दोहराएं
+q = پوری سورہ دہرانا
+q = رکوع کیسے دہرائیں
+a.en = In the player, turn on the switch "Repeat whole surah". In a para it's "Repeat whole para", and for a ruku from Memorize it's "Repeat whole ruku".
+| It plays the whole thing the number of times set in Settings, with an optional pause between rounds, then pauses and says "Repeats finished."
+| Only one repeat switch can be on at a time: turning this on turns "Repeat ayah" off.
+| To repeat just one ruku, add it to Memorize (long press Play → "Add this ruku to Memorize"), then tap it in the "Memorize" tab.
+a.hi = प्लेयर में "Repeat whole surah" स्विच ऑन कीजिए। पारे में यह "Repeat whole para" होता है, और Memorize से रुकू खोलें तो "Repeat whole ruku"।
+| यह पूरा हिस्सा Settings में तय की हुई बार चलाता है, चाहें तो हर बार के बीच ठहराव के साथ, फिर रुककर "Repeats finished." बोलता है।
+| एक वक़्त में एक ही repeat स्विच ऑन हो सकता है: इसे ऑन करने से "Repeat ayah" बंद हो जाता है।
+| सिर्फ़ एक रुकू दोहराने के लिए उसे Memorize में डालिए ("Play" लंबा दबाइए → "Add this ruku to Memorize"), फिर "Memorize" टैब में उस पर टैप कीजिए।
+a.rhi = Player mein "Repeat whole surah" switch on kijiye. Para mein ye "Repeat whole para" hota hai, aur Memorize se ruku kholein to "Repeat whole ruku".
+| Ye poora hissa Settings mein tay ki hui baar chalata hai, chahein to har baar ke beech gap ke saath, phir rukkar "Repeats finished." bolta hai.
+| Ek waqt mein ek hi repeat switch on ho sakta hai: ise on karne se "Repeat ayah" band ho jata hai.
+| Sirf ek ruku repeat karne ke liye use Memorize mein daaliye ("Play" long press → "Add this ruku to Memorize"), phir "Memorize" tab mein us par tap kijiye.
+a.ur = پلیئر میں "Repeat whole surah" سوئچ آن کیجیے۔ پارے میں یہ "Repeat whole para" ہوتا ہے، اور Memorize سے رکوع کھولیں تو "Repeat whole ruku"۔
+| یہ پورا حصہ Settings میں طے کی ہوئی بار چلاتا ہے، چاہیں تو ہر بار کے بیچ وقفے کے ساتھ، پھر رک کر "Repeats finished." بولتا ہے۔
+| ایک وقت میں ایک ہی repeat سوئچ آن ہو سکتا ہے: اسے آن کرنے سے "Repeat ayah" بند ہو جاتا ہے۔
+| صرف ایک رکوع دہرانے کے لیے اسے Memorize میں ڈالیے ("Play" لمبا دبائیے → "Add this ruku to Memorize")، پھر "Memorize" ٹیب میں اس پر ٹیپ کیجیے۔
+related = repeat_settings, repeat_ayah, memorize_practice
+
+@topic repeat_settings
+section = Listening | सुनना | Sunna | سننا
+title.en = How many times to repeat, and pauses
+title.hi = कितनी बार दोहराना है, और ठहराव
+title.rhi = Kitni baar repeat karna hai, aur gap
+title.ur = کتنی بار دہرانا ہے، اور وقفہ
+q = how many times does it repeat
+q = repeat 10 times
+q = set the repeat count
+q = pause between repeats
+q = play the previous ayah first
+q = repeat forever
+q = kitni baar repeat hoga
+q = 5 baar repeat kaise kare
+q = repeat ke beech gap
+q = pichli ayat pehle chalana
+q = कितनी बार दोहराएगा
+q = दोहराने के बीच ठहराव
+q = کتنی بار دہرائے گا
+q = دہرانے کے بیچ وقفہ
+a.en = Go to "You" → "Settings" → "Repeat":
+| • "Play each repeat": "Until I stop" (the default, repeats forever), "Once", "2 times", "3 times", "5 times", "7 times", "10 times", "20 times" or "50 times".
+| • "Pause before each repeat": "No pause", or 1 to 20 seconds. A pause gives you time to recite it yourself.
+| • "When repeating an ayah, play the ayah before it first": on gives you the lead-in each time, which helps you join ayat together.
+| Changes work straight away, even while playing. When the count is done, playback pauses and says "Repeats finished."
+a.hi = "You" → "Settings" → "Repeat" में जाइए:
+| • "Play each repeat": "Until I stop" (पहले से यही, रोकने तक दोहराता रहेगा), "Once", "2 times", "3 times", "5 times", "7 times", "10 times", "20 times" या "50 times"।
+| • "Pause before each repeat": "No pause", या 1 से 20 सेकंड। ठहराव से आपको ख़ुद दोहराने का वक़्त मिलता है।
+| • "When repeating an ayah, play the ayah before it first": ऑन करने से हर बार पहले पिछली आयत चलती है, इससे आयतें जोड़ने में मदद मिलती है।
+| बदलाव फ़ौरन लागू होते हैं, चलते हुए भी। गिनती पूरी होने पर तिलावत रुकती है और "Repeats finished." बोलती है।
+a.rhi = "You" → "Settings" → "Repeat" mein jaiye:
+| • "Play each repeat": "Until I stop" (pehle se yahi, rokne tak repeat karta rahega), "Once", "2 times", "3 times", "5 times", "7 times", "10 times", "20 times" ya "50 times".
+| • "Pause before each repeat": "No pause", ya 1 se 20 second. Gap se aapko khud dohrane ka waqt milta hai.
+| • "When repeating an ayah, play the ayah before it first": on karne se har baar pehle pichli ayat chalti hai, isse ayatein jodne mein madad milti hai.
+| Badlav foran lagu hote hain, chalte hue bhi. Ginti poori hone par tilawat rukti hai aur "Repeats finished." bolti hai.
+a.ur = "You" → "Settings" → "Repeat" میں جائیے:
+| • "Play each repeat": "Until I stop" (پہلے سے یہی، روکنے تک دہراتا رہے گا)، "Once"، "2 times"، "3 times"، "5 times"، "7 times"، "10 times"، "20 times" یا "50 times"۔
+| • "Pause before each repeat": "No pause"، یا 1 سے 20 سیکنڈ۔ وقفے سے آپ کو خود دہرانے کا وقت ملتا ہے۔
+| • "When repeating an ayah, play the ayah before it first": آن کرنے سے ہر بار پہلے پچھلی آیت چلتی ہے، اس سے آیات جوڑنے میں مدد ملتی ہے۔
+| تبدیلیاں فوراً لاگو ہوتی ہیں، چلتے ہوئے بھی۔ گنتی پوری ہونے پر تلاوت رکتی ہے اور "Repeats finished." بولتی ہے۔
+related = repeat_ayah, repeat_whole, hifz_method
+
+@topic speed
+section = Listening | सुनना | Sunna | سننا
+title.en = Play slower or faster
+title.hi = धीरे या तेज़ चलाना
+title.rhi = Dheere ya tez chalana
+title.ur = آہستہ یا تیز چلانا
+q = how do I slow down the recitation
+q = change playback speed
+q = play faster
+q = recitation is too fast
+q = speed kaise kam kare
+q = dheere kaise chalaye
+q = tilawat bahut tez hai
+q = speed badhana hai
+q = रफ़्तार कैसे कम करें
+q = धीरे कैसे चलाएं
+q = رفتار کیسے کم کریں
+q = آہستہ کیسے چلائیں
+q = make the qari read slower
+q = qari bahut tez padh raha hai
+q = आहिस्ता पढ़वाना है
+a.en = In the player, use the "Speed" slider near the bottom. There are eight speeds: 0.25, 0.5, 0.75, 1 (normal), 1.25, 1.5, 1.75 and 2 times. With TalkBack, swipe up or down on it.
+| The voice keeps its natural pitch. A slower speed is very helpful when learning a new ayah. The speed is remembered.
+a.hi = प्लेयर में नीचे के पास "Speed" स्लाइडर इस्तेमाल कीजिए। आठ रफ़्तारें हैं: 0.25, 0.5, 0.75, 1 (आम), 1.25, 1.5, 1.75 और 2 गुना। TalkBack में उस पर ऊपर या नीचे स्वाइप कीजिए।
+| आवाज़ अपनी असली तरह रहती है। नई आयत सीखते वक़्त धीमी रफ़्तार बहुत काम आती है। रफ़्तार याद रहती है।
+a.rhi = Player mein neeche ke paas "Speed" slider use kijiye. Aath speed hain: 0.25, 0.5, 0.75, 1 (normal), 1.25, 1.5, 1.75 aur 2 guna. TalkBack mein us par upar ya neeche swipe kijiye.
+| Awaz apni asli tarah rehti hai. Nayi ayat seekhte waqt dheemi speed bahut kaam aati hai. Speed yaad rehti hai.
+a.ur = پلیئر میں نیچے کے پاس "Speed" سلائیڈر استعمال کیجیے۔ آٹھ رفتاریں ہیں: 0.25، 0.5، 0.75، 1 (عام)، 1.25، 1.5، 1.75 اور 2 گنا۔ TalkBack میں اس پر اوپر یا نیچے سوائپ کیجیے۔
+| آواز اپنی اصل طرح رہتی ہے۔ نئی آیت سیکھتے وقت دھیمی رفتار بہت کام آتی ہے۔ رفتار یاد رہتی ہے۔
+related = repeat_ayah, sleep_timer
+
+@topic sleep_timer
+section = Listening | सुनना | Sunna | سننا
+title.en = Sleep timer: stop after some minutes
+title.hi = स्लीप टाइमर: कुछ मिनट बाद बंद करना
+title.rhi = Sleep timer: kuch minute baad band karna
+title.ur = سلیپ ٹائمر: کچھ منٹ بعد بند کرنا
+q = sleep timer
+q = stop playing after 30 minutes
+q = listen while falling asleep
+q = auto stop the recitation
+q = sote waqt sunna hai
+q = 30 minute baad band ho jaye
+q = timer kaise lagaye
+q = सोते वक़्त सुनना
+q = टाइमर कैसे लगाएं
+q = سوتے وقت سننا
+q = ٹائمر کیسے لگائیں
+q = listen every night before sleeping
+q = raat ko sote hue surah mulk sunni hai
+q = سونے سے پہلے سننا
+a.en = In the player, press "Sleep timer: off" and choose 5, 10, 15, 30, 45, 60 or 90 minutes. You'll hear "Playback will stop in 30 minutes."
+| The button then shows the time left. When it reaches zero, the recitation pauses, even with the screen off.
+| To cancel, press it again and choose "Off".
+a.hi = प्लेयर में "Sleep timer: off" दबाइए और 5, 10, 15, 30, 45, 60 या 90 मिनट चुनिए। "Playback will stop in 30 minutes." सुनाई देगा।
+| फिर बटन पर बाक़ी वक़्त दिखेगा। वक़्त पूरा होने पर तिलावत रुक जाएगी, स्क्रीन बंद हो तब भी।
+| हटाने के लिए फिर से दबाइए और "Off" चुनिए।
+a.rhi = Player mein "Sleep timer: off" dabaiye aur 5, 10, 15, 30, 45, 60 ya 90 minute chuniye. "Playback will stop in 30 minutes." sunai dega.
+| Phir button par baaki waqt dikhega. Waqt poora hone par tilawat ruk jayegi, screen band ho tab bhi.
+| Hatane ke liye phir se dabaiye aur "Off" chuniye.
+a.ur = پلیئر میں "Sleep timer: off" دبائیے اور 5، 10، 15، 30، 45، 60 یا 90 منٹ چنیے۔ "Playback will stop in 30 minutes." سنائی دے گا۔
+| پھر بٹن پر باقی وقت دکھے گا۔ وقت پورا ہونے پر تلاوت رک جائے گی، اسکرین بند ہو تب بھی۔
+| ہٹانے کے لیے پھر سے دبائیے اور "Off" چنیے۔
+related = background_play, speed
+
+@topic background_play
+section = Listening | सुनना | Sunna | سننا
+title.en = Listen with the screen off
+title.hi = स्क्रीन बंद करके सुनना
+title.rhi = Screen band karke sunna
+title.ur = اسکرین بند کر کے سننا
+q = does it play with the screen off
+q = play in the background
+q = lock screen controls
+q = notification controls
+q = recitation stops when I lock the phone
+q = screen band karke sun sakte hai
+q = background mein kaise chalaye
+q = phone lock karne par band ho jata hai
+q = स्क्रीन बंद करके सुन सकते हैं
+q = بیک گراؤنڈ میں کیسے چلائیں
+q = اسکرین بند کر کے سن سکتے ہیں
+a.en = Yes. Recitation keeps playing with the screen off or while you use other apps, and repeat and the sleep timer keep working.
+| There are play/pause controls in the notification and on the lock screen. The notification shows the ayah, like "Al-Baqarah, Ayah 255", and the reciter.
+| It pauses for phone calls, when another app plays sound, and when headphones are unplugged.
+| On Android 13 and newer, allow notifications when asked, so the controls can show. If your phone stops it in the background, turn off battery saving (battery optimisation) for Hifz Vision in the phone's Settings.
+a.hi = हाँ। स्क्रीन बंद होने पर या दूसरे ऐप चलाते वक़्त भी तिलावत चलती रहती है, और दोहराना और स्लीप टाइमर भी चलते रहते हैं।
+| नोटिफ़िकेशन और लॉक स्क्रीन पर play/pause के कंट्रोल होते हैं। नोटिफ़िकेशन में आयत दिखती है, जैसे "Al-Baqarah, Ayah 255", और क़ारी का नाम।
+| फ़ोन कॉल पर, किसी दूसरे ऐप की आवाज़ चलने पर, और हेडफ़ोन निकालने पर यह रुक जाती है।
+| Android 13 और नए फ़ोन में पूछे जाने पर notifications की इजाज़त दीजिए, ताकि कंट्रोल दिखें। अगर फ़ोन बैकग्राउंड में बंद कर देता है, तो फ़ोन की Settings में Hifz Vision के लिए battery saving (battery optimisation) बंद कीजिए।
+a.rhi = Haan. Screen band hone par ya doosre app chalate waqt bhi tilawat chalti rehti hai, aur repeat aur sleep timer bhi chalte rehte hain.
+| Notification aur lock screen par play/pause ke control hote hain. Notification mein ayat dikhti hai, jaise "Al-Baqarah, Ayah 255", aur qari ka naam.
+| Phone call par, kisi doosre app ki awaz chalne par, aur headphone nikalne par ye ruk jati hai.
+| Android 13 aur naye phone mein poochhe jaane par notifications ki ijazat dijiye, taaki control dikhein. Agar phone background mein band kar deta hai, to phone ki Settings mein Hifz Vision ke liye battery saving (battery optimisation) band kijiye.
+a.ur = جی ہاں۔ اسکرین بند ہونے پر یا دوسری ایپ چلاتے وقت بھی تلاوت چلتی رہتی ہے، اور دہرانا اور سلیپ ٹائمر بھی چلتے رہتے ہیں۔
+| نوٹیفکیشن اور لاک اسکرین پر play/pause کے کنٹرول ہوتے ہیں۔ نوٹیفکیشن میں آیت دکھتی ہے، جیسے "Al-Baqarah, Ayah 255"، اور قاری کا نام۔
+| فون کال پر، کسی دوسری ایپ کی آواز چلنے پر، اور ہیڈفون نکالنے پر یہ رک جاتی ہے۔
+| Android 13 اور نئے فون میں پوچھے جانے پر notifications کی اجازت دیجیے، تاکہ کنٹرول دکھیں۔ اگر فون بیک گراؤنڈ میں بند کر دیتا ہے تو فون کی Settings میں Hifz Vision کے لیے battery saving (battery optimisation) بند کیجیے۔
+related = sleep_timer, listen_problem
+
+@topic audio_quality
+section = Listening | सुनना | Sunna | سننا
+title.en = Audio quality and mobile data
+title.hi = आवाज़ की क्वालिटी और मोबाइल डेटा
+title.rhi = Audio quality aur mobile data
+title.ur = آواز کی کوالٹی اور موبائل ڈیٹا
+q = audio quality
+q = save mobile data
+q = how much data does it use
+q = best quality sound
+q = data saver
+q = data kam kaise kharch ho
+q = awaz ki quality kaise badhaye
+q = kitna data lagta hai
+q = डेटा कम कैसे खर्च हो
+q = क्वालिटी कैसे बदलें
+q = ڈیٹا کم کیسے خرچ ہو
+q = کوالٹی کیسے بدلیں
+a.en = Go to "You" → "Settings" → "Audio quality":
+| • "Automatic" (the default): best quality on Wi-Fi and fast internet, lighter quality on slow mobile data or when the phone's Data Saver is on.
+| • "Always best quality".
+| • "Data saver: always the lighter quality".
+| If the best quality fails, it switches to the lighter one and carries on from the same place. To use no data at all, download what you listen to (on Wi-Fi).
+a.hi = "You" → "Settings" → "Audio quality" में जाइए:
+| • "Automatic" (पहले से यही): Wi-Fi और तेज़ इंटरनेट पर बेहतरीन क्वालिटी, धीमे मोबाइल डेटा पर या फ़ोन का Data Saver ऑन हो तो हल्की क्वालिटी।
+| • "Always best quality"।
+| • "Data saver: always the lighter quality"।
+| अगर बेहतरीन क्वालिटी न चले, तो वह हल्की पर चली जाती है और उसी जगह से जारी रहती है। बिल्कुल डेटा न लगे, इसके लिए जो सुनते हैं उसे (Wi-Fi पर) डाउनलोड कर लीजिए।
+a.rhi = "You" → "Settings" → "Audio quality" mein jaiye:
+| • "Automatic" (pehle se yahi): Wi-Fi aur tez internet par behtareen quality, dheeme mobile data par ya phone ka Data Saver on ho to halki quality.
+| • "Always best quality".
+| • "Data saver: always the lighter quality".
+| Agar behtareen quality na chale, to wo halki par chali jati hai aur usi jagah se jaari rehti hai. Bilkul data na lage, iske liye jo sunte hain use (Wi-Fi par) download kar lijiye.
+a.ur = "You" → "Settings" → "Audio quality" میں جائیے:
+| • "Automatic" (پہلے سے یہی): Wi-Fi اور تیز انٹرنیٹ پر بہترین کوالٹی، دھیمے موبائل ڈیٹا پر یا فون کا Data Saver آن ہو تو ہلکی کوالٹی۔
+| • "Always best quality"۔
+| • "Data saver: always the lighter quality"۔
+| اگر بہترین کوالٹی نہ چلے تو وہ ہلکی پر چلی جاتی ہے اور اسی جگہ سے جاری رہتی ہے۔ بالکل ڈیٹا نہ لگے، اس کے لیے جو سنتے ہیں اسے (Wi-Fi پر) ڈاؤن لوڈ کر لیجیے۔
+related = download_surah, wifi_only
+
+@topic listen_problem
+section = Listening | सुनना | Sunna | سننا
+title.en = Recitation won't play
+title.hi = तिलावत नहीं चल रही
+title.rhi = Tilawat nahi chal rahi
+title.ur = تلاوت نہیں چل رہی
+q = audio not playing
+q = recitation is not working
+q = no sound
+q = it says recitation could not be played
+q = audio nahi chal raha
+q = awaz nahi aa rahi
+q = tilawat nahi chal rahi
+q = ऑडियो नहीं चल रहा
+q = आवाज़ नहीं आ रही
+q = آڈیو نہیں چل رہا
+q = آواز نہیں آ رہی
+a.en = Most often it's the internet. Try these:
+| • Check that you're connected. Anything not downloaded needs internet to stream. If you see "No internet, and … is not downloaded", connect, or download it first.
+| • If only some ayat are downloaded, only those play offline.
+| • Check the phone's media volume, and that headphones or Bluetooth aren't connected somewhere else.
+| • Try another reciter for a moment. If one works, the first reciter's server may be busy; try again later.
+| • If it stops when the screen turns off, see "Listen with the screen off".
+| If nothing helps, send us a message from "You" → "Settings" → "Send feedback or a suggestion".
+a.hi = ज़्यादातर वजह इंटरनेट होता है। यह आज़माइए:
+| • देखिए कि इंटरनेट चल रहा है। जो डाउनलोड नहीं है वह इंटरनेट से चलता है। अगर "No internet, and … is not downloaded" दिखे, तो इंटरनेट चलाइए या पहले डाउनलोड कीजिए।
+| • अगर कुछ ही आयतें डाउनलोड हैं, तो बिना इंटरनेट वही चलेंगी।
+| • फ़ोन का media volume देखिए, और यह कि हेडफ़ोन या ब्लूटूथ कहीं और तो नहीं जुड़ा।
+| • थोड़ी देर के लिए दूसरा क़ारी आज़माइए। अगर वह चले, तो पहले क़ारी का सर्वर व्यस्त हो सकता है; बाद में फिर कोशिश कीजिए।
+| • अगर स्क्रीन बंद होते ही रुक जाए, तो "स्क्रीन बंद करके सुनना" देखिए।
+| कुछ काम न आए तो "You" → "Settings" → "Send feedback or a suggestion" से हमें लिखिए।
+a.rhi = Zyadatar wajah internet hota hai. Ye aazmaiye:
+| • Dekhiye ki internet chal raha hai. Jo download nahi hai wo internet se chalta hai. Agar "No internet, and … is not downloaded" dikhe, to internet chalaiye ya pehle download kijiye.
+| • Agar kuch hi ayatein download hain, to bina internet wahi chalengi.
+| • Phone ka media volume dekhiye, aur ye ki headphone ya Bluetooth kahin aur to nahi juda.
+| • Thodi der ke liye doosra qari aazmaiye. Agar wo chale, to pehle qari ka server busy ho sakta hai; baad mein phir koshish kijiye.
+| • Agar screen band hote hi ruk jaye, to "Screen band karke sunna" dekhiye.
+| Kuch kaam na aaye to "You" → "Settings" → "Send feedback or a suggestion" se humein likhiye.
+a.ur = زیادہ تر وجہ انٹرنیٹ ہوتا ہے۔ یہ آزمائیے:
+| • دیکھیے کہ انٹرنیٹ چل رہا ہے۔ جو ڈاؤن لوڈ نہیں ہے وہ انٹرنیٹ سے چلتا ہے۔ اگر "No internet, and … is not downloaded" دکھے تو انٹرنیٹ چلائیے یا پہلے ڈاؤن لوڈ کیجیے۔
+| • اگر کچھ ہی آیات ڈاؤن لوڈ ہیں تو بغیر انٹرنیٹ وہی چلیں گی۔
+| • فون کا media volume دیکھیے، اور یہ کہ ہیڈفون یا بلوٹوتھ کہیں اور تو نہیں جڑا۔
+| • تھوڑی دیر کے لیے دوسرا قاری آزمائیے۔ اگر وہ چلے تو پہلے قاری کا سرور مصروف ہو سکتا ہے؛ بعد میں پھر کوشش کیجیے۔
+| • اگر اسکرین بند ہوتے ہی رک جائے تو "اسکرین بند کر کے سننا" دیکھیے۔
+| کچھ کام نہ آئے تو "You" → "Settings" → "Send feedback or a suggestion" سے ہمیں لکھیے۔
+related = background_play, download_surah, feedback
+
+# ============================================================================================
+# Downloads
+# ============================================================================================
+
+@topic download_surah
+section = Downloads | डाउनलोड | Download | ڈاؤن لوڈ
+title.en = Download a surah or para for offline
+title.hi = सूरह या पारा ऑफ़लाइन के लिए डाउनलोड करना
+title.rhi = Surah ya para offline ke liye download karna
+title.ur = سورہ یا پارہ آف لائن کے لیے ڈاؤن لوڈ کرنا
+q = how do I download a surah
+q = download for offline
+q = listen without internet
+q = save audio on phone
+q = download a para
+q = surah download kaise kare
+q = bina internet sunne ke liye kya kare
+q = audio phone mein kaise save kare
+q = सूरह डाउनलोड कैसे करें
+q = बिना इंटरनेट कैसे सुनें
+q = سورہ ڈاؤن لوڈ کیسے کریں
+q = بغیر انٹرنیٹ کیسے سنیں
+open = audio
+a.en = 1. Open the "Listen" tab.
+| 2. Long press the surah or para, or with TalkBack open its actions menu.
+| 3. Choose "Download … for offline".
+| It downloads in the background, with progress and a "Cancel" button in the notification ("120 of 286 ayat"). When it's done you'll see "… downloaded for offline listening", and the row says "downloaded".
+| You can also long press "Play" in the player and choose the download from there.
+| Downloads are for the reciter chosen at that moment. By default they wait for Wi-Fi.
+a.hi = 1. "Listen" टैब खोलिए।
+| 2. सूरह या पारे को लंबा दबाइए, या TalkBack में उसका actions मेन्यू खोलिए।
+| 3. "Download … for offline" चुनिए।
+| यह बैकग्राउंड में डाउनलोड होता है, नोटिफ़िकेशन में प्रगति ("120 of 286 ayat") और "Cancel" बटन के साथ। पूरा होने पर "… downloaded for offline listening" दिखेगा, और लाइन पर "downloaded" लिखा होगा।
+| प्लेयर में "Play" लंबा दबाकर भी डाउनलोड चुन सकते हैं।
+| डाउनलोड उस वक़्त चुने हुए क़ारी के होते हैं। पहले से ये Wi-Fi का इंतज़ार करते हैं।
+a.rhi = 1. "Listen" tab kholiye.
+| 2. Surah ya para ko long press kijiye, ya TalkBack mein uska actions menu kholiye.
+| 3. "Download … for offline" chuniye.
+| Ye background mein download hota hai, notification mein progress ("120 of 286 ayat") aur "Cancel" button ke saath. Poora hone par "… downloaded for offline listening" dikhega, aur line par "downloaded" likha hoga.
+| Player mein "Play" long press karke bhi download chun sakte hain.
+| Downloads us waqt chune hue qari ke hote hain. Pehle se ye Wi-Fi ka intezaar karte hain.
+a.ur = 1. "Listen" ٹیب کھولیے۔
+| 2. سورہ یا پارے کو لمبا دبائیے، یا TalkBack میں اس کا actions مینو کھولیے۔
+| 3. "Download … for offline" چنیے۔
+| یہ بیک گراؤنڈ میں ڈاؤن لوڈ ہوتا ہے، نوٹیفکیشن میں پیش رفت ("120 of 286 ayat") اور "Cancel" بٹن کے ساتھ۔ پورا ہونے پر "… downloaded for offline listening" دکھے گا، اور لائن پر "downloaded" لکھا ہوگا۔
+| پلیئر میں "Play" لمبا دبا کر بھی ڈاؤن لوڈ چن سکتے ہیں۔
+| ڈاؤن لوڈ اس وقت چنے ہوئے قاری کے ہوتے ہیں۔ پہلے سے یہ Wi-Fi کا انتظار کرتے ہیں۔
+related = download_whole_quran, wifi_only, delete_downloads
+
+@topic download_whole_quran
+section = Downloads | डाउनलोड | Download | ڈاؤن لوڈ
+title.en = Download the whole Quran
+title.hi = पूरा क़ुरआन डाउनलोड करना
+title.rhi = Poora Quran download karna
+title.ur = پورا قرآن ڈاؤن لوڈ کرنا
+q = download the whole quran
+q = download all surahs at once
+q = complete quran offline
+q = how big is the whole quran
+q = poora quran download kaise kare
+q = saari surah ek saath download
+q = पूरा क़ुरान डाउनलोड
+q = پورا قرآن ڈاؤن لوڈ
+a.en = Go to "You" → "Settings" → "Offline downloads" and press "Download the whole Quran, about 1.7 GB". Confirm with "Download".
+| It downloads all 6236 ayat for the reciter you've chosen. It can take a long time and needs a lot of free space, so use Wi-Fi. You can follow and cancel it in the notification; the ayat already downloaded are kept.
+| The same screen shows how much is downloaded and how much space is free.
+a.hi = "You" → "Settings" → "Offline downloads" में जाइए और "Download the whole Quran, about 1.7 GB" दबाइए। "Download" से पक्का कीजिए।
+| यह आपके चुने हुए क़ारी की सारी 6236 आयतें डाउनलोड करता है। इसमें काफ़ी वक़्त और काफ़ी जगह लगती है, इसलिए Wi-Fi इस्तेमाल कीजिए। नोटिफ़िकेशन में इसे देख और रद्द कर सकते हैं; जो आयतें आ चुकी हैं वे रहती हैं।
+| उसी स्क्रीन पर दिखता है कि कितना डाउनलोड हुआ और फ़ोन में कितनी जगह बची है।
+a.rhi = "You" → "Settings" → "Offline downloads" mein jaiye aur "Download the whole Quran, about 1.7 GB" dabaiye. "Download" se pakka kijiye.
+| Ye aapke chune hue qari ki saari 6236 ayatein download karta hai. Ismein kaafi waqt aur kaafi jagah lagti hai, isliye Wi-Fi use kijiye. Notification mein ise dekh aur cancel kar sakte hain; jo ayatein aa chuki hain wo rehti hain.
+| Usi screen par dikhta hai ki kitna download hua aur phone mein kitni jagah bachi hai.
+a.ur = "You" → "Settings" → "Offline downloads" میں جائیے اور "Download the whole Quran, about 1.7 GB" دبائیے۔ "Download" سے پکا کیجیے۔
+| یہ آپ کے چنے ہوئے قاری کی ساری 6236 آیات ڈاؤن لوڈ کرتا ہے۔ اس میں کافی وقت اور کافی جگہ لگتی ہے، اس لیے Wi-Fi استعمال کیجیے۔ نوٹیفکیشن میں اسے دیکھ اور منسوخ کر سکتے ہیں؛ جو آیات آ چکی ہیں وہ رہتی ہیں۔
+| اسی اسکرین پر دکھتا ہے کہ کتنا ڈاؤن لوڈ ہوا اور فون میں کتنی جگہ بچی ہے۔
+related = download_surah, delete_downloads, space
+
+@topic cancel_download
+section = Downloads | डाउनलोड | Download | ڈاؤن لوڈ
+title.en = Cancel or continue a download
+title.hi = डाउनलोड रद्द करना या जारी रखना
+title.rhi = Download cancel karna ya jaari rakhna
+title.ur = ڈاؤن لوڈ منسوخ کرنا یا جاری رکھنا
+q = cancel a download
+q = stop downloading
+q = download stopped halfway
+q = continue a download
+q = partly downloaded
+q = download kaise roke
+q = download beech mein ruk gaya
+q = adha download hua hai
+q = डाउनलोड कैसे रोकें
+q = डाउनलोड बीच में रुक गया
+q = ڈاؤن لوڈ کیسے روکیں
+q = ڈاؤن لوڈ بیچ میں رک گیا
+a.en = • To cancel: press "Cancel" in the download notification, or long press the surah in "Listen" and choose "Cancel downloading …". To stop every download, use "Cancel all downloads" in "You" → "Settings" → "Offline downloads".
+| • The ayat already downloaded are always kept.
+| • To continue later, long press the surah again and choose "Finish downloading …". It picks up where it stopped.
+| • If a download failed ("some ayat could not be downloaded"), it's usually the internet. Try again later the same way.
+a.hi = • रद्द करने के लिए: डाउनलोड के नोटिफ़िकेशन में "Cancel" दबाइए, या "Listen" में सूरह को लंबा दबाकर "Cancel downloading …" चुनिए। सारे डाउनलोड रोकने के लिए "You" → "Settings" → "Offline downloads" में "Cancel all downloads" है।
+| • जो आयतें आ चुकी हैं, वे हमेशा रहती हैं।
+| • बाद में जारी रखने के लिए सूरह को फिर लंबा दबाइए और "Finish downloading …" चुनिए। वह वहीं से शुरू होगा जहां रुका था।
+| • अगर डाउनलोड नाकाम हुआ ("some ayat could not be downloaded"), तो आम तौर पर वजह इंटरनेट होता है। बाद में इसी तरह फिर कोशिश कीजिए।
+a.rhi = • Cancel karne ke liye: download ke notification mein "Cancel" dabaiye, ya "Listen" mein surah ko long press karke "Cancel downloading …" chuniye. Saare downloads rokne ke liye "You" → "Settings" → "Offline downloads" mein "Cancel all downloads" hai.
+| • Jo ayatein aa chuki hain, wo hamesha rehti hain.
+| • Baad mein jaari rakhne ke liye surah ko phir long press kijiye aur "Finish downloading …" chuniye. Wo wahin se shuru hoga jahan ruka tha.
+| • Agar download fail hua ("some ayat could not be downloaded"), to aam taur par wajah internet hota hai. Baad mein isi tarah phir koshish kijiye.
+a.ur = • منسوخ کرنے کے لیے: ڈاؤن لوڈ کے نوٹیفکیشن میں "Cancel" دبائیے، یا "Listen" میں سورہ کو لمبا دبا کر "Cancel downloading …" چنیے۔ سارے ڈاؤن لوڈ روکنے کے لیے "You" → "Settings" → "Offline downloads" میں "Cancel all downloads" ہے۔
+| • جو آیات آ چکی ہیں وہ ہمیشہ رہتی ہیں۔
+| • بعد میں جاری رکھنے کے لیے سورہ کو پھر لمبا دبائیے اور "Finish downloading …" چنیے۔ وہ وہیں سے شروع ہوگا جہاں رکا تھا۔
+| • اگر ڈاؤن لوڈ ناکام ہوا ("some ayat could not be downloaded") تو عام طور پر وجہ انٹرنیٹ ہوتا ہے۔ بعد میں اسی طرح پھر کوشش کیجیے۔
+related = download_surah, wifi_only
+
+@topic delete_downloads
+section = Downloads | डाउनलोड | Download | ڈاؤن لوڈ
+title.en = Delete downloads to free space
+title.hi = जगह ख़ाली करने के लिए डाउनलोड हटाना
+title.rhi = Jagah khaali karne ke liye downloads hatana
+title.ur = جگہ خالی کرنے کے لیے ڈاؤن لوڈ ہٹانا
+q = delete a download
+q = remove downloaded surah
+q = free up space
+q = delete all downloads
+q = download kaise delete kare
+q = phone ki jagah khali karni hai
+q = downloaded surah kaise hataye
+q = डाउनलोड कैसे डिलीट करें
+q = जगह कैसे ख़ाली करें
+q = ڈاؤن لوڈ کیسے ڈیلیٹ کریں
+q = جگہ کیسے خالی کریں
+a.en = • One surah or para: in "Listen", long press it (or use its TalkBack action) and choose "Delete … download". Confirm with "Delete".
+| • Everything for one reciter: "You" → "Settings" → "Offline downloads" → "Delete all downloads for …".
+| • Everything for every reciter: on the same screen, "Delete all downloads".
+| You can download them again at any time. The "Offline downloads" screen also shows how much space downloads use and how much is free.
+a.hi = • एक सूरह या पारा: "Listen" में उसे लंबा दबाइए (या TalkBack action) और "Delete … download" चुनिए। "Delete" से पक्का कीजिए।
+| • एक क़ारी का सब कुछ: "You" → "Settings" → "Offline downloads" → "Delete all downloads for …"।
+| • सारे क़ारियों का सब कुछ: उसी स्क्रीन पर "Delete all downloads"।
+| आप इन्हें कभी भी दोबारा डाउनलोड कर सकते हैं। "Offline downloads" स्क्रीन यह भी बताती है कि डाउनलोड कितनी जगह ले रहे हैं और कितनी जगह बची है।
+a.rhi = • Ek surah ya para: "Listen" mein use long press kijiye (ya TalkBack action) aur "Delete … download" chuniye. "Delete" se pakka kijiye.
+| • Ek qari ka sab kuch: "You" → "Settings" → "Offline downloads" → "Delete all downloads for …".
+| • Saare qariyon ka sab kuch: usi screen par "Delete all downloads".
+| Aap inhe kabhi bhi dobara download kar sakte hain. "Offline downloads" screen ye bhi batati hai ki downloads kitni jagah le rahe hain aur kitni jagah bachi hai.
+a.ur = • ایک سورہ یا پارہ: "Listen" میں اسے لمبا دبائیے (یا TalkBack action) اور "Delete … download" چنیے۔ "Delete" سے پکا کیجیے۔
+| • ایک قاری کا سب کچھ: "You" → "Settings" → "Offline downloads" → "Delete all downloads for …"۔
+| • سارے قاریوں کا سب کچھ: اسی اسکرین پر "Delete all downloads"۔
+| آپ انہیں کبھی بھی دوبارہ ڈاؤن لوڈ کر سکتے ہیں۔ "Offline downloads" اسکرین یہ بھی بتاتی ہے کہ ڈاؤن لوڈ کتنی جگہ لے رہے ہیں اور کتنی جگہ بچی ہے۔
+related = space, download_surah
+
+@topic wifi_only
+section = Downloads | डाउनलोड | Download | ڈاؤن لوڈ
+title.en = Download on mobile data (Wi-Fi only setting)
+title.hi = मोबाइल डेटा पर डाउनलोड (Wi-Fi only सेटिंग)
+title.rhi = Mobile data par download (Wi-Fi only setting)
+title.ur = موبائل ڈیٹا پر ڈاؤن لوڈ (Wi-Fi only سیٹنگ)
+q = download is waiting for wifi
+q = download on mobile data
+q = download not starting
+q = wifi only setting
+q = download shuru nahi ho raha
+q = mobile data se download kaise kare
+q = wifi ka intezar kar raha hai
+q = मोबाइल डेटा से डाउनलोड
+q = डाउनलोड शुरू नहीं हो रहा
+q = موبائل ڈیٹا سے ڈاؤن لوڈ
+q = ڈاؤن لوڈ شروع نہیں ہو رہا
+a.en = By default, downloads wait for Wi-Fi. If you're on mobile data you'll see "… will download when you connect to Wi-Fi".
+| To download on mobile data, go to "You" → "Settings" and turn off "Download on Wi-Fi only". Waiting downloads start straight away.
+| This setting also applies to the recitation model for "Recite and check".
+a.hi = पहले से डाउनलोड Wi-Fi का इंतज़ार करते हैं। मोबाइल डेटा पर हों तो "… will download when you connect to Wi-Fi" दिखेगा।
+| मोबाइल डेटा पर डाउनलोड के लिए "You" → "Settings" में "Download on Wi-Fi only" बंद कीजिए। रुके हुए डाउनलोड फ़ौरन शुरू हो जाएंगे।
+| यही सेटिंग "Recite and check" के मॉडल पर भी लागू होती है।
+a.rhi = Pehle se downloads Wi-Fi ka intezaar karte hain. Mobile data par hon to "… will download when you connect to Wi-Fi" dikhega.
+| Mobile data par download ke liye "You" → "Settings" mein "Download on Wi-Fi only" band kijiye. Ruke hue downloads foran shuru ho jayenge.
+| Yahi setting "Recite and check" ke model par bhi lagu hoti hai.
+a.ur = پہلے سے ڈاؤن لوڈ Wi-Fi کا انتظار کرتے ہیں۔ موبائل ڈیٹا پر ہوں تو "… will download when you connect to Wi-Fi" دکھے گا۔
+| موبائل ڈیٹا پر ڈاؤن لوڈ کے لیے "You" → "Settings" میں "Download on Wi-Fi only" بند کیجیے۔ رکے ہوئے ڈاؤن لوڈ فوراً شروع ہو جائیں گے۔
+| یہی سیٹنگ "Recite and check" کے ماڈل پر بھی لاگو ہوتی ہے۔
+related = download_surah, audio_quality
+
+@topic space
+section = Downloads | डाउनलोड | Download | ڈاؤن لوڈ
+title.en = How much space downloads take
+title.hi = डाउनलोड कितनी जगह लेते हैं
+title.rhi = Downloads kitni jagah lete hain
+title.ur = ڈاؤن لوڈ کتنی جگہ لیتے ہیں
+q = how much space does it need
+q = not enough free space
+q = storage full
+q = how many mb is a surah
+q = kitni jagah lagegi
+q = phone ki memory full hai
+q = कितनी जगह लगेगी
+q = کتنی جگہ لگے گی
+a.en = The whole Quran for one reciter is about 1.7 GB; a single surah is much smaller. "You" → "Settings" → "Offline downloads" shows exactly how much your downloads use and how much is free on the phone.
+| If the phone is too full you'll see "Not enough free space", with how much is needed. Delete some downloads, or other files, and try again. Translations (about 1.5 MB each) and the recitation model (about 88 MB) are small.
+a.hi = एक क़ारी का पूरा क़ुरआन लगभग 1.7 GB है; एक सूरह इससे बहुत कम। "You" → "Settings" → "Offline downloads" में ठीक-ठीक दिखता है कि डाउनलोड कितनी जगह ले रहे हैं और फ़ोन में कितनी ख़ाली है।
+| फ़ोन भरा हो तो "Not enough free space" दिखेगा, साथ में कितनी जगह चाहिए। कुछ डाउनलोड या दूसरी फ़ाइलें हटाइए और फिर कोशिश कीजिए। तर्जुमे (हर एक लगभग 1.5 MB) और recitation मॉडल (लगभग 88 MB) छोटे हैं।
+a.rhi = Ek qari ka poora Quran lagbhag 1.7 GB hai; ek surah isse bahut kam. "You" → "Settings" → "Offline downloads" mein theek theek dikhta hai ki downloads kitni jagah le rahe hain aur phone mein kitni khaali hai.
+| Phone bhara ho to "Not enough free space" dikhega, saath mein kitni jagah chahiye. Kuch downloads ya doosri files hataiye aur phir koshish kijiye. Tarjume (har ek lagbhag 1.5 MB) aur recitation model (lagbhag 88 MB) chhote hain.
+a.ur = ایک قاری کا پورا قرآن تقریباً 1.7 GB ہے؛ ایک سورہ اس سے بہت کم۔ "You" → "Settings" → "Offline downloads" میں ٹھیک ٹھیک دکھتا ہے کہ ڈاؤن لوڈ کتنی جگہ لے رہے ہیں اور فون میں کتنی خالی ہے۔
+| فون بھرا ہو تو "Not enough free space" دکھے گا، ساتھ میں کتنی جگہ چاہیے۔ کچھ ڈاؤن لوڈ یا دوسری فائلیں ہٹائیے اور پھر کوشش کیجیے۔ ترجمے (ہر ایک تقریباً 1.5 MB) اور recitation ماڈل (تقریباً 88 MB) چھوٹے ہیں۔
+related = delete_downloads, download_whole_quran
+
+# ============================================================================================
+# Memorize (memorizing)
+# ============================================================================================
+
+@topic memorize_add
+section = Memorizing | हिफ़्ज़ | Hifz | حفظ
+title.en = Add an ayah or ruku to your Memorize list
+title.hi = आयत या रुकू को Memorize लिस्ट में डालना
+title.rhi = Ayat ya ruku ko Memorize list mein daalna
+title.ur = آیت یا رکوع کو Memorize فہرست میں ڈالنا
+q = how do I add an ayah to memorize
+q = add to practice list
+q = add a ruku to memorize
+q = save ayah for hifz
+q = memorize list mein kaise daale
+q = ayat practice ke liye kaise add kare
+q = ruku add kaise kare
+q = याद करने के लिए आयत कैसे जोड़ें
+q = रुकू कैसे जोड़ें
+q = حفظ کے لیے آیت کیسے شامل کریں
+q = رکوع کیسے شامل کریں
+a.en = • In the reader: long press an ayah (or use its TalkBack actions) and choose "Add this ayah to Memorize".
+| • In the player: long press "Play" and choose "Add this ayah to Memorize" or "Add this ruku to Memorize". The same actions are on the ayah and ruku sliders with TalkBack.
+| • In "Recite and check": long press a mistake and choose "Add ayah … to Memorize".
+| You'll hear "Added to Memorize." Everything you add is in the "Memorize" tab.
+a.hi = • रीडर में: आयत को लंबा दबाइए (या TalkBack actions) और "Add this ayah to Memorize" चुनिए।
+| • प्लेयर में: "Play" लंबा दबाइए और "Add this ayah to Memorize" या "Add this ruku to Memorize" चुनिए। TalkBack में यही actions आयत और रुकू के स्लाइडर पर भी हैं।
+| • "Recite and check" में: किसी ग़लती को लंबा दबाइए और "Add ayah … to Memorize" चुनिए।
+| "Added to Memorize." सुनाई देगा। जो कुछ जोड़ते हैं वह "Memorize" टैब में मिलता है।
+a.rhi = • Reader mein: ayat ko long press kijiye (ya TalkBack actions) aur "Add this ayah to Memorize" chuniye.
+| • Player mein: "Play" long press kijiye aur "Add this ayah to Memorize" ya "Add this ruku to Memorize" chuniye. TalkBack mein yahi actions ayat aur ruku ke slider par bhi hain.
+| • "Recite and check" mein: kisi galti ko long press kijiye aur "Add ayah … to Memorize" chuniye.
+| "Added to Memorize." sunai dega. Jo kuch jodte hain wo "Memorize" tab mein milta hai.
+a.ur = • ریڈر میں: آیت کو لمبا دبائیے (یا TalkBack actions) اور "Add this ayah to Memorize" چنیے۔
+| • پلیئر میں: "Play" لمبا دبائیے اور "Add this ayah to Memorize" یا "Add this ruku to Memorize" چنیے۔ TalkBack میں یہی actions آیت اور رکوع کے سلائیڈر پر بھی ہیں۔
+| • "Recite and check" میں: کسی غلطی کو لمبا دبائیے اور "Add ayah … to Memorize" چنیے۔
+| "Added to Memorize." سنائی دے گا۔ جو کچھ جوڑتے ہیں وہ "Memorize" ٹیب میں ملتا ہے۔
+related = memorize_practice, hifz_method
+
+@topic memorize_practice
+section = Memorizing | हिफ़्ज़ | Hifz | حفظ
+title.en = Practise from your list (Memorize tab)
+title.hi = अपनी लिस्ट से अभ्यास (Memorize टैब)
+title.rhi = Apni list se practice (Memorize tab)
+title.ur = اپنی فہرست سے مشق (Memorize ٹیب)
+q = where is my memorize list
+q = how do I practise
+q = practice tab
+q = how do I use the practice tab
+q = sort my ayat
+q = how many times have I practised
+q = remove from memorize
+q = practice kaise kare
+q = memorize list kaha hai
+q = practice tab kya hai
+q = list se kaise hataye
+q = अभ्यास कैसे करें
+q = मेरी याद करने वाली लिस्ट कहाँ है
+q = مشق کیسے کریں
+q = میری حفظ کی فہرست کہاں ہے
+open = memorize
+q = memorize tab
+q = memorize tab kya hai
+q = मेमोराइज़ टैब
+a.en = Open the "Memorize" tab. It has two lists, "Ayat" and "Rukus".
+| • Tap an ayah: the player opens on its surah at that ayah, with "Repeat ayah" on.
+| • Tap a ruku: the player plays just that ruku with "Repeat whole ruku" on.
+| • Each tap counts as one practice, so each row says "Not practised yet" or "Practised 3 times, last …".
+| • The "Sort" menu orders them by "Newest added", "Oldest added", "Recently practised" or "Mushaf order".
+| • To remove an item, long press it or use the TalkBack action "Remove from Memorize". A long press removes it straight away.
+| If you sign in with Google, the list and counts are saved online too.
+a.hi = "Memorize" टैब खोलिए। इसमें दो लिस्ट हैं, "Ayat" और "Rukus"।
+| • आयत पर टैप: प्लेयर उसकी सूरह में उसी आयत से खुलेगा, "Repeat ayah" ऑन के साथ।
+| • रुकू पर टैप: प्लेयर सिर्फ़ वही रुकू चलाएगा, "Repeat whole ruku" ऑन के साथ।
+| • हर टैप एक अभ्यास गिना जाता है, इसलिए हर लाइन पर "Not practised yet" या "Practised 3 times, last …" लिखा होता है।
+| • "Sort" मेन्यू से तरतीब बदलिए: "Newest added", "Oldest added", "Recently practised" या "Mushaf order"।
+| • हटाने के लिए उसे लंबा दबाइए या TalkBack action "Remove from Memorize" चुनिए। लंबा दबाते ही वह फ़ौरन हट जाता है।
+| Google से साइन इन करेंगे तो लिस्ट और गिनती ऑनलाइन भी महफ़ूज़ रहेगी।
+a.rhi = "Memorize" tab kholiye. Ismein do list hain, "Ayat" aur "Rukus".
+| • Ayat par tap: player uski surah mein usi ayat se khulega, "Repeat ayah" on ke saath.
+| • Ruku par tap: player sirf wahi ruku chalayega, "Repeat whole ruku" on ke saath.
+| • Har tap ek practice gina jata hai, isliye har line par "Not practised yet" ya "Practised 3 times, last …" likha hota hai.
+| • "Sort" menu se tarteeb badaliye: "Newest added", "Oldest added", "Recently practised" ya "Mushaf order".
+| • Hatane ke liye use long press kijiye ya TalkBack action "Remove from Memorize" chuniye. Long press karte hi wo foran hat jata hai.
+| Google se sign in karenge to list aur ginti online bhi safe rahegi.
+a.ur = "Memorize" ٹیب کھولیے۔ اس میں دو فہرستیں ہیں، "Ayat" اور "Rukus"۔
+| • آیت پر ٹیپ: پلیئر اس کی سورہ میں اسی آیت سے کھلے گا، "Repeat ayah" آن کے ساتھ۔
+| • رکوع پر ٹیپ: پلیئر صرف وہی رکوع چلائے گا، "Repeat whole ruku" آن کے ساتھ۔
+| • ہر ٹیپ ایک مشق گنی جاتی ہے، اس لیے ہر لائن پر "Not practised yet" یا "Practised 3 times, last …" لکھا ہوتا ہے۔
+| • "Sort" مینو سے ترتیب بدلیے: "Newest added"، "Oldest added"، "Recently practised" یا "Mushaf order"۔
+| • ہٹانے کے لیے اسے لمبا دبائیے یا TalkBack action "Remove from Memorize" چنیے۔ لمبا دباتے ہی وہ فوراً ہٹ جاتا ہے۔
+| Google سے سائن ان کریں گے تو فہرست اور گنتی آن لائن بھی محفوظ رہے گی۔
+related = memorize_add, recite_check, hifz_revision
+
+@topic recite_check
+section = Memorizing | हिफ़्ज़ | Hifz | حفظ
+title.en = Recite and check: test your memorization
+title.hi = Recite and check: अपने हिफ़्ज़ का इम्तिहान
+title.rhi = Recite and check: apne hifz ka test
+title.ur = Recite and check: اپنے حفظ کا امتحان
+q = how do I test my memorization
+q = recite and check
+q = check my recitation with the mic
+q = will it tell me my mistakes
+q = recite from memory
+q = apna hifz kaise check kare
+q = zabani sunakar galti kaise pata kare
+q = mic se test kaise kare
+q = recite and check kya hai
+q = हिफ़्ज़ कैसे चेक करें
+q = ज़बानी सुनाकर ग़लती
+q = حفظ کیسے چیک کریں
+q = زبانی سنا کر غلطی
+open = memorize
+a.en = 1. Open the "Memorize" tab and press "Recite and check (test)".
+| 2. Press "Surah: …" and choose the surah you want to recite.
+| 3. Press "Start". The first time, it asks to download the recitation model (about 88 MB, once) and to use the microphone.
+| 4. Wait for the short vibration ("Listening. Recite now."), then recite from memory.
+| 5. When it thinks you made a mistake, the phone vibrates once; just carry on. It tells you which ayah you're on.
+| 6. It stops by itself at the end of the surah, or press "Stop".
+| Then it lists the mistakes ("Ayah 3, word 2: … was expected, heard …") and words to check, and what it heard.
+| Earphones help. This is a test version, so it can be wrong sometimes; treat it as a helper, not a teacher.
+a.hi = 1. "Memorize" टैब खोलिए और "Recite and check (test)" दबाइए।
+| 2. "Surah: …" दबाकर वह सूरह चुनिए जो सुनानी है।
+| 3. "Start" दबाइए। पहली बार यह recitation मॉडल डाउनलोड करने (लगभग 88 MB, एक बार) और माइक की इजाज़त मांगेगा।
+| 4. छोटी सी वाइब्रेशन ("Listening. Recite now.") का इंतज़ार कीजिए, फिर ज़बानी पढ़िए।
+| 5. जब उसे लगे कि ग़लती हुई, फ़ोन एक बार वाइब्रेट करेगा; बस पढ़ते रहिए। वह बताता है कि आप किस आयत पर हैं।
+| 6. सूरह ख़त्म होने पर ख़ुद रुक जाता है, या "Stop" दबाइए।
+| फिर वह ग़लतियों की लिस्ट देता है ("Ayah 3, word 2: … was expected, heard …"), जांचने वाले लफ़्ज़, और उसने क्या सुना।
+| ईयरफ़ोन से मदद मिलती है। यह टेस्ट वर्जन है, कभी-कभी ग़लत भी हो सकता है; इसे मददगार समझिए, उस्ताद नहीं।
+a.rhi = 1. "Memorize" tab kholiye aur "Recite and check (test)" dabaiye.
+| 2. "Surah: …" dabakar wo surah chuniye jo sunani hai.
+| 3. "Start" dabaiye. Pehli baar ye recitation model download karne (lagbhag 88 MB, ek baar) aur mic ki ijazat maangega.
+| 4. Chhoti si vibration ("Listening. Recite now.") ka intezaar kijiye, phir zabani padhiye.
+| 5. Jab use lage ki galti hui, phone ek baar vibrate karega; bas padhte rahiye. Wo batata hai ki aap kis ayat par hain.
+| 6. Surah khatam hone par khud ruk jata hai, ya "Stop" dabaiye.
+| Phir wo galtiyon ki list deta hai ("Ayah 3, word 2: … was expected, heard …"), check karne wale lafz, aur usne kya suna.
+| Earphone se madad milti hai. Ye test version hai, kabhi kabhi galat bhi ho sakta hai; ise madadgar samjhiye, ustad nahi.
+a.ur = 1. "Memorize" ٹیب کھولیے اور "Recite and check (test)" دبائیے۔
+| 2. "Surah: …" دبا کر وہ سورہ چنیے جو سنانی ہے۔
+| 3. "Start" دبائیے۔ پہلی بار یہ recitation ماڈل ڈاؤن لوڈ کرنے (تقریباً 88 MB، ایک بار) اور مائیک کی اجازت مانگے گا۔
+| 4. چھوٹی سی وائبریشن ("Listening. Recite now.") کا انتظار کیجیے، پھر زبانی پڑھیے۔
+| 5. جب اسے لگے کہ غلطی ہوئی، فون ایک بار وائبریٹ کرے گا؛ بس پڑھتے رہیے۔ وہ بتاتا ہے کہ آپ کس آیت پر ہیں۔
+| 6. سورہ ختم ہونے پر خود رک جاتا ہے، یا "Stop" دبائیے۔
+| پھر وہ غلطیوں کی فہرست دیتا ہے ("Ayah 3, word 2: … was expected, heard …")، جانچنے والے الفاظ، اور اس نے کیا سنا۔
+| ایئرفون سے مدد ملتی ہے۔ یہ ٹیسٹ ورژن ہے، کبھی کبھی غلط بھی ہو سکتا ہے؛ اسے مددگار سمجھیے، استاد نہیں۔
+related = recite_results, recite_problem, memorize_add
+
+@topic recite_results
+section = Memorizing | हिफ़्ज़ | Hifz | حفظ
+title.en = Understanding the mistakes list
+title.hi = ग़लतियों की लिस्ट को समझना
+title.rhi = Galtiyon ki list ko samajhna
+title.ur = غلطیوں کی فہرست کو سمجھنا
+q = what do the mistakes mean
+q = what is a word to check
+q = it says skipped
+q = expected heard meaning
+q = galtiyon ka matlab kya hai
+q = word to check kya hai
+q = skipped ka matlab
+q = ग़लतियों का मतलब
+q = غلطیوں کا مطلب
+a.en = After "Recite and check", under "Mistakes and words to check":
+| • "skipped …": you left out that word, or several words.
+| • "… was expected, heard …": a different word was heard in that place.
+| • "jumped ahead, leaving out … words": you skipped part of the ayah.
+| • "to check": it isn't sure. Your word was unclear, so listen to that ayah and check it yourself. These don't vibrate.
+| • "The microphone opened while you were already reciting": start after the vibration next time.
+| Long press any mistake to add that ayah to your Memorize list. Under "What the app heard" you can see the Arabic it recognised.
+a.hi = "Recite and check" के बाद, "Mistakes and words to check" के नीचे:
+| • "skipped …": आपने वह लफ़्ज़, या कई लफ़्ज़, छोड़ दिए।
+| • "… was expected, heard …": उस जगह कोई दूसरा लफ़्ज़ सुनाई दिया।
+| • "jumped ahead, leaving out … words": आपने आयत का कुछ हिस्सा छोड़ दिया।
+| • "to check": उसे पक्का यक़ीन नहीं। आपका लफ़्ज़ साफ़ नहीं था, उस आयत को सुनकर ख़ुद जांच लीजिए। इन पर वाइब्रेशन नहीं होती।
+| • "The microphone opened while you were already reciting": अगली बार वाइब्रेशन के बाद शुरू कीजिए।
+| किसी ग़लती को लंबा दबाकर वह आयत Memorize लिस्ट में डाल सकते हैं। "What the app heard" में दिखता है कि उसने कौन सी अरबी पहचानी।
+a.rhi = "Recite and check" ke baad, "Mistakes and words to check" ke neeche:
+| • "skipped …": aapne wo lafz, ya kai lafz, chhod diye.
+| • "… was expected, heard …": us jagah koi doosra lafz sunai diya.
+| • "jumped ahead, leaving out … words": aapne ayat ka kuch hissa chhod diya.
+| • "to check": use pakka yakeen nahi. Aapka lafz saaf nahi tha, us ayat ko sunkar khud check kar lijiye. In par vibration nahi hoti.
+| • "The microphone opened while you were already reciting": agli baar vibration ke baad shuru kijiye.
+| Kisi galti ko long press karke wo ayat Memorize list mein daal sakte hain. "What the app heard" mein dikhta hai ki usne kaunsi Arabic pehchani.
+a.ur = "Recite and check" کے بعد، "Mistakes and words to check" کے نیچے:
+| • "skipped …": آپ نے وہ لفظ، یا کئی الفاظ، چھوڑ دیے۔
+| • "… was expected, heard …": اس جگہ کوئی دوسرا لفظ سنائی دیا۔
+| • "jumped ahead, leaving out … words": آپ نے آیت کا کچھ حصہ چھوڑ دیا۔
+| • "to check": اسے پکا یقین نہیں۔ آپ کا لفظ صاف نہیں تھا، اس آیت کو سن کر خود جانچ لیجیے۔ ان پر وائبریشن نہیں ہوتی۔
+| • "The microphone opened while you were already reciting": اگلی بار وائبریشن کے بعد شروع کیجیے۔
+| کسی غلطی کو لمبا دبا کر وہ آیت Memorize فہرست میں ڈال سکتے ہیں۔ "What the app heard" میں دکھتا ہے کہ اس نے کون سی عربی پہچانی۔
+related = recite_check, memorize_add
+
+@topic recite_problem
+section = Memorizing | हिफ़्ज़ | Hifz | حفظ
+title.en = Recite and check isn't hearing me well
+title.hi = Recite and check ठीक से नहीं सुन रहा
+title.rhi = Recite and check theek se nahi sun raha
+title.ur = Recite and check ٹھیک سے نہیں سن رہا
+q = recite and check is not working
+q = it shows mistakes I did not make
+q = the model did not download
+q = microphone permission
+q = it cannot hear me
+q = recite and check kaam nahi kar raha
+q = bina galti ke galti bata raha hai
+q = model download nahi hua
+q = mic ki permission
+q = रिसाइट एंड चेक काम नहीं कर रहा
+q = माइक की इजाज़त
+q = مائیک کی اجازت
+a.en = • Recite in a quiet room, hold the phone close, or use earphones with a mic. If it says your voice is hard to hear over the room, move closer or recite a little louder.
+| • Start reciting only after the vibration.
+| • If the model didn't download, check your internet. On mobile data, turn off "Download on Wi-Fi only" in Settings, then press "Start" again.
+| • If you refused the microphone, allow it in the phone's Settings, under Apps → Hifz Vision → Permissions.
+| • "Check the model" tests it with a built-in recitation, without the mic.
+| • Still wrong? Press "Copy test report" and send it to us with "Send feedback or a suggestion". It's a test version and your reports help improve it.
+| Your recitation is checked on the phone only; nothing is sent online. The last recording stays on your phone, only so you can share it yourself with "Share last recording".
+a.hi = • शांत कमरे में पढ़िए, फ़ोन पास रखिए, या माइक वाले ईयरफ़ोन इस्तेमाल कीजिए। अगर वह कहे कि आपकी आवाज़ कमरे के शोर में मुश्किल से सुनाई दे रही है, तो पास आइए या थोड़ा ऊंचा पढ़िए।
+| • वाइब्रेशन के बाद ही पढ़ना शुरू कीजिए।
+| • अगर मॉडल डाउनलोड नहीं हुआ, तो इंटरनेट देखिए। मोबाइल डेटा पर हैं तो Settings में "Download on Wi-Fi only" बंद कीजिए, फिर "Start" दबाइए।
+| • अगर माइक की इजाज़त मना कर दी थी, तो फ़ोन की Settings में Apps → Hifz Vision → Permissions में इजाज़त दीजिए।
+| • "Check the model" उसे बिना माइक, एक पहले से रखी तिलावत से जांचता है।
+| • फिर भी ग़लत? "Copy test report" दबाइए और "Send feedback or a suggestion" से हमें भेजिए। यह टेस्ट वर्जन है, आपकी रिपोर्ट इसे बेहतर बनाती है।
+| आपकी तिलावत सिर्फ़ फ़ोन पर जांची जाती है; कुछ भी ऑनलाइन नहीं भेजा जाता। आख़िरी रिकॉर्डिंग आपके फ़ोन में रहती है, सिर्फ़ इसलिए कि आप ख़ुद "Share last recording" से भेज सकें।
+a.rhi = • Shaant kamre mein padhiye, phone paas rakhiye, ya mic wale earphone use kijiye. Agar wo kahe ki aapki awaz kamre ke shor mein mushkil se sunai de rahi hai, to paas aaiye ya thoda ooncha padhiye.
+| • Vibration ke baad hi padhna shuru kijiye.
+| • Agar model download nahi hua, to internet dekhiye. Mobile data par hain to Settings mein "Download on Wi-Fi only" band kijiye, phir "Start" dabaiye.
+| • Agar mic ki ijazat mana kar di thi, to phone ki Settings mein Apps → Hifz Vision → Permissions mein ijazat dijiye.
+| • "Check the model" use bina mic, ek pehle se rakhi tilawat se check karta hai.
+| • Phir bhi galat? "Copy test report" dabaiye aur "Send feedback or a suggestion" se humein bhejiye. Ye test version hai, aapki report ise behtar banati hai.
+| Aapki tilawat sirf phone par check hoti hai; kuch bhi online nahi bheja jata. Aakhri recording aapke phone mein rehti hai, sirf isliye ki aap khud "Share last recording" se bhej sakein.
+a.ur = • پرسکون کمرے میں پڑھیے، فون پاس رکھیے، یا مائیک والے ایئرفون استعمال کیجیے۔ اگر وہ کہے کہ آپ کی آواز کمرے کے شور میں مشکل سے سنائی دے رہی ہے تو پاس آئیے یا تھوڑا اونچا پڑھیے۔
+| • وائبریشن کے بعد ہی پڑھنا شروع کیجیے۔
+| • اگر ماڈل ڈاؤن لوڈ نہیں ہوا تو انٹرنیٹ دیکھیے۔ موبائل ڈیٹا پر ہیں تو Settings میں "Download on Wi-Fi only" بند کیجیے، پھر "Start" دبائیے۔
+| • اگر مائیک کی اجازت منع کر دی تھی تو فون کی Settings میں Apps → Hifz Vision → Permissions میں اجازت دیجیے۔
+| • "Check the model" اسے بغیر مائیک، ایک پہلے سے رکھی تلاوت سے جانچتا ہے۔
+| • پھر بھی غلط؟ "Copy test report" دبائیے اور "Send feedback or a suggestion" سے ہمیں بھیجیے۔ یہ ٹیسٹ ورژن ہے، آپ کی رپورٹ اسے بہتر بناتی ہے۔
+| آپ کی تلاوت صرف فون پر جانچی جاتی ہے؛ کچھ بھی آن لائن نہیں بھیجا جاتا۔ آخری ریکارڈنگ آپ کے فون میں رہتی ہے، صرف اس لیے کہ آپ خود "Share last recording" سے بھیج سکیں۔
+related = recite_check, feedback
+
+# ============================================================================================
+# Hifz tips (general practice advice, not religious rulings)
+# ============================================================================================
+
+@topic hifz_method
+section = Hifz tips | हिफ़्ज़ के सुझाव | Hifz tips | حفظ کے مشورے
+title.en = How to memorize a new lesson (sabaq) with the app
+title.hi = ऐप से नया सबक़ कैसे याद करें
+title.rhi = App se naya sabaq kaise yaad karein
+title.ur = ایپ سے نیا سبق کیسے یاد کریں
+q = how do I memorize quran
+q = tips to memorize faster
+q = best way to do hifz
+q = how to learn a new sabaq
+q = how to memorize an ayah
+q = quran yaad kaise kare
+q = jaldi yaad kaise kare
+q = hifz karne ka tarika
+q = naya sabaq kaise yaad kare
+q = ayat yaad nahi hoti
+q = क़ुरान याद कैसे करें
+q = हिफ़्ज़ का तरीक़ा
+q = नया सबक़ कैसे याद करें
+q = قرآن یاد کیسے کریں
+q = حفظ کا طریقہ
+q = نیا سبق کیسے یاد کریں
+a.en = Many huffaz learn a new lesson (sabaq) like this. If you have a teacher, follow their method first.
+| 1. Listen first. Play the ayah with "Repeat ayah" on and "Play each repeat" set to 5 or 10, at speed 0.75 if it's new to you. Listen closely to every word.
+| 2. Read along. Open the same surah in "Read" while it plays and follow the words.
+| 3. Recite with it, then without it. Set "Pause before each repeat" to a few seconds and recite in the gap.
+| 4. Join the ayat. Turn on "When repeating an ayah, play the ayah before it first", so each new ayah is joined to the one before.
+| 5. Test yourself with "Recite and check", and add the weak ayat to your Memorize list.
+| A little every day works better than a lot once a week. Fresh morning time, after Fajr, is the time many people find easiest.
+a.hi = बहुत से हुफ़्फ़ाज़ नया सबक़ ऐसे याद करते हैं। अगर आपके उस्ताद हैं, तो पहले उन्हीं का तरीक़ा मानिए।
+| 1. पहले सुनिए। आयत को "Repeat ayah" ऑन करके चलाइए, "Play each repeat" को 5 या 10 पर रखिए, और नई हो तो रफ़्तार 0.75 कीजिए। हर लफ़्ज़ ध्यान से सुनिए।
+| 2. साथ में पढ़िए। चलते वक़्त वही सूरह "Read" में खोलिए और लफ़्ज़ों के साथ चलिए।
+| 3. साथ में पढ़िए, फिर बिना सुने। "Pause before each repeat" को कुछ सेकंड रखिए और उस ठहराव में ख़ुद पढ़िए।
+| 4. आयतें जोड़िए। "When repeating an ayah, play the ayah before it first" ऑन कीजिए, ताकि हर नई आयत पिछली से जुड़े।
+| 5. "Recite and check" से अपना इम्तिहान लीजिए, और कमज़ोर आयतें Memorize लिस्ट में डालिए।
+| रोज़ थोड़ा, हफ़्ते में एक बार बहुत से बेहतर है। बहुत से लोगों को फ़ज्र के बाद सुबह का ताज़ा वक़्त सबसे आसान लगता है।
+a.rhi = Bahut se huffaz naya sabaq aise yaad karte hain. Agar aapke ustad hain, to pehle unhi ka tareeqa maaniye.
+| 1. Pehle suniye. Ayat ko "Repeat ayah" on karke chalaiye, "Play each repeat" ko 5 ya 10 par rakhiye, aur nayi ho to speed 0.75 kijiye. Har lafz dhyaan se suniye.
+| 2. Saath mein padhiye. Chalte waqt wahi surah "Read" mein kholiye aur lafzon ke saath chaliye.
+| 3. Saath mein padhiye, phir bina sune. "Pause before each repeat" ko kuch second rakhiye aur us gap mein khud padhiye.
+| 4. Ayatein jodiye. "When repeating an ayah, play the ayah before it first" on kijiye, taaki har nayi ayat pichli se jude.
+| 5. "Recite and check" se apna test lijiye, aur kamzor ayatein Memorize list mein daaliye.
+| Roz thoda, hafte mein ek baar bahut se behtar hai. Bahut se logon ko Fajr ke baad subah ka taaza waqt sabse aasan lagta hai.
+a.ur = بہت سے حفاظ نیا سبق ایسے یاد کرتے ہیں۔ اگر آپ کے استاد ہیں تو پہلے انہی کا طریقہ مانیے۔
+| 1. پہلے سنیے۔ آیت کو "Repeat ayah" آن کر کے چلائیے، "Play each repeat" کو 5 یا 10 پر رکھیے، اور نئی ہو تو رفتار 0.75 کیجیے۔ ہر لفظ دھیان سے سنیے۔
+| 2. ساتھ میں پڑھیے۔ چلتے وقت وہی سورہ "Read" میں کھولیے اور الفاظ کے ساتھ چلیے۔
+| 3. ساتھ میں پڑھیے، پھر بغیر سنے۔ "Pause before each repeat" کو کچھ سیکنڈ رکھیے اور اس وقفے میں خود پڑھیے۔
+| 4. آیات جوڑیے۔ "When repeating an ayah, play the ayah before it first" آن کیجیے، تاکہ ہر نئی آیت پچھلی سے جڑے۔
+| 5. "Recite and check" سے اپنا امتحان لیجیے، اور کمزور آیات Memorize فہرست میں ڈالیے۔
+| روز تھوڑا، ہفتے میں ایک بار بہت سے بہتر ہے۔ بہت سے لوگوں کو فجر کے بعد صبح کا تازہ وقت سب سے آسان لگتا ہے۔
+related = hifz_revision, repeat_settings, recite_check
+
+@topic hifz_revision
+section = Hifz tips | हिफ़्ज़ के सुझाव | Hifz tips | حفظ کے مشورے
+title.en = Revision: keeping what you've memorized
+title.hi = दौर: याद किया हुआ पक्का रखना
+title.rhi = Daur: yaad kiya hua pakka rakhna
+title.ur = دور: یاد کیا ہوا پکا رکھنا
+q = how do I revise
+q = I keep forgetting what I memorized
+q = revision plan
+q = sabaq sabqi manzil
+q = how to keep my hifz strong
+q = bhool jata hoon kya kare
+q = dohraai kaise kare
+q = daur kaise kare
+q = purana sabaq yaad kaise rakhe
+q = मैं भूल जाता हूँ
+q = दौर कैसे करें
+q = पुराना सबक़ कैसे याद रखें
+q = میں بھول جاتا ہوں
+q = دور کیسے کریں
+q = پرانا سبق کیسے یاد رکھیں
+a.en = A common way, used in many madrasas, has three parts every day:
+| • Sabaq: today's new lesson.
+| • Sabqi: the last few days' lessons, so the new part settles.
+| • Manzil: older parts, in a cycle, so you go round everything you know every week or two.
+| How the app helps:
+| • Keep weak ayat and rukus in the "Memorize" tab. Sort by "Recently practised" to see what you haven't touched for longest.
+| • For sabqi and manzil, play whole rukus or surahs with "Repeat whole surah" and recite along, or recite them in "Recite and check".
+| • Listening during the day, with the screen off, also keeps it fresh.
+| Revision is what keeps hifz strong, so never let a day pass without some.
+a.hi = एक आम तरीक़ा, जो बहुत से मदरसों में चलता है, उसमें रोज़ तीन हिस्से होते हैं:
+| • सबक़: आज का नया हिस्सा।
+| • सबक़ी: पिछले कुछ दिनों के सबक़, ताकि नया हिस्सा पक्का हो।
+| • मंज़िल: पुराने हिस्से, बारी-बारी, ताकि हर एक-दो हफ़्ते में सब कुछ दोहरा लें।
+| ऐप कैसे मदद करता है:
+| • कमज़ोर आयतें और रुकू "Memorize" टैब में रखिए। "Recently practised" से तरतीब दीजिए ताकि दिखे कि किसे सबसे ज़्यादा दिन से नहीं छुआ।
+| • सबक़ी और मंज़िल के लिए पूरे रुकू या सूरह "Repeat whole surah" के साथ चलाइए और साथ पढ़िए, या "Recite and check" में सुनाइए।
+| • दिन में स्क्रीन बंद करके सुनते रहने से भी ताज़ा रहता है।
+| दौर ही हिफ़्ज़ को पक्का रखता है, इसलिए कोई दिन उसके बिना न जाने दीजिए।
+a.rhi = Ek aam tareeqa, jo bahut se madrason mein chalta hai, usmein roz teen hisse hote hain:
+| • Sabaq: aaj ka naya hissa.
+| • Sabqi: pichhle kuch dinon ke sabaq, taaki naya hissa pakka ho.
+| • Manzil: purane hisse, baari baari, taaki har ek-do hafte mein sab kuch dohra lein.
+| App kaise madad karta hai:
+| • Kamzor ayatein aur ruku "Memorize" tab mein rakhiye. "Recently practised" se tarteeb dijiye taaki dikhe ki kise sabse zyada din se nahi chhua.
+| • Sabqi aur manzil ke liye poore ruku ya surah "Repeat whole surah" ke saath chalaiye aur saath padhiye, ya "Recite and check" mein sunaiye.
+| • Din mein screen band karke sunte rehne se bhi taaza rehta hai.
+| Daur hi hifz ko pakka rakhta hai, isliye koi din uske bina na jaane dijiye.
+a.ur = ایک عام طریقہ، جو بہت سے مدارس میں چلتا ہے، اس میں روز تین حصے ہوتے ہیں:
+| • سبق: آج کا نیا حصہ۔
+| • سبقی: پچھلے کچھ دنوں کے سبق، تاکہ نیا حصہ پکا ہو۔
+| • منزل: پرانے حصے، باری باری، تاکہ ہر ایک دو ہفتے میں سب کچھ دہرا لیں۔
+| ایپ کیسے مدد کرتی ہے:
+| • کمزور آیات اور رکوع "Memorize" ٹیب میں رکھیے۔ "Recently practised" سے ترتیب دیجیے تاکہ دکھے کہ کسے سب سے زیادہ دن سے نہیں چھوا۔
+| • سبقی اور منزل کے لیے پورے رکوع یا سورہ "Repeat whole surah" کے ساتھ چلائیے اور ساتھ پڑھیے، یا "Recite and check" میں سنائیے۔
+| • دن میں اسکرین بند کر کے سنتے رہنے سے بھی تازہ رہتا ہے۔
+| دور ہی حفظ کو پکا رکھتا ہے، اس لیے کوئی دن اس کے بغیر نہ جانے دیجیے۔
+related = hifz_method, memorize_practice, repeat_whole
+
+@topic hifz_coach
+section = Hifz tips | हिफ़्ज़ के सुझाव | Hifz tips | حفظ کے مشورے
+title.en = Hifzy as your revision coach
+title.hi = Hifzy आपका दौर का कोच
+title.rhi = Hifzy aapka daur ka coach
+title.ur = Hifzy آپ کا دور کا کوچ
+q = what should I revise today
+q = what is due for revision
+q = remind me to revise every day
+q = aaj kya dohrana hai
+q = roz yaad dilao
+q = आज क्या दोहराना है
+q = آج کیا دہرانا ہے
+a.en = Ask Hifzy "What should I revise today?" It looks at your Memorize list and says what is overdue, what is due today and what is new.
+| • Each item comes back after a gap that grows as you practise it: after 1, 2, 4, 7 and 14 days, then every 30 days.
+| • Say "Start the first one" and it opens the practice in the player, each ayah repeated, and counts it as practised.
+| • "Remind me to revise every day at 6 am" sets a daily reminder. It only comes on days when something is waiting. "Turn off the revision reminder" stops it.
+| • "Test me on Surah Mulk" opens Recite and check, to recite from memory.
+| Revising steadily what you already know comes before new lessons. Missed a day? Just carry on.
+a.hi = Hifzy से पूछिए "आज क्या दोहराना है?" यह आपकी Memorize लिस्ट देखकर बताता है क्या बहुत देर से रह गया है, क्या आज करना है और क्या नया है।
+| • हर चीज़ एक वक़्फ़े के बाद लौटती है जो अभ्यास के साथ बढ़ता है: 1, 2, 4, 7 और 14 दिन बाद, फिर हर 30 दिन।
+| • कहिए "पहली वाली शुरू करो", तो यह प्लेयर में अभ्यास खोलता है, हर आयत दोहराते हुए, और उसे अभ्यास किया हुआ गिनता है।
+| • "रोज़ सुबह 6 बजे दोहराने की याद दिलाओ" रोज़ की याद दिलाने वाली सूचना लगाता है। यह सिर्फ़ उन दिनों आती है जब कुछ बाक़ी हो। "दोहराने की याद दिलाना बंद करो" से बंद।
+| • "सूरह मुल्क पर मेरा टेस्ट लो" Recite and check खोलता है, ज़बानी पढ़ने के लिए।
+| जो याद है उसका लगातार दौर नए सबक़ से पहले है। एक दिन छूट गया? बस आगे बढ़िए।
+a.rhi = Hifzy se poochiye "aaj kya dohrana hai?" Ye aapki Memorize list dekhkar batata hai kya bahut der se reh gaya hai, kya aaj karna hai aur kya naya hai.
+| • Har cheez ek waqfe ke baad lautti hai jo practice ke saath badhta hai: 1, 2, 4, 7 aur 14 din baad, phir har 30 din.
+| • Kahiye "pehli wali shuru karo", to ye player mein practice kholta hai, har ayat dohrate hue, aur use practice kiya hua ginta hai.
+| • "Roz subah 6 baje dohrane ki yaad dilao" roz ka reminder lagata hai. Ye sirf un dino aata hai jab kuch baaki ho. "Dohrane ka reminder band karo" se band.
+| • "Surah Mulk par mera test lo" Recite and check kholta hai, zabani padhne ke liye.
+| Jo yaad hai uska lagatar daur naye sabaq se pehle hai. Ek din chhoot gaya? Bas aage badhiye.
+a.ur = Hifzy سے پوچھیے "آج کیا دہرانا ہے؟" یہ آپ کی Memorize فہرست دیکھ کر بتاتا ہے کیا بہت دیر سے رہ گیا ہے، کیا آج کرنا ہے اور کیا نیا ہے۔
+| • ہر چیز ایک وقفے کے بعد لوٹتی ہے جو مشق کے ساتھ بڑھتا ہے: 1، 2، 4، 7 اور 14 دن بعد، پھر ہر 30 دن۔
+| • کہیے "پہلی والی شروع کرو"، تو یہ پلیئر میں مشق کھولتا ہے، ہر آیت دہراتے ہوئے، اور اسے مشق کی ہوئی گنتا ہے۔
+| • "روز صبح 6 بجے دہرانے کی یاد دلاؤ" روزانہ کی یاد دہانی لگاتا ہے۔ یہ صرف ان دنوں آتی ہے جب کچھ باقی ہو۔ "دہرانے کی یاد دہانی بند کرو" سے بند۔
+| • "سورہ ملک پر میرا ٹیسٹ لو" Recite and check کھولتا ہے، زبانی پڑھنے کے لیے۔
+| جو یاد ہے اس کا مسلسل دور نئے سبق سے پہلے ہے۔ ایک دن چھوٹ گیا؟ بس آگے بڑھیے۔
+related = hifz_revision, memorize_practice, recite_check
+
+@topic hifz_daily
+section = Hifz tips | हिफ़्ज़ के सुझाव | Hifz tips | حفظ کے مشورے
+title.en = A simple daily plan
+title.hi = रोज़ का आसान प्लान
+title.rhi = Roz ka aasan plan
+title.ur = روز کا آسان منصوبہ
+q = daily hifz plan
+q = how much should I memorize a day
+q = hifz routine
+q = where should I start memorizing
+q = which surah to start with
+q = roz kitna yaad kare
+q = shuru kaha se kare
+q = kaunsi surah se shuru kare
+q = रोज़ कितना याद करें
+q = कहाँ से शुरू करें
+q = روز کتنا یاد کریں
+q = کہاں سے شروع کریں
+a.en = A plan many beginners find easy to keep:
+| • Start small: 3 to 5 ayat a day, or half a page. Many people begin with the short surahs of Para 30 (from An-Nas backwards) because they're short and recited in salah.
+| • Morning: the new lesson, with "Repeat ayah" (see "How to memorize a new lesson").
+| • During the day: listen to the last week's lessons with the screen off.
+| • Evening: recite today's lesson in "Recite and check", and a few rukus of older revision.
+| • Before sleep: listen with the "Sleep timer".
+| Keep it the same every day, and grow it slowly. Consistency matters more than amount.
+a.hi = एक प्लान जो बहुत से शुरू करने वालों को आसान लगता है:
+| • थोड़े से शुरू कीजिए: रोज़ 3 से 5 आयतें, या आधा पन्ना। बहुत से लोग पारा 30 की छोटी सूरतों से शुरू करते हैं (अन-नास से उल्टे), क्योंकि वे छोटी हैं और नमाज़ में पढ़ी जाती हैं।
+| • सुबह: नया सबक़, "Repeat ayah" के साथ ("ऐप से नया सबक़ कैसे याद करें" देखिए)।
+| • दिन में: पिछले हफ़्ते के सबक़ स्क्रीन बंद करके सुनिए।
+| • शाम: आज का सबक़ "Recite and check" में सुनाइए, और पुराने दौर के कुछ रुकू।
+| • सोने से पहले: "Sleep timer" लगाकर सुनिए।
+| रोज़ एक जैसा रखिए और धीरे-धीरे बढ़ाइए। मात्रा से ज़्यादा रोज़ाना करना ज़रूरी है।
+a.rhi = Ek plan jo bahut se shuru karne walon ko aasan lagta hai:
+| • Thode se shuru kijiye: roz 3 se 5 ayatein, ya aadha page. Bahut se log Para 30 ki chhoti surahon se shuru karte hain (An-Nas se ulte), kyunki wo chhoti hain aur namaz mein padhi jaati hain.
+| • Subah: naya sabaq, "Repeat ayah" ke saath ("App se naya sabaq kaise yaad karein" dekhiye).
+| • Din mein: pichhle hafte ke sabaq screen band karke suniye.
+| • Shaam: aaj ka sabaq "Recite and check" mein sunaiye, aur purane daur ke kuch ruku.
+| • Sone se pehle: "Sleep timer" lagakar suniye.
+| Roz ek jaisa rakhiye aur dheere dheere badhaiye. Matra se zyada roz karna zaroori hai.
+a.ur = ایک منصوبہ جو بہت سے شروع کرنے والوں کو آسان لگتا ہے:
+| • تھوڑے سے شروع کیجیے: روز 3 سے 5 آیات، یا آدھا صفحہ۔ بہت سے لوگ پارہ 30 کی چھوٹی سورتوں سے شروع کرتے ہیں (الناس سے الٹے)، کیونکہ وہ چھوٹی ہیں اور نماز میں پڑھی جاتی ہیں۔
+| • صبح: نیا سبق، "Repeat ayah" کے ساتھ ("ایپ سے نیا سبق کیسے یاد کریں" دیکھیے)۔
+| • دن میں: پچھلے ہفتے کے سبق اسکرین بند کر کے سنیے۔
+| • شام: آج کا سبق "Recite and check" میں سنائیے، اور پرانے دور کے کچھ رکوع۔
+| • سونے سے پہلے: "Sleep timer" لگا کر سنیے۔
+| روز ایک جیسا رکھیے اور آہستہ آہستہ بڑھائیے۔ مقدار سے زیادہ روزانہ کرنا ضروری ہے۔
+related = hifz_method, hifz_revision, sleep_timer
+
+@topic religious_question
+title.en = Questions about the religion itself
+title.hi = दीन के बारे में सवाल
+title.rhi = Deen ke baare mein sawal
+title.ur = دین کے بارے میں سوال
+q = what does this ayah mean
+q = tafsir of an ayah
+q = is it halal
+q = is it haram
+q = fatwa
+q = masla
+q = is ayat ki tafseer kya hai
+q = kya ye jaiz hai
+q = halal hai ya haram
+q = तफ़सीर
+q = क्या यह जायज़ है
+q = تفسیر
+q = کیا یہ جائز ہے
+q = فتویٰ
+a.en = I can only help with using the app and with memorizing. For tafsir, rulings (halal, haram, fatwa) or any question about the religion itself, please ask a qualified scholar (alim) you trust.
+| To read the meaning of an ayah in your language, open the reader and choose a translation with the language button at the top.
+a.hi = मैं सिर्फ़ ऐप चलाने और याद करने में मदद कर सकता हूँ। तफ़सीर, मसाइल (हलाल, हराम, फ़तवा) या दीन के किसी सवाल के लिए किसी भरोसेमंद आलिम से पूछिए।
+| किसी आयत का मतलब अपनी ज़बान में पढ़ने के लिए रीडर खोलिए और ऊपर भाषा वाले बटन से तर्जुमा चुनिए।
+a.rhi = Main sirf app chalane aur yaad karne mein madad kar sakta hoon. Tafseer, masail (halal, haram, fatwa) ya deen ke kisi sawal ke liye kisi bharosemand alim se poochiye.
+| Kisi ayat ka matlab apni zaban mein padhne ke liye reader kholiye aur upar language wale button se tarjuma chuniye.
+a.ur = میں صرف ایپ چلانے اور یاد کرنے میں مدد کر سکتا ہوں۔ تفسیر، مسائل (حلال، حرام، فتویٰ) یا دین کے کسی سوال کے لیے کسی بھروسہ مند عالم سے پوچھیے۔
+| کسی آیت کا مطلب اپنی زبان میں پڑھنے کے لیے ریڈر کھولیے اور اوپر زبان والے بٹن سے ترجمہ چنیے۔
+related = translation
+
+# ============================================================================================
+# Prayer times
+# ============================================================================================
+
+@topic prayer_open
+section = Prayer times | नमाज़ के वक़्त | Namaz ke waqt | نماز کے اوقات
+title.en = See prayer times
+title.hi = नमाज़ के वक़्त देखना
+title.rhi = Namaz ke waqt dekhna
+title.ur = نماز کے اوقات دیکھنا
+q = where are the prayer times
+q = namaz timings
+q = when is the next prayer
+q = what time is maghrib
+q = how do I see prayer times
+q = namaz ka time kaha hai
+q = agli namaz kab hai
+q = maghrib kab hai
+q = namaz ke waqt kaise dekhe
+q = नमाज़ का टाइम कहाँ है
+q = अगली नमाज़ कब है
+q = نماز کا وقت کہاں ہے
+q = اگلی نماز کب ہے
+open = prayer_times
+a.en = On the "Home" tab, press "Prayer times".
+| The screen shows your place and the date, then the next prayer and how long until it ("Next: Asr at 4:14 PM, in 1 hour 5 minutes"), then Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha. The next prayer is marked.
+| The first time, choose your city or use your location (see "Change your city").
+a.hi = "Home" टैब पर "Prayer times" दबाइए।
+| स्क्रीन पर आपकी जगह और तारीख़, फिर अगली नमाज़ और उसमें कितना वक़्त बाक़ी है ("Next: Asr at 4:14 PM, in 1 hour 5 minutes"), फिर फ़ज्र, सूर्योदय, ज़ुहर, अस्र, मग़रिब और इशा दिखते हैं। अगली नमाज़ मार्क होती है।
+| पहली बार अपना शहर चुनिए या अपनी लोकेशन इस्तेमाल कीजिए ("अपना शहर बदलना" देखिए)।
+a.rhi = "Home" tab par "Prayer times" dabaiye.
+| Screen par aapki jagah aur tareekh, phir agli namaz aur usmein kitna waqt baaki hai ("Next: Asr at 4:14 PM, in 1 hour 5 minutes"), phir Fajr, Sunrise, Zuhr, Asr, Maghrib aur Isha dikhte hain. Agli namaz mark hoti hai.
+| Pehli baar apna shehar chuniye ya apni location use kijiye ("Apna shehar badalna" dekhiye).
+a.ur = "Home" ٹیب پر "Prayer times" دبائیے۔
+| اسکرین پر آپ کی جگہ اور تاریخ، پھر اگلی نماز اور اس میں کتنا وقت باقی ہے ("Next: Asr at 4:14 PM, in 1 hour 5 minutes")، پھر فجر، طلوع آفتاب، ظہر، عصر، مغرب اور عشاء دکھتے ہیں۔ اگلی نماز مارک ہوتی ہے۔
+| پہلی بار اپنا شہر چنیے یا اپنی لوکیشن استعمال کیجیے ("اپنا شہر بدلنا" دیکھیے)۔
+related = prayer_city, prayer_method, prayer_alarm
+
+@topic prayer_city
+section = Prayer times | नमाज़ के वक़्त | Namaz ke waqt | نماز کے اوقات
+title.en = Change your city, or use your location
+title.hi = अपना शहर बदलना, या लोकेशन इस्तेमाल करना
+title.rhi = Apna shehar badalna, ya location use karna
+title.ur = اپنا شہر بدلنا، یا لوکیشن استعمال کرنا
+q = change city for prayer times
+q = prayer times are for the wrong city
+q = use my location
+q = use gps for prayer times
+q = could not find prayer times for my city
+q = namaz ke liye shehar kaise badle
+q = location se namaz ka time
+q = galat shehar ka time aa raha hai
+q = नमाज़ के लिए शहर कैसे बदलें
+q = लोकेशन से नमाज़ का टाइम
+q = نماز کے لیے شہر کیسے بدلیں
+q = لوکیشن سے نماز کا وقت
+open = prayer_times
+a.en = On the Prayer times screen:
+| • "Change city": type your city (for example "Hyderabad") and country (for example "India"), then "Save". If you see "Could not find prayer times for …", check the spelling (try the English name) and your internet. A wrong city never replaces your saved one.
+| • "Use my location": allow approximate location when asked. It finds where you are and names the place. If location is off, turn it on, or try outdoors.
+| Location is used only to work out prayer times.
+a.hi = Prayer times स्क्रीन पर:
+| • "Change city": अपना शहर (जैसे "Hyderabad") और मुल्क (जैसे "India") लिखिए, फिर "Save"। अगर "Could not find prayer times for …" दिखे, तो स्पेलिंग देखिए (अंग्रेज़ी नाम आज़माइए) और इंटरनेट भी। ग़लत शहर कभी आपका सेव किया हुआ शहर नहीं बदलता।
+| • "Use my location": पूछे जाने पर approximate location की इजाज़त दीजिए। वह पता लगाता है कि आप कहाँ हैं और जगह का नाम दिखाता है। लोकेशन बंद हो तो चालू कीजिए, या बाहर जाकर कोशिश कीजिए।
+| लोकेशन सिर्फ़ नमाज़ के वक़्त निकालने के लिए इस्तेमाल होती है।
+a.rhi = Prayer times screen par:
+| • "Change city": apna shehar (jaise "Hyderabad") aur mulk (jaise "India") likhiye, phir "Save". Agar "Could not find prayer times for …" dikhe, to spelling dekhiye (English naam aazmaiye) aur internet bhi. Galat shehar kabhi aapka save kiya hua shehar nahi badalta.
+| • "Use my location": poochhe jaane par approximate location ki ijazat dijiye. Wo pata lagata hai ki aap kahan hain aur jagah ka naam dikhata hai. Location band ho to chalu kijiye, ya bahar jaakar koshish kijiye.
+| Location sirf namaz ke waqt nikalne ke liye use hoti hai.
+a.ur = Prayer times اسکرین پر:
+| • "Change city": اپنا شہر (جیسے "Hyderabad") اور ملک (جیسے "India") لکھیے، پھر "Save"۔ اگر "Could not find prayer times for …" دکھے تو اسپیلنگ دیکھیے (انگریزی نام آزمائیے) اور انٹرنیٹ بھی۔ غلط شہر کبھی آپ کا محفوظ کیا ہوا شہر نہیں بدلتا۔
+| • "Use my location": پوچھے جانے پر approximate location کی اجازت دیجیے۔ وہ پتا لگاتا ہے کہ آپ کہاں ہیں اور جگہ کا نام دکھاتا ہے۔ لوکیشن بند ہو تو چالو کیجیے، یا باہر جا کر کوشش کیجیے۔
+| لوکیشن صرف نماز کے اوقات نکالنے کے لیے استعمال ہوتی ہے۔
+related = prayer_open, prayer_method
+
+@topic prayer_method
+section = Prayer times | नमाज़ के वक़्त | Namaz ke waqt | نماز کے اوقات
+title.en = Calculation method and Hanafi Asr
+title.hi = हिसाब का तरीक़ा और हनफ़ी अस्र
+title.rhi = Hisaab ka tareeqa aur Hanafi Asr
+title.ur = حساب کا طریقہ اور حنفی عصر
+q = prayer times are a few minutes off
+q = change calculation method
+q = hanafi asr
+q = shafi asr time
+q = times don't match my masjid
+q = asr ka time galat hai
+q = hanafi asr kaise kare
+q = masjid se time match nahi karta
+q = method kaise badle
+q = अस्र का टाइम ग़लत है
+q = हनफ़ी अस्र
+q = عصر کا وقت غلط ہے
+q = حنفی عصر
+open = prayer_times
+q = namaz ka waqt galat dikha raha hai
+q = prayer times are wrong
+q = नमाज़ का वक़्त ग़लत है
+q = نماز کا وقت غلط ہے
+a.en = On the Prayer times screen there are two buttons:
+| • "Method: …": choose how times are calculated. The default is "University of Islamic Sciences, Karachi", common in India and Pakistan. Others include Muslim World League, Umm al-Qura (Makkah), ISNA, Egypt, Dubai, Gulf, Kuwait, Qatar, Singapore, Malaysia (JAKIM), Indonesia, Turkey (Diyanet), France and Moonsighting Committee.
+| • "Asr: …": "Hanafi (later Asr)" (the default) or "Standard: Shafi'i, Maliki, Hanbali".
+| If your masjid's times differ by a few minutes, try the method used in your country. Always follow your local masjid for jama'ah.
+a.hi = Prayer times स्क्रीन पर दो बटन हैं:
+| • "Method: …": चुनिए कि वक़्त का हिसाब कैसे हो। पहले से "University of Islamic Sciences, Karachi" है, जो भारत और पाकिस्तान में आम है। और भी हैं: Muslim World League, Umm al-Qura (मक्का), ISNA, मिस्र, दुबई, Gulf, कुवैत, क़तर, सिंगापुर, मलेशिया (JAKIM), इंडोनेशिया, तुर्की (Diyanet), फ़्रांस और Moonsighting Committee।
+| • "Asr: …": "Hanafi (later Asr)" (पहले से यही) या "Standard: Shafi'i, Maliki, Hanbali"।
+| अगर आपकी मस्जिद के वक़्त कुछ मिनट अलग हों, तो अपने मुल्क में चलने वाला तरीक़ा आज़माइए। जमाअत के लिए हमेशा अपनी मस्जिद का वक़्त मानिए।
+a.rhi = Prayer times screen par do button hain:
+| • "Method: …": chuniye ki waqt ka hisaab kaise ho. Pehle se "University of Islamic Sciences, Karachi" hai, jo India aur Pakistan mein aam hai. Aur bhi hain: Muslim World League, Umm al-Qura (Makkah), ISNA, Egypt, Dubai, Gulf, Kuwait, Qatar, Singapore, Malaysia (JAKIM), Indonesia, Turkey (Diyanet), France aur Moonsighting Committee.
+| • "Asr: …": "Hanafi (later Asr)" (pehle se yahi) ya "Standard: Shafi'i, Maliki, Hanbali".
+| Agar aapki masjid ke waqt kuch minute alag hon, to apne mulk mein chalne wala tareeqa aazmaiye. Jamaat ke liye hamesha apni masjid ka waqt maaniye.
+a.ur = Prayer times اسکرین پر دو بٹن ہیں:
+| • "Method: …": چنیے کہ وقت کا حساب کیسے ہو۔ پہلے سے "University of Islamic Sciences, Karachi" ہے، جو بھارت اور پاکستان میں عام ہے۔ اور بھی ہیں: Muslim World League، Umm al-Qura (مکہ)، ISNA، مصر، دبئی، Gulf، کویت، قطر، سنگاپور، ملائیشیا (JAKIM)، انڈونیشیا، ترکی (Diyanet)، فرانس اور Moonsighting Committee۔
+| • "Asr: …": "Hanafi (later Asr)" (پہلے سے یہی) یا "Standard: Shafi'i, Maliki, Hanbali"۔
+| اگر آپ کی مسجد کے اوقات کچھ منٹ الگ ہوں تو اپنے ملک میں چلنے والا طریقہ آزمائیے۔ جماعت کے لیے ہمیشہ اپنی مسجد کا وقت مانیے۔
+related = prayer_open, prayer_city
+
+@topic prayer_alarm
+section = Prayer times | नमाज़ के वक़्त | Namaz ke waqt | نماز کے اوقات
+title.en = Adhan, alarms and offline prayer times
+title.hi = अज़ान, अलार्म और बिना इंटरनेट नमाज़ के वक़्त
+title.rhi = Azaan, alarm aur bina internet namaz ke waqt
+title.ur = اذان، الارم اور بغیر انٹرنیٹ نماز کے اوقات
+q = does it play adhan
+q = prayer time alarm
+q = notification for namaz
+q = prayer times without internet
+q = azaan bajti hai kya
+q = namaz ka alarm
+q = namaz ki notification
+q = bina internet namaz ka time
+q = अज़ान बजती है क्या
+q = नमाज़ का अलार्म
+q = اذان بجتی ہے کیا
+q = نماز کا الارم
+a.en = The app doesn't play the adhan or give prayer alarms yet; it shows the times and counts down to the next prayer.
+| A whole month of times is fetched at once and kept, so after the first load it works without internet for the rest of the month. A new month, place, method or Asr choice needs internet once.
+a.hi = ऐप अभी अज़ान नहीं बजाता और न नमाज़ का अलार्म देता है; यह वक़्त दिखाता है और अगली नमाज़ तक का बाक़ी वक़्त गिनता है।
+| पूरे महीने के वक़्त एक साथ आकर रख लिए जाते हैं, इसलिए पहली बार लोड होने के बाद बाक़ी महीना बिना इंटरनेट चलता है। नया महीना, जगह, तरीक़ा या अस्र बदलने पर एक बार इंटरनेट चाहिए।
+a.rhi = App abhi azaan nahi bajata aur na namaz ka alarm deta hai; ye waqt dikhata hai aur agli namaz tak ka baaki waqt ginta hai.
+| Poore mahine ke waqt ek saath aakar rakh liye jaate hain, isliye pehli baar load hone ke baad baaki mahina bina internet chalta hai. Naya mahina, jagah, tareeqa ya Asr badalne par ek baar internet chahiye.
+a.ur = ایپ ابھی اذان نہیں بجاتی اور نہ نماز کا الارم دیتی ہے؛ یہ اوقات دکھاتی ہے اور اگلی نماز تک کا باقی وقت گنتی ہے۔
+| پورے مہینے کے اوقات ایک ساتھ آ کر رکھ لیے جاتے ہیں، اس لیے پہلی بار لوڈ ہونے کے بعد باقی مہینہ بغیر انٹرنیٹ چلتا ہے۔ نیا مہینہ، جگہ، طریقہ یا عصر بدلنے پر ایک بار انٹرنیٹ چاہیے۔
+related = prayer_open, feedback
+
+# ============================================================================================
+# Account and settings
+# ============================================================================================
+
+@topic settings_where
+section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
+title.en = Where the settings are
+title.hi = सेटिंग कहाँ है
+title.rhi = Settings kahan hain
+title.ur = سیٹنگز کہاں ہیں
+q = where are the settings
+q = open settings
+q = what can I change in settings
+q = settings kaha hai
+q = setting kaise khole
+q = सेटिंग कहाँ है
+q = سیٹنگز کہاں ہیں
+open = you
+a.en = Open the "You" tab and choose "Settings". There you'll find: "Dark mode", "Hijri date", the audio player settings (rewind interval, slider steps, "Reciter", "Audio quality"), "Repeat" (how many times, pause, play the ayah before), which sliders to show, "Download on Wi-Fi only", "Offline downloads", "What's new in this version", "Send feedback or a suggestion" and "Check for updates".
+| Every setting works straight away. The text size and translation are in the reader, and the prayer method is on the Prayer times screen.
+a.hi = "You" टैब खोलिए और "Settings" चुनिए। वहां ये हैं: "Dark mode", "Hijri date", ऑडियो प्लेयर की सेटिंग (rewind का वक़्फ़ा, स्लाइडर के क़दम, "Reciter", "Audio quality"), "Repeat" (कितनी बार, ठहराव, पहले पिछली आयत), कौन से स्लाइडर दिखें, "Download on Wi-Fi only", "Offline downloads", "What's new in this version", "Send feedback or a suggestion" और "Check for updates"।
+| हर सेटिंग फ़ौरन लागू होती है। अक्षरों का साइज़ और तर्जुमा रीडर में हैं, और नमाज़ का तरीक़ा Prayer times स्क्रीन पर।
+a.rhi = "You" tab kholiye aur "Settings" chuniye. Wahan ye hain: "Dark mode", "Hijri date", audio player ki settings (rewind ka waqfa, slider ke step, "Reciter", "Audio quality"), "Repeat" (kitni baar, gap, pehle pichli ayat), kaunse slider dikhein, "Download on Wi-Fi only", "Offline downloads", "What's new in this version", "Send feedback or a suggestion" aur "Check for updates".
+| Har setting foran lagu hoti hai. Text size aur tarjuma reader mein hain, aur namaz ka tareeqa Prayer times screen par.
+a.ur = "You" ٹیب کھولیے اور "Settings" چنیے۔ وہاں یہ ہیں: "Dark mode"، "Hijri date"، آڈیو پلیئر کی سیٹنگز (rewind کا وقفہ، سلائیڈر کے قدم، "Reciter"، "Audio quality")، "Repeat" (کتنی بار، وقفہ، پہلے پچھلی آیت)، کون سے سلائیڈر دکھیں، "Download on Wi-Fi only"، "Offline downloads"، "What's new in this version"، "Send feedback or a suggestion" اور "Check for updates"۔
+| ہر سیٹنگ فوراً لاگو ہوتی ہے۔ حروف کا سائز اور ترجمہ ریڈر میں ہیں، اور نماز کا طریقہ Prayer times اسکرین پر۔
+related = dark_mode, repeat_settings, audio_quality
+
+@topic dark_mode
+section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
+title.en = Dark mode
+title.hi = डार्क मोड
+title.rhi = Dark mode
+title.ur = ڈارک موڈ
+q = how do I turn on dark mode
+q = night mode
+q = the screen is too bright
+q = black background
+q = dark mode kaise kare
+q = screen bahut chamakti hai
+q = raat wala mode
+q = डार्क मोड कैसे करें
+q = ڈارک موڈ کیسے کریں
+a.en = Go to "You" → "Settings", open "Dark mode" and choose "On, always dark". Choose "Off, always light" for the light look.
+| At first the app follows your phone's own dark mode. Choose "Follow the phone" to go back to that at any time.
+a.hi = "You" → "Settings" में जाकर "Dark mode" खोलिए और "On, always dark" चुनिए। रोशन रंग के लिए "Off, always light" चुनिए।
+| शुरू में ऐप आपके फ़ोन के अपने dark mode के हिसाब से चलता है। कभी भी वापस उसी पर जाने के लिए "Follow the phone" चुनिए।
+a.rhi = "You" → "Settings" mein jaakar "Dark mode" kholiye aur "On, always dark" chuniye. Roshan rang ke liye "Off, always light" chuniye.
+| Shuru mein app aapke phone ke apne dark mode ke hisaab se chalta hai. Kabhi bhi wapas usi par jaane ke liye "Follow the phone" chuniye.
+a.ur = "You" → "Settings" میں جا کر "Dark mode" کھولیے اور "On, always dark" چنیے۔ روشن رنگ کے لیے "Off, always light" چنیے۔
+| شروع میں ایپ آپ کے فون کے اپنے dark mode کے حساب سے چلتی ہے۔ کبھی بھی واپس اسی پر جانے کے لیے "Follow the phone" چنیے۔
+related = font_size, settings_where
+
+@topic hijri_date
+section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
+title.en = The Hijri date is a day off
+title.hi = हिजरी तारीख़ एक दिन आगे-पीछे है
+title.rhi = Hijri tareekh ek din aage peeche hai
+title.ur = ہجری تاریخ ایک دن آگے پیچھے ہے
+q = hijri date is wrong
+q = change the islamic date
+q = adjust hijri date by one day
+q = moon sighting date
+q = hijri tareekh galat hai
+q = islami tareekh kaise badle
+q = chand ke hisaab se tareekh
+q = हिजरी तारीख़ ग़लत है
+q = ہجری تاریخ غلط ہے
+a.en = The Hijri date on "Home" is worked out on the phone, so it works offline. For India, Pakistan, Bangladesh, Sri Lanka, Nepal and Morocco it's set one day behind Saudi Arabia by default, following the local moon sighting. The country comes from your profile, or the phone's region.
+| If it's still a day off, go to "You" → "Settings" → "Hijri date" and choose "1 day earlier", "2 days earlier", "Umm al-Qura, Saudi Arabia", "1 day later" or "2 days later". Each choice shows the date it would give today.
+a.hi = "Home" पर हिजरी तारीख़ फ़ोन पर ही निकाली जाती है, इसलिए बिना इंटरनेट चलती है। भारत, पाकिस्तान, बांग्लादेश, श्रीलंका, नेपाल और मोरक्को के लिए यह पहले से सऊदी अरब से एक दिन पीछे रखी है, लोकल चांद के हिसाब से। मुल्क आपकी प्रोफ़ाइल से, या फ़ोन के इलाक़े से लिया जाता है।
+| अगर फिर भी एक दिन का फ़र्क़ हो, तो "You" → "Settings" → "Hijri date" में जाकर "1 day earlier", "2 days earlier", "Umm al-Qura, Saudi Arabia", "1 day later" या "2 days later" चुनिए। हर विकल्प दिखाता है कि आज की तारीख़ क्या होगी।
+a.rhi = "Home" par Hijri tareekh phone par hi nikali jati hai, isliye bina internet chalti hai. India, Pakistan, Bangladesh, Sri Lanka, Nepal aur Morocco ke liye ye pehle se Saudi Arabia se ek din peeche rakhi hai, local chaand ke hisaab se. Mulk aapki profile se, ya phone ke ilaake se liya jata hai.
+| Agar phir bhi ek din ka farq ho, to "You" → "Settings" → "Hijri date" mein jaakar "1 day earlier", "2 days earlier", "Umm al-Qura, Saudi Arabia", "1 day later" ya "2 days later" chuniye. Har option dikhata hai ki aaj ki tareekh kya hogi.
+a.ur = "Home" پر ہجری تاریخ فون پر ہی نکالی جاتی ہے، اس لیے بغیر انٹرنیٹ چلتی ہے۔ بھارت، پاکستان، بنگلہ دیش، سری لنکا، نیپال اور مراکش کے لیے یہ پہلے سے سعودی عرب سے ایک دن پیچھے رکھی ہے، مقامی چاند کے حساب سے۔ ملک آپ کی پروفائل سے، یا فون کے علاقے سے لیا جاتا ہے۔
+| اگر پھر بھی ایک دن کا فرق ہو تو "You" → "Settings" → "Hijri date" میں جا کر "1 day earlier"، "2 days earlier"، "Umm al-Qura, Saudi Arabia"، "1 day later" یا "2 days later" چنیے۔ ہر انتخاب دکھاتا ہے کہ آج کی تاریخ کیا ہوگی۔
+related = profile, settings_where
+
+@topic sign_in
+section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
+title.en = Sign in with Google and keep your data safe
+title.hi = Google से साइन इन और अपना डेटा महफ़ूज़ रखना
+title.rhi = Google se sign in aur apna data safe rakhna
+title.ur = Google سے سائن ان اور اپنا ڈیٹا محفوظ رکھنا
+q = how do I sign in
+q = login with google
+q = backup my bookmarks
+q = moving to a new phone
+q = will I lose my data
+q = sign in kaise kare
+q = naye phone mein data kaise laye
+q = bookmarks ka backup
+q = data delete to nahi hoga
+q = साइन इन कैसे करें
+q = नए फ़ोन में डेटा कैसे लाएं
+q = سائن ان کیسے کریں
+q = نئے فون میں ڈیٹا کیسے لائیں
+open = you
+a.en = Open "You" → "Profile" and press "Sign in with Google", then pick your account.
+| Once signed in, your profile, bookmarks, Memorize list (with practice counts) and last reading and listening place are saved online. On a new phone, install the app and sign in with the same account, and they come back. Changes are saved a few seconds later, and wait if you're offline.
+| Settings, downloads, translations and prayer settings stay on each phone.
+| "Sign out" keeps everything on this phone.
+a.hi = "You" → "Profile" खोलिए और "Sign in with Google" दबाइए, फिर अपना अकाउंट चुनिए।
+| साइन इन के बाद आपकी प्रोफ़ाइल, बुकमार्क, Memorize लिस्ट (अभ्यास की गिनती के साथ) और पढ़ने-सुनने की आख़िरी जगह ऑनलाइन महफ़ूज़ होती है। नए फ़ोन में ऐप डालकर उसी अकाउंट से साइन इन कीजिए, सब वापस आ जाएगा। बदलाव कुछ सेकंड बाद सेव होते हैं, और इंटरनेट न हो तो इंतज़ार करते हैं।
+| सेटिंग, डाउनलोड, तर्जुमे और नमाज़ की सेटिंग हर फ़ोन पर अलग रहती हैं।
+| "Sign out" करने पर भी सब कुछ इसी फ़ोन पर रहता है।
+a.rhi = "You" → "Profile" kholiye aur "Sign in with Google" dabaiye, phir apna account chuniye.
+| Sign in ke baad aapki profile, bookmarks, Memorize list (practice ki ginti ke saath) aur padhne-sunne ki aakhri jagah online safe hoti hai. Naye phone mein app daalkar usi account se sign in kijiye, sab wapas aa jayega. Badlav kuch second baad save hote hain, aur internet na ho to intezaar karte hain.
+| Settings, downloads, tarjume aur namaz ki settings har phone par alag rehti hain.
+| "Sign out" karne par bhi sab kuch isi phone par rehta hai.
+a.ur = "You" → "Profile" کھولیے اور "Sign in with Google" دبائیے، پھر اپنا اکاؤنٹ چنیے۔
+| سائن ان کے بعد آپ کی پروفائل، بک مارک، Memorize فہرست (مشق کی گنتی کے ساتھ) اور پڑھنے سننے کی آخری جگہ آن لائن محفوظ ہوتی ہے۔ نئے فون میں ایپ ڈال کر اسی اکاؤنٹ سے سائن ان کیجیے، سب واپس آ جائے گا۔ تبدیلیاں کچھ سیکنڈ بعد محفوظ ہوتی ہیں، اور انٹرنیٹ نہ ہو تو انتظار کرتی ہیں۔
+| سیٹنگز، ڈاؤن لوڈ، ترجمے اور نماز کی سیٹنگز ہر فون پر الگ رہتی ہیں۔
+| "Sign out" کرنے پر بھی سب کچھ اسی فون پر رہتا ہے۔
+related = delete_account, profile
+
+@topic delete_account
+section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
+title.en = Delete your account and online data
+title.hi = अपना अकाउंट और ऑनलाइन डेटा मिटाना
+title.rhi = Apna account aur online data mitana
+title.ur = اپنا اکاؤنٹ اور آن لائن ڈیٹا مٹانا
+q = delete my account
+q = remove my online data
+q = how do I sign out
+q = account delete kaise kare
+q = sign out kaise kare
+q = mera data hatao
+q = अकाउंट कैसे डिलीट करें
+q = اکاؤنٹ کیسے ڈیلیٹ کریں
+open = you
+a.en = In "You" → "Profile":
+| • "Sign out" only signs you out; everything stays on this phone.
+| • "Delete my account and online data" deletes your profile, bookmarks and last place from the online database and removes your account. Google asks you to choose your account once more to confirm. Everything on this phone stays as it is.
+a.hi = "You" → "Profile" में:
+| • "Sign out" सिर्फ़ साइन आउट करता है; सब कुछ इसी फ़ोन पर रहता है।
+| • "Delete my account and online data" आपकी प्रोफ़ाइल, बुकमार्क और आख़िरी जगह ऑनलाइन डेटाबेस से मिटाता है और आपका अकाउंट हटा देता है। पक्का करने के लिए Google एक बार फिर अकाउंट चुनने को कहेगा। फ़ोन पर सब कुछ वैसा ही रहता है।
+a.rhi = "You" → "Profile" mein:
+| • "Sign out" sirf sign out karta hai; sab kuch isi phone par rehta hai.
+| • "Delete my account and online data" aapki profile, bookmarks aur aakhri jagah online database se mitata hai aur aapka account hata deta hai. Pakka karne ke liye Google ek baar phir account chunne ko kahega. Phone par sab kuch waisa hi rehta hai.
+a.ur = "You" → "Profile" میں:
+| • "Sign out" صرف سائن آؤٹ کرتا ہے؛ سب کچھ اسی فون پر رہتا ہے۔
+| • "Delete my account and online data" آپ کی پروفائل، بک مارک اور آخری جگہ آن لائن ڈیٹابیس سے مٹاتا ہے اور آپ کا اکاؤنٹ ہٹا دیتا ہے۔ پکا کرنے کے لیے Google ایک بار پھر اکاؤنٹ چننے کو کہے گا۔ فون پر سب کچھ ویسا ہی رہتا ہے۔
+related = sign_in
+
+@topic profile
+section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
+title.en = Your profile: name, country, gender
+title.hi = आपकी प्रोफ़ाइल: नाम, मुल्क, जेंडर
+title.rhi = Aapki profile: naam, mulk, gender
+title.ur = آپ کی پروفائل: نام، ملک، جنس
+q = change my name
+q = edit profile
+q = set my country
+q = naam kaise badle
+q = profile kaise banaye
+q = country kaise chune
+q = नाम कैसे बदलें
+q = नाम कैसे बदलें
+q = نام کیسے بدلیں
+q = ملک کیسے چنیں
+open = you
+a.en = Open "You" → "Profile". Type your Name and Bio and press "Save Profile". Country and Gender are chosen from a list and saved straight away.
+| Your country also sets the Hijri date on "Home" and fills in the country for prayer times.
+a.hi = "You" → "Profile" खोलिए। Name और Bio लिखिए और "Save Profile" दबाइए। Country और Gender लिस्ट से चुने जाते हैं और फ़ौरन सेव हो जाते हैं।
+| आपका मुल्क "Home" की हिजरी तारीख़ भी तय करता है और नमाज़ के वक़्त के लिए मुल्क भी भरता है।
+a.rhi = "You" → "Profile" kholiye. Name aur Bio likhiye aur "Save Profile" dabaiye. Country aur Gender list se chune jaate hain aur foran save ho jaate hain.
+| Aapka mulk "Home" ki Hijri tareekh bhi tay karta hai aur namaz ke waqt ke liye mulk bhi bharta hai.
+a.ur = "You" → "Profile" کھولیے۔ Name اور Bio لکھیے اور "Save Profile" دبائیے۔ Country اور Gender فہرست سے چنے جاتے ہیں اور فوراً محفوظ ہو جاتے ہیں۔
+| آپ کا ملک "Home" کی ہجری تاریخ بھی طے کرتا ہے اور نماز کے اوقات کے لیے ملک بھی بھرتا ہے۔
+related = sign_in, hijri_date
+
+@topic updates
+section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
+title.en = Update the app, and what's new
+title.hi = ऐप अपडेट करना, और क्या नया है
+title.rhi = App update karna, aur kya naya hai
+title.ur = ایپ اپڈیٹ کرنا، اور کیا نیا ہے
+q = how do I update the app
+q = check for updates
+q = new version
+q = what's new
+q = update kaise kare
+q = naya version kaise le
+q = kya naya aaya hai
+q = ऐप अपडेट कैसे करें
+q = ایپ اپڈیٹ کیسے کریں
+a.en = The app checks for a new version by itself when it opens. When there is one you'll see "Update available" with "Update now", "Later" and "Skip this version".
+| • "Update now" downloads it; Android may ask you to allow installing from this source (turn on "Allow from this source" and come back). Then install it.
+| • To check yourself: "You" → "Settings" → "Check for updates".
+| • After an update, "What's new" opens once. You can read it again any time: "You" → "Settings" → "What's new in this version".
+a.hi = ऐप खुलते वक़्त ख़ुद नया वर्जन देखता है। अगर हो तो "Update available" दिखेगा, "Update now", "Later" और "Skip this version" के साथ।
+| • "Update now" उसे डाउनलोड करता है; Android इस जगह से इंस्टॉल की इजाज़त मांग सकता है ("Allow from this source" ऑन करके वापस आइए)। फिर इंस्टॉल कीजिए।
+| • ख़ुद देखने के लिए: "You" → "Settings" → "Check for updates"।
+| • अपडेट के बाद "What's new" एक बार खुलता है। उसे कभी भी फिर पढ़ सकते हैं: "You" → "Settings" → "What's new in this version"।
+a.rhi = App khulte waqt khud naya version dekhta hai. Agar ho to "Update available" dikhega, "Update now", "Later" aur "Skip this version" ke saath.
+| • "Update now" use download karta hai; Android is jagah se install ki ijazat maang sakta hai ("Allow from this source" on karke wapas aaiye). Phir install kijiye.
+| • Khud dekhne ke liye: "You" → "Settings" → "Check for updates".
+| • Update ke baad "What's new" ek baar khulta hai. Use kabhi bhi phir padh sakte hain: "You" → "Settings" → "What's new in this version".
+a.ur = ایپ کھلتے وقت خود نیا ورژن دیکھتی ہے۔ اگر ہو تو "Update available" دکھے گا، "Update now"، "Later" اور "Skip this version" کے ساتھ۔
+| • "Update now" اسے ڈاؤن لوڈ کرتا ہے؛ Android اس جگہ سے انسٹال کی اجازت مانگ سکتا ہے ("Allow from this source" آن کر کے واپس آئیے)۔ پھر انسٹال کیجیے۔
+| • خود دیکھنے کے لیے: "You" → "Settings" → "Check for updates"۔
+| • اپڈیٹ کے بعد "What's new" ایک بار کھلتا ہے۔ اسے کبھی بھی پھر پڑھ سکتے ہیں: "You" → "Settings" → "What's new in this version"۔
+related = feedback, settings_where
+
+@topic feedback
+section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
+title.en = Send feedback or report a problem
+title.hi = सुझाव भेजना या दिक्कत बताना
+title.rhi = Feedback bhejna ya problem batana
+title.ur = رائے بھیجنا یا مسئلہ بتانا
+q = how do I contact you
+q = send feedback
+q = report a bug
+q = I have a suggestion
+q = email address
+q = shikayat kaise kare
+q = suggestion kaise bheje
+q = contact kaise kare
+q = सुझाव कैसे भेजें
+q = शिकायत कैसे करें
+q = رائے کیسے بھیجیں
+q = شکایت کیسے کریں
+a.en = Go to "You" → "Settings" → "Send feedback or a suggestion". It opens your email app with a message to hifzvision@gmail.com. If you have no email app, write to that address yourself.
+| For a "Recite and check" problem, press "Copy test report" on that screen first and paste it into your email.
+a.hi = "You" → "Settings" → "Send feedback or a suggestion" में जाइए। यह आपका ईमेल ऐप hifzvision@gmail.com के लिए मैसेज के साथ खोलेगा। ईमेल ऐप न हो तो ख़ुद उस पते पर लिखिए।
+| "Recite and check" की दिक्कत हो तो पहले उसी स्क्रीन पर "Copy test report" दबाइए और ईमेल में पेस्ट कीजिए।
+a.rhi = "You" → "Settings" → "Send feedback or a suggestion" mein jaiye. Ye aapka email app hifzvision@gmail.com ke liye message ke saath kholega. Email app na ho to khud us pate par likhiye.
+| "Recite and check" ki problem ho to pehle usi screen par "Copy test report" dabaiye aur email mein paste kijiye.
+a.ur = "You" → "Settings" → "Send feedback or a suggestion" میں جائیے۔ یہ آپ کی ای میل ایپ hifzvision@gmail.com کے لیے پیغام کے ساتھ کھولے گا۔ ای میل ایپ نہ ہو تو خود اس پتے پر لکھیے۔
+| "Recite and check" کا مسئلہ ہو تو پہلے اسی اسکرین پر "Copy test report" دبائیے اور ای میل میں پیسٹ کیجیے۔
+related = updates, recite_problem
