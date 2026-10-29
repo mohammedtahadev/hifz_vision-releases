@@ -93,7 +93,7 @@ Recite and check listens to you recite through the microphone, only while you ha
 ## Other services the app connects to
 
 - **Quran recitation audio** is streamed from cdn.islamic.network, everyayah.com and cdn.mp3quran.net, depending on the reciter. As with any website, these services receive your device's IP address when audio is played.
-- **Quran translations** are downloaded once from Tanzil (tanzil.net) when you choose one; translations chosen in earlier versions came from Al Quran Cloud (api.alquran.cloud).
+- **Quran translations** are downloaded once from Al Quran Cloud (api.alquran.cloud) when you choose one.
 - **App updates** and the Recite and check model are downloaded from GitHub (github.com and raw.githubusercontent.com), which likewise receives your device's IP address.
 
 These requests do not include your profile, bookmarks or Memorize list.
