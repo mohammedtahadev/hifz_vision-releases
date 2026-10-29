@@ -1,8 +1,8 @@
 {
-    "versionCode":  24,
-    "versionName":  "0.0.23",
-    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.23-24.apk",
-    "notes":  "Version 0.0.23, for testing: a new Quran reader with the Madinah mushaf\u0027s pages and reading on with TalkBack; translations beside the Arabic in 42 languages; and Hifzy can now do things for you, talk with you, and coach your revision. Please test and report problems through Hifzy or by email. The full list opens after you update.",
+    "versionCode":  25,
+    "versionName":  "0.0.24",
+    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.24-25.apk",
+    "notes":  "The Quran reader is back as it was, and ayat no longer disappear from Memorize.",
     "mandatory":  false,
-    "releasedAt":  "2026-10-26"
+    "releasedAt":  "2026-10-29"
 }

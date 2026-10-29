@@ -170,7 +170,7 @@ q = mere liye surah khol do
 q = तुम क्या कर सकते हो
 q = تم کیا کر سکتے ہو
 a.en = With internet, ask me to do it and I do it in the app:
-| • Reading: "Open Surah Yasin at ayah 10", "Go to page 50", "Show the Urdu translation by Junagarhi", "Make the text bigger".
+| • Reading: "Open Surah Yasin at ayah 10", "Open para 30", "Show the Urdu translation", "Make the text bigger".
 | • Listening: "Play Surah Mulk from ayah 5, each ayah three times, by Sudais", "Pause", "Next ayah", "Stop after 20 minutes".
 | • Bookmarks and Memorize: "Bookmark this ayah", "Add Ayat al-Kursi to Memorize", "What is on my Memorize list?"
 | • Revision: "What should I revise today?", "Test me on Surah Mulk".
@@ -425,29 +425,25 @@ q = टॉकबैक के साथ कैसे चलाएं
 q = ٹاک بیک کے ساتھ کیسے چلائیں
 a.en = Yes, the whole app is made for TalkBack.
 | • Long press actions are also in the TalkBack actions menu. On an ayah, a surah row, a bookmark or the Play button, open the actions menu (swipe up then right, or tap with three fingers, depending on your phone) and choose, for example, "Add bookmark" or "Download for offline".
-| • In the reader, use TalkBack's "Read from next item": it reads ayah after ayah and goes on to the next page and surah by itself.
 | • Sliders in the player (time, ayah, ruku, para, speed): swipe up or down to move one step. They speak the value in words, like "Ayah 5" or "1.25 times".
 | • Arabic text is marked as Arabic, so TalkBack reads it with an Arabic voice if you have one installed.
 | • Important changes are spoken, like "Bookmark added" or "Repeating Ayah 5".
 a.hi = हाँ, पूरा ऐप TalkBack के लिए बनाया गया है।
 | • लंबा दबाने वाले काम TalkBack के actions मेन्यू में भी हैं। किसी आयत, सूरह की लाइन, बुकमार्क या Play बटन पर actions मेन्यू खोलिए (फ़ोन के हिसाब से ऊपर फिर दाएं स्वाइप, या तीन उंगलियों से टैप) और चुनिए, जैसे "Add bookmark" या "Download for offline"।
-| • रीडर में TalkBack का "Read from next item" इस्तेमाल कीजिए: यह आयत के बाद आयत पढ़ता है और ख़ुद अगले पेज और सूरह पर चला जाता है।
 | • प्लेयर के स्लाइडर (time, ayah, ruku, para, speed): एक क़दम हिलाने के लिए ऊपर या नीचे स्वाइप कीजिए। ये क़ीमत लफ़्ज़ों में बोलते हैं, जैसे "Ayah 5" या "1.25 times"।
 | • अरबी टेक्स्ट अरबी के तौर पर मार्क है, इसलिए अगर अरबी आवाज़ इंस्टॉल है तो TalkBack उसी से पढ़ेगा।
 | • ज़रूरी बदलाव बोले जाते हैं, जैसे "Bookmark added" या "Repeating Ayah 5"।
 a.rhi = Haan, poora app TalkBack ke liye banaya gaya hai.
 | • Long press wale kaam TalkBack ke actions menu mein bhi hain. Kisi ayat, surah ki line, bookmark ya Play button par actions menu kholiye (phone ke hisaab se upar phir right swipe, ya teen ungliyon se tap) aur chuniye, jaise "Add bookmark" ya "Download for offline".
-| • Reader mein TalkBack ka "Read from next item" use kijiye: ye ayat ke baad ayat padhta hai aur khud agle page aur surah par chala jaata hai.
 | • Player ke sliders (time, ayah, ruku, para, speed): ek step hilane ke liye upar ya neeche swipe kijiye. Ye value lafzon mein bolte hain, jaise "Ayah 5" ya "1.25 times".
 | • Arabic text Arabic ke taur par mark hai, isliye agar Arabic awaz install hai to TalkBack usi se padhega.
 | • Zaroori badlav bole jaate hain, jaise "Bookmark added" ya "Repeating Ayah 5".
 a.ur = جی ہاں، پوری ایپ TalkBack کے لیے بنائی گئی ہے۔
 | • لمبا دبانے والے کام TalkBack کے actions مینو میں بھی ہیں۔ کسی آیت، سورہ کی لائن، بک مارک یا Play بٹن پر actions مینو کھولیے (فون کے حساب سے اوپر پھر دائیں سوائپ، یا تین انگلیوں سے ٹیپ) اور چنیے، جیسے "Add bookmark" یا "Download for offline"۔
-| • ریڈر میں TalkBack کا "Read from next item" استعمال کیجیے: یہ آیت کے بعد آیت پڑھتا ہے اور خود اگلے صفحے اور سورہ پر چلا جاتا ہے۔
 | • پلیئر کے سلائیڈر (time، ayah، ruku، para، speed): ایک قدم ہلانے کے لیے اوپر یا نیچے سوائپ کیجیے۔ یہ قیمت لفظوں میں بولتے ہیں، جیسے "Ayah 5" یا "1.25 times"۔
 | • عربی متن عربی کے طور پر مارک ہے، اس لیے اگر عربی آواز انسٹال ہے تو TalkBack اسی سے پڑھے گا۔
 | • ضروری تبدیلیاں بولی جاتی ہیں، جیسے "Bookmark added" یا "Repeating Ayah 5"۔
-related = reader_talkback, sliders, bookmark_add
+related = sliders, bookmark_add, all_tabs
 
 @topic offline_what
 section = Getting started | शुरुआत | Shuruaat | شروعات
@@ -561,124 +557,15 @@ q = अगला पन्ना कैसे
 q = पन्ना कैसे पलटें
 q = اگلا صفحہ کیسے
 q = صفحہ کیسے پلٹیں
-a.en = The reader shows the 604 pages of the Madinah mushaf, or the ayat as flowing text (see "Reading mode").
-| • Mushaf pages, without TalkBack: swipe sideways to turn a page, as in a printed mushaf, or tap near the left edge for the next page and near the right edge for the page before. A long page scrolls up and down within itself.
-| • Flowing text: scroll up and down.
-| • "Previous" and "Next" at the bottom go a page back or forward in Mushaf pages, and a surah in Flowing text.
-| • With TalkBack, the reader is one long list: swipe through it, or use "Read from next item", which goes on to the next page by itself.
-| Under the surah name you'll see where you are, like "Page 3 of 604".
-a.hi = रीडर मदीना मुसहफ़ के 604 पन्ने दिखाता है, या आयतें बहते टेक्स्ट में ("Reading mode" देखिए)।
-| • मुसहफ़ के पन्ने, बिना TalkBack: पन्ना पलटने के लिए साइड में स्वाइप कीजिए, जैसे छपे मुसहफ़ में, या अगले पन्ने के लिए बाएं किनारे के पास और पिछले के लिए दाएं किनारे के पास टैप कीजिए। लंबा पन्ना अपने अंदर ऊपर नीचे स्क्रॉल होता है।
-| • बहता टेक्स्ट: ऊपर नीचे स्क्रॉल कीजिए।
-| • नीचे "Previous" और "Next" मुसहफ़ के पन्नों में एक पन्ना पीछे या आगे ले जाते हैं, और बहते टेक्स्ट में एक सूरह।
-| • TalkBack के साथ रीडर एक लंबी लिस्ट है: उसमें स्वाइप कीजिए, या "Read from next item" इस्तेमाल कीजिए, जो ख़ुद अगले पन्ने पर चला जाता है।
-| सूरह के नाम के नीचे लिखा होता है आप कहाँ हैं, जैसे "Page 3 of 604"।
-a.rhi = Reader Madinah mushaf ke 604 page dikhata hai, ya ayatein behte text mein ("Reading mode" dekhiye).
-| • Mushaf pages, bina TalkBack: page palatne ke liye side mein swipe kijiye, jaise chhape mushaf mein, ya agle page ke liye left kinare ke paas aur pichhle ke liye right kinare ke paas tap kijiye. Lamba page apne andar upar neeche scroll hota hai.
-| • Flowing text: upar neeche scroll kijiye.
-| • Neeche "Previous" aur "Next" Mushaf pages mein ek page peeche ya aage le jaate hain, aur Flowing text mein ek surah.
-| • TalkBack ke saath reader ek lambi list hai: usmein swipe kijiye, ya "Read from next item" use kijiye, jo khud agle page par chala jaata hai.
-| Surah ke naam ke neeche likha hota hai aap kahan hain, jaise "Page 3 of 604".
-a.ur = ریڈر مدینہ مصحف کے 604 صفحات دکھاتا ہے، یا آیات بہتے متن میں ("Reading mode" دیکھیے)۔
-| • مصحف کے صفحات، بغیر TalkBack: صفحہ پلٹنے کے لیے سائیڈ میں سوائپ کیجیے، جیسے چھپے مصحف میں، یا اگلے صفحے کے لیے بائیں کنارے کے پاس اور پچھلے کے لیے دائیں کنارے کے پاس ٹیپ کیجیے۔ لمبا صفحہ اپنے اندر اوپر نیچے اسکرول ہوتا ہے۔
-| • بہتا متن: اوپر نیچے اسکرول کیجیے۔
-| • نیچے "Previous" اور "Next" مصحف کے صفحات میں ایک صفحہ پیچھے یا آگے لے جاتے ہیں، اور بہتے متن میں ایک سورہ۔
-| • TalkBack کے ساتھ ریڈر ایک لمبی فہرست ہے: اس میں سوائپ کیجیے، یا "Read from next item" استعمال کیجیے، جو خود اگلے صفحے پر چلا جاتا ہے۔
-| سورہ کے نام کے نیچے لکھا ہوتا ہے آپ کہاں ہیں، جیسے "Page 3 of 604"۔
-related = reading_mode, reader_go_to, reader_talkback
-
-@topic reading_mode
-section = Reading | पढ़ना | Padhna | پڑھنا
-title.en = Reading mode: mushaf pages or flowing text
-title.hi = पढ़ने का तरीक़ा: मुसहफ़ के पन्ने या बहता टेक्स्ट
-title.rhi = Padhne ka tareeqa: mushaf pages ya flowing text
-title.ur = پڑھنے کا طریقہ: مصحف کے صفحات یا بہتا متن
-q = mushaf page mode
-q = flowing text mode
-q = change reading mode
-q = 604 pages madinah mushaf
-q = mushaf wale page kaise dekhe
-q = मुसहफ़ के पन्ने कैसे देखें
-q = مصحف کے صفحات کیسے دیکھیں
-a.en = In the reader, press "Settings" and choose "Reading mode":
-| • "Mushaf pages": the 604 pages of the Madinah mushaf, each page with the same ayat as the printed one. Each page starts with its number, surah and para.
-| • "Flowing text": the ayat one after another, which suits large text sizes.
-| The reader stays on the same ayah when you switch. Your bookmarks and place are the same in both.
-a.hi = रीडर में "Settings" दबाइए और "Reading mode" चुनिए:
-| • "Mushaf pages": मदीना मुसहफ़ के 604 पन्ने, हर पन्ने पर वही आयतें जो छपे हुए पर हैं। हर पन्ना अपने नंबर, सूरह और पारे से शुरू होता है।
-| • "Flowing text": आयतें एक के बाद एक, जो बड़े अक्षरों के लिए अच्छा है।
-| बदलने पर रीडर उसी आयत पर रहता है। बुकमार्क और आपकी जगह दोनों में एक ही रहते हैं।
-a.rhi = Reader mein "Settings" dabaiye aur "Reading mode" chuniye:
-| • "Mushaf pages": Madinah mushaf ke 604 page, har page par wahi ayatein jo chhape hue par hain. Har page apne number, surah aur pare se shuru hota hai.
-| • "Flowing text": ayatein ek ke baad ek, jo bade akshar ke liye achha hai.
-| Badalne par reader usi ayat par rehta hai. Bookmark aur aapki jagah dono mein ek hi rehte hain.
-a.ur = ریڈر میں "Settings" دبائیے اور "Reading mode" چنیے:
-| • "Mushaf pages": مدینہ مصحف کے 604 صفحات، ہر صفحے پر وہی آیات جو چھپے ہوئے پر ہیں۔ ہر صفحہ اپنے نمبر، سورہ اور پارے سے شروع ہوتا ہے۔
-| • "Flowing text": آیات ایک کے بعد ایک، جو بڑے حروف کے لیے اچھا ہے۔
-| بدلنے پر ریڈر اسی آیت پر رہتا ہے۔ بک مارک اور آپ کی جگہ دونوں میں ایک ہی رہتے ہیں۔
-related = turn_page, font_size, translation
-
-@topic reader_go_to
-section = Reading | पढ़ना | Padhna | پڑھنا
-title.en = Go to a surah, ayah, page or para in the reader
-title.hi = रीडर में किसी सूरह, आयत, पन्ने या पारे पर जाना
-title.rhi = Reader mein kisi surah, ayat, page ya pare par jaana
-title.ur = ریڈر میں کسی سورہ، آیت، صفحے یا پارے پر جانا
-q = go to page in reader
-q = jump to a surah while reading
-q = go to ayah in reader
-q = page number par kaise jaye
-q = reader mein para par jao
-q = पन्ने पर कैसे जाएं
-q = صفحے پر کیسے جائیں
-a.en = In the reader, press "Go to" at the top and choose "A surah…", "An ayah of …" (the surah you're reading), "A mushaf page…" or "A para…". The lists can be searched, for example type "50" for page 50.
-| The reader opens there, and TalkBack moves to it.
-| You can also ask Hifzy, like "Go to page 50".
-a.hi = रीडर में ऊपर "Go to" दबाइए और "A surah…", "An ayah of …" (जो सूरह आप पढ़ रहे हैं), "A mushaf page…" या "A para…" चुनिए। लिस्ट में ढूँढ भी सकते हैं, जैसे पन्ना 50 के लिए "50" लिखिए।
-| रीडर वहीं खुलता है, और TalkBack वहीं पहुँच जाता है।
-| आप Hifzy से भी कह सकते हैं, जैसे "पेज 50 पर जाओ"।
-a.rhi = Reader mein upar "Go to" dabaiye aur "A surah…", "An ayah of …" (jo surah aap padh rahe hain), "A mushaf page…" ya "A para…" chuniye. List mein dhoondh bhi sakte hain, jaise page 50 ke liye "50" likhiye.
-| Reader wahin khulta hai, aur TalkBack wahin pahunch jaata hai.
-| Aap Hifzy se bhi keh sakte hain, jaise "page 50 par jao".
-a.ur = ریڈر میں اوپر "Go to" دبائیے اور "A surah…"، "An ayah of …" (جو سورہ آپ پڑھ رہے ہیں)، "A mushaf page…" یا "A para…" چنیے۔ فہرست میں ڈھونڈ بھی سکتے ہیں، جیسے صفحہ 50 کے لیے "50" لکھیے۔
-| ریڈر وہیں کھلتا ہے، اور TalkBack وہیں پہنچ جاتا ہے۔
-| آپ Hifzy سے بھی کہہ سکتے ہیں، جیسے "صفحہ 50 پر جاؤ"۔
-related = turn_page, open_surah, hifzy_actions
-
-@topic reader_talkback
-section = Reading | पढ़ना | Padhna | پڑھنا
-title.en = Reading the Quran with TalkBack
-title.hi = TalkBack से क़ुरआन पढ़ना
-title.rhi = TalkBack se Quran padhna
-title.ur = TalkBack سے قرآن پڑھنا
-q = read continuously with talkback
-q = talkback reads ayah numbers
-q = where is this ayah
-q = copy an ayah
-q = talkback ayat number bolta hai
-q = लगातार कैसे पढ़वाएं
-q = مسلسل کیسے پڑھوائیں
-a.en = Put TalkBack on an ayah and start "Read from next item" (from TalkBack's menu). It reads ayah after ayah and moves on to the next page and surah by itself. Each ayah is read as one item: the Arabic, then the translation if one is shown.
-| • TalkBack reads only the text. To hear "Ayah 2" before each ayah, turn on "In the reader, TalkBack reads ayah numbers aloud" in You, Settings, Accessibility, or in the reader's Settings.
-| • To know where you are, open the actions menu on an ayah and choose "Where is this ayah": it says the surah, ayah, page and para. "Copy ayah" copies it with its reference.
-| • If the Arabic sounds wrong in your voice, in the reader's Settings choose "TalkBack reads the Arabic: in simple spelling". The screen stays the same.
-| • When TalkBack reaches the end of the screen, you hear one scrolling sound, then it goes on.
-a.hi = TalkBack को किसी आयत पर रखिए और TalkBack के मेन्यू से "Read from next item" चालू कीजिए। यह आयत के बाद आयत पढ़ता है और ख़ुद अगले पन्ने और सूरह पर चला जाता है। हर आयत एक साथ पढ़ी जाती है: अरबी, फिर तर्जुमा अगर दिख रहा हो।
-| • TalkBack सिर्फ़ टेक्स्ट पढ़ता है। हर आयत से पहले "Ayah 2" सुनना हो तो You, Settings, Accessibility में, या रीडर की Settings में "In the reader, TalkBack reads ayah numbers aloud" चालू कीजिए।
-| • आप कहाँ हैं जानने के लिए किसी आयत पर actions मेन्यू खोलिए और "Where is this ayah" चुनिए: यह सूरह, आयत, पन्ना और पारा बताता है। "Copy ayah" उसे हवाले के साथ कॉपी करता है।
-| • अगर आपकी आवाज़ में अरबी ग़लत लगे, तो रीडर की Settings में "TalkBack reads the Arabic: in simple spelling" चुनिए। स्क्रीन वैसी ही रहती है।
-| • जब TalkBack स्क्रीन के आख़िर पर पहुँचता है, तो एक स्क्रॉल की आवाज़ आती है, फिर वह आगे पढ़ता है।
-a.rhi = TalkBack ko kisi ayat par rakhiye aur TalkBack ke menu se "Read from next item" chalu kijiye. Ye ayat ke baad ayat padhta hai aur khud agle page aur surah par chala jaata hai. Har ayat ek saath padhi jaati hai: Arabic, phir tarjuma agar dikh raha ho.
-| • TalkBack sirf text padhta hai. Har ayat se pehle "Ayah 2" sunna ho to You, Settings, Accessibility mein, ya reader ki Settings mein "In the reader, TalkBack reads ayah numbers aloud" chalu kijiye.
-| • Aap kahan hain jaanne ke liye kisi ayat par actions menu kholiye aur "Where is this ayah" chuniye: ye surah, ayat, page aur para batata hai. "Copy ayah" use hawale ke saath copy karta hai.
-| • Agar aapki awaz mein Arabic galat lage, to reader ki Settings mein "TalkBack reads the Arabic: in simple spelling" chuniye. Screen waisi hi rehti hai.
-| • Jab TalkBack screen ke aakhir par pahunchta hai, to ek scroll ki awaz aati hai, phir wo aage padhta hai.
-a.ur = TalkBack کو کسی آیت پر رکھیے اور TalkBack کے مینو سے "Read from next item" چالو کیجیے۔ یہ آیت کے بعد آیت پڑھتا ہے اور خود اگلے صفحے اور سورہ پر چلا جاتا ہے۔ ہر آیت ایک ساتھ پڑھی جاتی ہے: عربی، پھر ترجمہ اگر دکھ رہا ہو۔
-| • TalkBack صرف متن پڑھتا ہے۔ ہر آیت سے پہلے "Ayah 2" سننا ہو تو You، Settings، Accessibility میں، یا ریڈر کی Settings میں "In the reader, TalkBack reads ayah numbers aloud" چالو کیجیے۔
-| • آپ کہاں ہیں جاننے کے لیے کسی آیت پر actions مینو کھولیے اور "Where is this ayah" چنیے: یہ سورہ، آیت، صفحہ اور پارہ بتاتا ہے۔ "Copy ayah" اسے حوالے کے ساتھ کاپی کرتا ہے۔
-| • اگر آپ کی آواز میں عربی غلط لگے تو ریڈر کی Settings میں "TalkBack reads the Arabic: in simple spelling" چنیے۔ اسکرین ویسی ہی رہتی ہے۔
-| • جب TalkBack اسکرین کے آخر پر پہنچتا ہے تو ایک اسکرول کی آواز آتی ہے، پھر وہ آگے پڑھتا ہے۔
-related = talkback, turn_page, reading_mode
+a.en = In the reader, swipe left or right to turn the page, or use the "Previous" and "Next" buttons at the bottom. Between them you'll see "Page 3 of 12".
+| The pages fit your screen and text size, so they are not the same as the pages of a printed mushaf. Each surah starts on a new page.
+a.hi = रीडर में पन्ना पलटने के लिए दाएं या बाएं स्वाइप कीजिए, या नीचे "Previous" और "Next" बटन इस्तेमाल कीजिए। इनके बीच में "Page 3 of 12" जैसा लिखा दिखेगा।
+| पन्ने आपकी स्क्रीन और अक्षरों के साइज़ के हिसाब से बनते हैं, इसलिए छपे हुए मुसहफ़ के पन्नों जैसे नहीं होते। हर सूरह नए पन्ने से शुरू होती है।
+a.rhi = Reader mein page palatne ke liye right ya left swipe kijiye, ya neeche "Previous" aur "Next" button use kijiye. Inke beech mein "Page 3 of 12" jaisa likha dikhega.
+| Pages aapki screen aur text size ke hisaab se bante hain, isliye chhape hue mushaf ke pages jaise nahi hote. Har surah naye page se shuru hoti hai.
+a.ur = ریڈر میں صفحہ پلٹنے کے لیے دائیں یا بائیں سوائپ کیجیے، یا نیچے "Previous" اور "Next" بٹن استعمال کیجیے۔ ان کے بیچ میں "Page 3 of 12" جیسا لکھا دکھے گا۔
+| صفحے آپ کی اسکرین اور حروف کے سائز کے حساب سے بنتے ہیں، اس لیے چھپے ہوئے مصحف کے صفحات جیسے نہیں ہوتے۔ ہر سورہ نئے صفحے سے شروع ہوتی ہے۔
+related = font_size, open_surah
 
 @topic font_size
 section = Reading | पढ़ना | Padhna | پڑھنا
@@ -698,21 +585,15 @@ q = अक्षर बड़े कैसे करें
 q = फॉन्ट छोटा है
 q = حروف بڑے کیسے کریں
 q = فونٹ سائز
-q = line spacing
-q = side margins
-a.en = In the reader, use "A−" and "A+" in the bottom row. "A+" makes the text bigger and "A−" smaller. Each press says the new size, like "Text size 28".
-| In the reader's "Settings" you can also choose the text size from a list, the "Line spacing" (Tight, Normal, Wide, Wider) and the "Side margins" (Narrow, Normal, Wide).
-| The reader stays on the same ayah, and your choice is remembered. A translation shown beside the Arabic is a little smaller; a translation shown alone takes the full size.
-a.hi = रीडर में नीचे वाली लाइन में "A−" और "A+" इस्तेमाल कीजिए। "A+" अक्षर बड़े करता है और "A−" छोटे। हर बार नया साइज़ बोला जाता है, जैसे "Text size 28"।
-| रीडर की "Settings" में आप लिस्ट से साइज़, "Line spacing" (Tight, Normal, Wide, Wider) और "Side margins" (Narrow, Normal, Wide) भी चुन सकते हैं।
-| रीडर उसी आयत पर रहता है, और आपकी पसंद याद रहती है। अरबी के साथ तर्जुमा थोड़ा छोटा दिखता है; अकेला तर्जुमा पूरे साइज़ में।
-a.rhi = Reader mein neeche wali line mein "A−" aur "A+" use kijiye. "A+" akshar bade karta hai aur "A−" chhote. Har baar naya size bola jata hai, jaise "Text size 28".
-| Reader ki "Settings" mein aap list se size, "Line spacing" (Tight, Normal, Wide, Wider) aur "Side margins" (Narrow, Normal, Wide) bhi chun sakte hain.
-| Reader usi ayat par rehta hai, aur aapki pasand yaad rehti hai. Arabic ke saath tarjuma thoda chhota dikhta hai; akela tarjuma poore size mein.
-a.ur = ریڈر میں نیچے والی لائن میں "A−" اور "A+" استعمال کیجیے۔ "A+" حروف بڑے کرتا ہے اور "A−" چھوٹے۔ ہر بار نیا سائز بولا جاتا ہے، جیسے "Text size 28"۔
-| ریڈر کی "Settings" میں آپ فہرست سے سائز، "Line spacing" (Tight، Normal، Wide، Wider) اور "Side margins" (Narrow، Normal، Wide) بھی چن سکتے ہیں۔
-| ریڈر اسی آیت پر رہتا ہے، اور آپ کی پسند یاد رہتی ہے۔ عربی کے ساتھ ترجمہ تھوڑا چھوٹا دکھتا ہے؛ اکیلا ترجمہ پورے سائز میں۔
-related = reading_mode, translation, dark_mode
+a.en = In the reader, use the "A−" and "A+" buttons at the bottom. "A+" makes the text bigger and "A−" smaller. Each press says the new size, like "Text size 28".
+| The size is remembered for next time. Translations are shown a little smaller than the Arabic.
+a.hi = रीडर में नीचे "A−" और "A+" बटन इस्तेमाल कीजिए। "A+" अक्षर बड़े करता है और "A−" छोटे। हर बार नया साइज़ बोला जाता है, जैसे "Text size 28"।
+| साइज़ अगली बार के लिए याद रहता है। तर्जुमा अरबी से थोड़ा छोटा दिखता है।
+a.rhi = Reader mein neeche "A−" aur "A+" button use kijiye. "A+" akshar bade karta hai aur "A−" chhote. Har baar naya size bola jata hai, jaise "Text size 28".
+| Size agli baar ke liye yaad rehta hai. Tarjuma Arabic se thoda chhota dikhta hai.
+a.ur = ریڈر میں نیچے "A−" اور "A+" بٹن استعمال کیجیے۔ "A+" حروف بڑے کرتا ہے اور "A−" چھوٹے۔ ہر بار نیا سائز بولا جاتا ہے، جیسے "Text size 28"۔
+| سائز اگلی بار کے لیے یاد رہتا ہے۔ ترجمہ عربی سے تھوڑا چھوٹا دکھتا ہے۔
+related = turn_page, dark_mode
 
 @topic translation
 section = Reading | पढ़ना | Padhna | پڑھنا
@@ -741,29 +622,31 @@ q = भाषा कैसे बदलें
 q = ترجمہ کیسے پڑھیں
 q = اردو میں کیسے پڑھیں
 q = زبان کیسے بدلیں
-q = translation only without arabic
-q = sirf tarjuma dikhao
-a.en = 1. Open a surah or para in the reader and press "Settings".
-| 2. Choose "Translation language" and pick a language. There are 103 translations in 42 languages, among them 16 in English, 8 in Urdu, 2 in Hindi, 2 in Bengali, 2 in Malayalam and 1 in Tamil. Where a language has several, choose the translator.
-| 3. Choose "Show": "Arabic only", "Arabic and translation" (the translation under each ayah), or "Translation only, without the Arabic".
-| The first time, a translation downloads once (1 to 4 MB, needs internet), then it works offline. The reader stays on the same ayah. Translations come from Tanzil (tanzil.net); each translator is named at the bottom of the reader.
-| Telugu, Marathi, Gujarati, Kannada and Punjabi are not available yet.
-a.hi = 1. रीडर में कोई सूरह या पारा खोलिए और "Settings" दबाइए।
-| 2. "Translation language" चुनिए और ज़बान चुनिए। 42 ज़बानों में 103 तर्जुमे हैं, जिनमें 16 अंग्रेज़ी, 8 उर्दू, 2 हिंदी, 2 बांग्ला, 2 मलयालम और 1 तमिल। जहाँ एक ज़बान में कई हों, तर्जुमा करने वाले को चुनिए।
-| 3. "Show" चुनिए: "Arabic only", "Arabic and translation" (हर आयत के नीचे तर्जुमा), या "Translation only, without the Arabic"।
-| पहली बार तर्जुमा एक बार डाउनलोड होता है (1 से 4 MB, इंटरनेट चाहिए), फिर बिना इंटरनेट चलता है। रीडर उसी आयत पर रहता है। तर्जुमे Tanzil (tanzil.net) से हैं; हर तर्जुमा करने वाले का नाम रीडर में नीचे लिखा है।
-| तेलुगु, मराठी, गुजराती, कन्नड़ और पंजाबी अभी नहीं हैं।
-a.rhi = 1. Reader mein koi surah ya para kholiye aur "Settings" dabaiye.
-| 2. "Translation language" chuniye aur zaban chuniye. 42 zabanon mein 103 tarjume hain, jinmein 16 English, 8 Urdu, 2 Hindi, 2 Bangla, 2 Malayalam aur 1 Tamil. Jahan ek zaban mein kai hon, tarjuma karne wale ko chuniye.
-| 3. "Show" chuniye: "Arabic only", "Arabic and translation" (har ayat ke neeche tarjuma), ya "Translation only, without the Arabic".
-| Pehli baar tarjuma ek baar download hota hai (1 se 4 MB, internet chahiye), phir bina internet chalta hai. Reader usi ayat par rehta hai. Tarjume Tanzil (tanzil.net) se hain; har tarjuma karne wale ka naam reader mein neeche likha hai.
-| Telugu, Marathi, Gujarati, Kannada aur Punjabi abhi nahi hain.
-a.ur = 1. ریڈر میں کوئی سورہ یا پارہ کھولیے اور "Settings" دبائیے۔
-| 2. "Translation language" چنیے اور زبان چنیے۔ 42 زبانوں میں 103 ترجمے ہیں، جن میں 16 انگریزی، 8 اردو، 2 ہندی، 2 بنگالی، 2 ملیالم اور 1 تامل۔ جہاں ایک زبان میں کئی ہوں، مترجم کو چنیے۔
-| 3. "Show" چنیے: "Arabic only"، "Arabic and translation" (ہر آیت کے نیچے ترجمہ)، یا "Translation only, without the Arabic"۔
-| پہلی بار ترجمہ ایک بار ڈاؤن لوڈ ہوتا ہے (1 سے 4 MB، انٹرنیٹ چاہیے)، پھر بغیر انٹرنیٹ چلتا ہے۔ ریڈر اسی آیت پر رہتا ہے۔ ترجمے Tanzil (tanzil.net) سے ہیں؛ ہر مترجم کا نام ریڈر میں نیچے لکھا ہے۔
-| تیلگو، مراٹھی، گجراتی، کنڑ اور پنجابی ابھی نہیں ہیں۔
-related = reading_mode, open_surah, offline_what
+a.en = 1. Open a surah or para in the reader.
+| 2. Tap the language button at the top. It says "Language: Arabic".
+| 3. Choose a language: "English — Saheeh International", "Urdu — Fateh Muhammad Jalandhry", "Hindi — Suhel Farooq Khan and Saifur Rahman Nadwi", or "More languages…" for about 120 translations in about 50 languages.
+| The first time you choose a translation it downloads once (about 1.5 MB, needs internet), then it works offline. The reader stays on the same ayah.
+| To go back, tap the language button and choose "Arabic (the original)".
+| Your choice is remembered for the whole reader. Bookmarks, Memorize and the Ayah of the day stay in Arabic.
+a.hi = 1. रीडर में कोई सूरह या पारा खोलिए।
+| 2. ऊपर भाषा वाला बटन दबाइए। उस पर "Language: Arabic" लिखा है।
+| 3. ज़बान चुनिए: "English — Saheeh International", "Urdu — Fateh Muhammad Jalandhry", "Hindi — Suhel Farooq Khan and Saifur Rahman Nadwi", या "More languages…" जिसमें लगभग 50 ज़बानों के करीब 120 तर्जुमे हैं।
+| पहली बार कोई तर्जुमा चुनने पर वह एक बार डाउनलोड होता है (लगभग 1.5 MB, इंटरनेट चाहिए), फिर बिना इंटरनेट चलता है। रीडर उसी आयत पर रहता है।
+| वापस अरबी के लिए भाषा वाला बटन दबाइए और "Arabic (the original)" चुनिए।
+| आपकी पसंद पूरे रीडर के लिए याद रहती है। बुकमार्क, Memorize और आज की आयत अरबी में ही रहते हैं।
+a.rhi = 1. Reader mein koi surah ya para kholiye.
+| 2. Upar language wala button dabaiye. Us par "Language: Arabic" likha hai.
+| 3. Zaban chuniye: "English — Saheeh International", "Urdu — Fateh Muhammad Jalandhry", "Hindi — Suhel Farooq Khan and Saifur Rahman Nadwi", ya "More languages…" jismein lagbhag 50 zabanon ke kareeb 120 tarjume hain.
+| Pehli baar koi tarjuma chunne par wo ek baar download hota hai (lagbhag 1.5 MB, internet chahiye), phir bina internet chalta hai. Reader usi ayat par rehta hai.
+| Wapas Arabic ke liye language wala button dabaiye aur "Arabic (the original)" chuniye.
+| Aapki pasand poore reader ke liye yaad rehti hai. Bookmarks, Memorize aur aaj ki ayat Arabic mein hi rehte hain.
+a.ur = 1. ریڈر میں کوئی سورہ یا پارہ کھولیے۔
+| 2. اوپر زبان والا بٹن دبائیے۔ اس پر "Language: Arabic" لکھا ہے۔
+| 3. زبان چنیے: "English — Saheeh International"، "Urdu — Fateh Muhammad Jalandhry"، "Hindi — Suhel Farooq Khan and Saifur Rahman Nadwi"، یا "More languages…" جس میں تقریباً 50 زبانوں کے قریب 120 ترجمے ہیں۔
+| پہلی بار کوئی ترجمہ چننے پر وہ ایک بار ڈاؤن لوڈ ہوتا ہے (تقریباً 1.5 MB، انٹرنیٹ چاہیے)، پھر بغیر انٹرنیٹ چلتا ہے۔ ریڈر اسی آیت پر رہتا ہے۔
+| واپس عربی کے لیے زبان والا بٹن دبائیے اور "Arabic (the original)" چنیے۔
+| آپ کی پسند پورے ریڈر کے لیے یاد رہتی ہے۔ بک مارک، Memorize اور آج کی آیت عربی میں ہی رہتے ہیں۔
+related = open_surah, offline_what
 
 @topic bookmark_add
 section = Reading | पढ़ना | Padhna | پڑھنا
@@ -848,21 +731,21 @@ q = जहां छोड़ा था वहीं से
 q = جہاں چھوڑا تھا وہیں سے
 open = home
 a.en = On the "Home" tab, under "Continue", there are two buttons:
-| • "Continue reading …" opens the reader at the ayah where you stopped.
+| • "Continue reading …" opens the reader on the page where you stopped.
 | • "Continue listening to …" opens the player and carries on playing.
-| The reader keeps your place by the ayah itself, in every surah and para, and keeps it when you change the reading mode, text size or translation. It is saved as you read, not only when you close the app.
+| They appear after you've read or listened to something. The reader also remembers your page in every surah and para on its own.
 a.hi = "Home" टैब पर "Continue" के नीचे दो बटन हैं:
-| • "Continue reading …" रीडर को उसी आयत पर खोलता है जहां आप रुके थे।
+| • "Continue reading …" रीडर को उसी पन्ने पर खोलता है जहां आप रुके थे।
 | • "Continue listening to …" प्लेयर खोलकर वहीं से चलाता है।
-| रीडर आपकी जगह आयत के हिसाब से याद रखता है, हर सूरह और पारे में, और पढ़ने का तरीक़ा, अक्षरों का साइज़ या तर्जुमा बदलने पर भी। यह पढ़ते हुए ही सेव होती है, सिर्फ़ ऐप बंद करने पर नहीं।
+| ये तब दिखते हैं जब आप कुछ पढ़ या सुन चुके हों। रीडर हर सूरह और पारे में आपका पन्ना ख़ुद भी याद रखता है।
 a.rhi = "Home" tab par "Continue" ke neeche do button hain:
-| • "Continue reading …" reader ko usi ayat par kholta hai jahan aap ruke the.
+| • "Continue reading …" reader ko usi page par kholta hai jahan aap ruke the.
 | • "Continue listening to …" player kholkar wahin se chalata hai.
-| Reader aapki jagah ayat ke hisaab se yaad rakhta hai, har surah aur pare mein, aur reading mode, text size ya tarjuma badalne par bhi. Ye padhte hue hi save hoti hai, sirf app band karne par nahi.
+| Ye tab dikhte hain jab aap kuch padh ya sun chuke hon. Reader har surah aur para mein aapka page khud bhi yaad rakhta hai.
 a.ur = "Home" ٹیب پر "Continue" کے نیچے دو بٹن ہیں:
-| • "Continue reading …" ریڈر کو اسی آیت پر کھولتا ہے جہاں آپ رکے تھے۔
+| • "Continue reading …" ریڈر کو اسی صفحے پر کھولتا ہے جہاں آپ رکے تھے۔
 | • "Continue listening to …" پلیئر کھول کر وہیں سے چلاتا ہے۔
-| ریڈر آپ کی جگہ آیت کے حساب سے یاد رکھتا ہے، ہر سورہ اور پارے میں، اور پڑھنے کا طریقہ، حروف کا سائز یا ترجمہ بدلنے پر بھی۔ یہ پڑھتے ہوئے ہی محفوظ ہوتی ہے، صرف ایپ بند کرنے پر نہیں۔
+| یہ تب دکھتے ہیں جب آپ کچھ پڑھ یا سن چکے ہوں۔ ریڈر ہر سورہ اور پارے میں آپ کا صفحہ خود بھی یاد رکھتا ہے۔
 related = open_surah, listen_surah
 
 @topic ayah_of_day
