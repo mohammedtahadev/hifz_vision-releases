@@ -1,8 +1,8 @@
 {
-    "versionCode":  25,
-    "versionName":  "0.0.24",
-    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.24-25.apk",
-    "notes":  "The Quran reader is back as it was, and ayat no longer disappear from Memorize.",
+    "versionCode":  26,
+    "versionName":  "0.0.25",
+    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.25-26.apk",
+    "notes":  "Choose the Quran script (IndoPak or Madinah) in Settings; the reader gets more of the screen; Recite and check reports an ayah left half done.",
     "mandatory":  false,
-    "releasedAt":  "2026-10-29"
+    "releasedAt":  "2026-10-31"
 }

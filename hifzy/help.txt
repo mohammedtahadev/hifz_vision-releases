@@ -38,6 +38,7 @@ page = page, pages, panna, safha, safa, पन्ना, पेज, सफ़्
 next = next, agla, agli, agle, aage, आगे, अगला, अगली, अगले, اگلا, اگلی, اگلے, آگے
 previous = previous, pichla, pichli, pichle, peeche, piche, back, पिछला, पिछली, पीछे, پچھلا, پچھلی, پیچھے
 dark = dark mode, night mode, dark, black, kala, raat, theme, डार्क, नाइट, काला, ڈارک, نائٹ, کالا
+script = script, scripts, khat, khatt, rasm, rasmul khat, indopak, indo pak, indo-pak, hindi quran, pakistani quran, uthmani, usmani, madani, madinah, madina, nastaleeq, nastaliq, naskh, mushaf style, writing, likhai, लिपि, ख़त, खत, लिखाई, इंडोपाक, उस्मानी, मदनी, خط, رسم, لکھائی, انڈوپاک, عثمانی, مدنی, نستعلیق
 account = account, login, log in, signin, sign in, google, gmail, khata, अकाउंट, लॉगिन, साइन इन, गूगल, اکاؤنٹ, لاگ ان, سائن ان, گوگل
 update = update, updates, new version, naya version, latest, अपडेट, नया वर्जन, اپڈیٹ, اپ ڈیٹ, نیا ورژن
 mistake = mistake, mistakes, galti, ghalti, galtiyan, galat, ghalat, error, errors, wrong, गलती, ग़लती, गलतियां, गलत, غلطی, غلطیاں, غلط
@@ -593,7 +594,48 @@ a.rhi = Reader mein neeche "A−" aur "A+" button use kijiye. "A+" akshar bade k
 | Size agli baar ke liye yaad rehta hai. Tarjuma Arabic se thoda chhota dikhta hai.
 a.ur = ریڈر میں نیچے "A−" اور "A+" بٹن استعمال کیجیے۔ "A+" حروف بڑے کرتا ہے اور "A−" چھوٹے۔ ہر بار نیا سائز بولا جاتا ہے، جیسے "Text size 28"۔
 | سائز اگلی بار کے لیے یاد رہتا ہے۔ ترجمہ عربی سے تھوڑا چھوٹا دکھتا ہے۔
-related = turn_page, dark_mode
+related = turn_page, dark_mode, quran_script
+
+@topic quran_script
+section = Reading | पढ़ना | Padhna | پڑھنا
+title.en = Choose the Quran script: IndoPak or Madinah
+title.hi = क़ुरआन का ख़त चुनना: इंडोपाक या मदनी
+title.rhi = Quran ka khat chunna: IndoPak ya Madinah
+title.ur = قرآن کا خط چننا: انڈوپاک یا مدنی
+q = change the quran script
+q = indopak quran
+q = i want the indopak script
+q = madinah mushaf font
+q = uthmani script
+q = change font style
+q = khat kaise badle
+q = indopak wala quran chahiye
+q = quran ki likhai badlo
+q = ख़त कैसे बदलें
+q = इंडोपाक क़ुरआन
+q = خط کیسے بدلیں
+q = انڈوپاک قرآن
+a.en = Go to "You", then "Settings", and under "Quran reader" choose "Quran script". There are three:
+| • "Amiri, as before": the script the reader has always used.
+| • "Madinah": the Uthmani script of the mushaf printed in Madinah, by the King Fahd Complex.
+| • "IndoPak": the Nastaleeq script of the mushafs printed in India and Pakistan, also by the King Fahd Complex.
+| The choice is saved straight away and the list closes; the reader shows it the next time you open a surah or para. With TalkBack the ayat sound the same in every script.
+a.hi = "You" में जाइए, फिर "Settings", और "Quran reader" के नीचे "Quran script" चुनिए। तीन हैं:
+| • "Amiri, as before": वही ख़त जो रीडर में हमेशा से था।
+| • "Madinah": मदीना में छपे मुसहफ़ का उस्मानी ख़त, King Fahd Complex का।
+| • "IndoPak": हिंदुस्तान और पाकिस्तान में छपे मुसहफ़ों का नस्तालीक़ ख़त, ये भी King Fahd Complex का।
+| चुनते ही सेव हो जाता है और लिस्ट बंद हो जाती है; अगली बार सूरह या पारा खोलने पर रीडर उसी में दिखाता है। TalkBack में आयतें हर ख़त में एक जैसी सुनाई देती हैं।
+a.rhi = "You" mein jaiye, phir "Settings", aur "Quran reader" ke neeche "Quran script" chuniye. Teen hain:
+| • "Amiri, as before": wahi khat jo reader mein hamesha se tha.
+| • "Madinah": Madina mein chhape mushaf ka Usmani khat, King Fahd Complex ka.
+| • "IndoPak": Hindustan aur Pakistan mein chhape mushafon ka Nastaleeq khat, ye bhi King Fahd Complex ka.
+| Chunte hi save ho jata hai aur list band ho jati hai; agli baar surah ya para kholne par reader usi mein dikhata hai. TalkBack mein ayatein har khat mein ek jaisi sunai deti hain.
+a.ur = "You" میں جائیے، پھر "Settings"، اور "Quran reader" کے نیچے "Quran script" چنیے۔ تین ہیں:
+| • "Amiri, as before": وہی خط جو ریڈر میں ہمیشہ سے تھا۔
+| • "Madinah": مدینہ میں چھپے مصحف کا عثمانی خط، King Fahd Complex کا۔
+| • "IndoPak": ہندوستان اور پاکستان میں چھپے مصحفوں کا نستعلیق خط، یہ بھی King Fahd Complex کا۔
+| چنتے ہی محفوظ ہو جاتا ہے اور فہرست بند ہو جاتی ہے؛ اگلی بار سورہ یا پارہ کھولنے پر ریڈر اسی میں دکھاتا ہے۔ TalkBack میں آیتیں ہر خط میں ایک جیسی سنائی دیتی ہیں۔
+related = font_size, translation
 
 @topic translation
 section = Reading | पढ़ना | Padhna | پڑھنا
