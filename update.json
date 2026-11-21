@@ -1,8 +1,8 @@
 {
-    "versionCode":  27,
-    "versionName":  "0.0.26",
-    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.26-27.apk",
-    "notes":  "IndoPak and Madinah scripts: lines closer together, and the source line names the King Fahd Complex.",
+    "versionCode":  28,
+    "versionName":  "0.0.27",
+    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.27-28.apk",
+    "notes":  "The Quran reader is back as it was in 0.0.24, easier with TalkBack.",
     "mandatory":  false,
-    "releasedAt":  "2026-10-31"
+    "releasedAt":  "2026-11-21"
 }
