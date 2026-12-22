@@ -1,8 +1,8 @@
 {
-    "versionCode":  28,
-    "versionName":  "0.0.27",
-    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.27-28.apk",
-    "notes":  "The Quran reader is back as it was in 0.0.24, easier with TalkBack.",
+    "versionCode":  29,
+    "versionName":  "0.0.28",
+    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.28-29.apk",
+    "notes":  "A new update is available.",
     "mandatory":  false,
-    "releasedAt":  "2026-11-21"
+    "releasedAt":  "2026-12-22"
 }

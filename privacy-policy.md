@@ -1,6 +1,6 @@
 # hifz_vision Privacy Policy
 
-**Effective date:** 26 October 2026
+**Effective date:** 22 December 2026
 
 hifz_vision is a free Quran reading, listening and memorisation app for Android, made to work well with screen readers. This policy explains what information the app uses, why, and the choices you have.
 
@@ -8,20 +8,20 @@ Contact: **hifzvision@gmail.com**
 
 ## The short version
 
-- You can use the whole app **without an account**. The app still tells our server, each time it opens, which phone model and app version it runs on, so we can count how many people use it and stop misuse (see "Your phone and the app").
-- If you **sign in with Google**, your profile, bookmarks and last reading and listening place are saved online, so you can get them back on a new phone.
+- The app is used **signed in**, with a Google account or with your email address (we email you a sign-in link; there is no password). Your profile, bookmarks, Memorize list and last reading and listening place are saved online, so you can get them back on a new phone.
+- Each time the app opens, it also tells our server which phone model and app version it runs on, so we can count how many people use it and stop misuse (see "Your phone and the app").
 - We do **not** sell your information, show ads or use advertising trackers.
 - You can **delete your account and online data** at any time from inside the app.
 - **Hifzy**, the in-app helper, answers from the app's own guide without internet. When you are online, your question, typed or spoken, is sent to our server with a short description of where you are in the app, so Hifzy can answer in its own words and do what you ask in the app. The question is kept for 30 days, and a problem you report through Hifzy for 90 days (see below).
 - **Prayer times** use the city you type, or your approximate location if you choose "Use my location". Your location is used only to work out prayer times and is not saved online.
 
-## Information saved online when you sign in with Google
+## Information saved online with your account
 
-Signing in is optional. If you choose to sign in, the app saves the following to our online database:
+You sign in with Google or with your email address. The app then saves the following to our online database:
 
 | Information | Why |
 |---|---|
-| Your Google account's email address and name | To know which record is yours, and to contact you about your account if needed |
+| Your email address, and your name if you sign in with Google | To know which record is yours, and to contact you about your account if needed |
 | The name, bio and country you entered in the app | To bring your profile back on a new phone |
 | Your gender, only if you choose one (it is optional, and "Prefer not to say" is an option) | To understand who uses the app, as a count of how many users are male or female |
 | Your bookmarked ayat | To bring your bookmarks back on a new phone |
@@ -29,7 +29,7 @@ Signing in is optional. If you choose to sign in, the app saves the following to
 | The last surah or para you read and listened to | To let you continue where you left off |
 | The app version and the last time the app saved your data | To help us fix problems and understand which versions are still in use |
 
-We do not collect your password. Google handles sign-in, and we only receive your email address, your name and an account identifier.
+We never see or keep a password. With Google, Google handles sign-in and we receive your email address, your name and an account identifier. With your email address, Firebase Authentication (by Google) emails you a one-time sign-in link, and we receive your email address and an account identifier.
 
 ## Who can see it
 
@@ -41,12 +41,12 @@ We do not share, sell or rent your information to anyone else. We will only disc
 
 ## Your phone and the app
 
-Each time the app opens with internet, it tells our server (server.swarupbaral.in) that it is being used, with or without an account. It sends:
+Each time the app opens with internet, it tells our server (server.swarupbaral.in) that it is being used. It sends:
 
 - your phone's Android ID, a number Android gives each app on each phone, which stays the same if the app is reinstalled;
 - the phone's maker and model, its Android version, and the app version;
 - the country from your profile, or your phone's region, and your phone's language;
-- your Google account's email address, only if you signed in to the app;
+- the email address you are signed in with;
 - the random number your copy of the app uses with Hifzy (see "Hifzy, the in-app helper"), so the team can give this phone, or your account, more Hifzy questions each day.
 
 We use this to count how many people use the app and on which phones and versions, and to stop the app on a phone that misuses it: the team can block a phone, and the app then stops working on it. The server answers only whether the phone is blocked. Only the hifz_vision team can see this information, in an admin app protected by a name and PIN for each team member.
@@ -104,17 +104,16 @@ We keep your online information for as long as your account exists. When you del
 
 ## Your choices
 
-- **Use the app without signing in.** Your profile, bookmarks and Memorize list are then never saved online; only the phone details described under "Your phone and the app" are.
 - **Use Hifzy offline.** With no internet, Hifzy's answers come from your phone and nothing is sent.
 - **Type instead of speaking** to Hifzy, if you prefer your voice not to go through your phone's speech recognition.
 - **Type your city** for prayer times instead of sharing your location.
-- **Sign out** at any time in You → Profile → Account. What was already saved online stays there until you delete it.
+- **Sign out** at any time in You → Profile → Account. What was already saved online stays there until you delete it. The app asks you to sign in again before it can be used.
 - **Delete your account and online data** in You → Profile → Account → Delete my account and online data.
 - **Ask us.** You can also email hifzvision@gmail.com to ask for a copy of your information, to have it corrected, or to have it deleted.
 
 ## Children
 
-hifz_vision is used by people of all ages who are learning the Quran. We do not knowingly collect information from children under 13 without a parent's or guardian's involvement. Children can use the app fully without signing in. If you are a parent or guardian and believe your child has signed in without your consent, email us and we will delete the account.
+hifz_vision is used by people of all ages who are learning the Quran. We do not knowingly collect information from children under 13 without a parent's or guardian's involvement. A child under 13 should sign in with a parent's or guardian's involvement, for example with an account the parent manages. If you are a parent or guardian and believe your child has signed in without your consent, email us and we will delete the account.
 
 ## Security
 

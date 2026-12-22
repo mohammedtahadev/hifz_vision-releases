@@ -329,7 +329,7 @@ a.en = Hifz Vision is a calm place to read, listen to and memorize the Quran, ma
 | • Keep your own list of ayat and rukus to practise, in the "Memorize" tab.
 | • Test yourself with "Recite and check": recite from memory and the phone tells you your mistakes.
 | • See prayer times for your city.
-| • Bookmark ayat and save everything online with Google sign-in.
+| • Bookmark ayat; everything is saved online in your account.
 a.hi = Hifz Vision क़ुरआन पढ़ने, सुनने और याद करने की एक सुकून वाली जगह है, जो TalkBack के साथ अच्छे से चलती है। आप यह कर सकते हैं:
 | • पूरा क़ुरआन अरबी में, या तर्जुमे में पढ़ें (अंग्रेज़ी, उर्दू, हिंदी और कई ज़बानें)।
 | • कोई भी सूरह या पारा 21 क़ारियों की आवाज़ में सुनें, दोहराने, रफ़्तार और स्लीप टाइमर के साथ।
@@ -338,7 +338,7 @@ a.hi = Hifz Vision क़ुरआन पढ़ने, सुनने और �
 | • "Memorize" टैब में अपनी आयतें और रुकू की लिस्ट रखें।
 | • "Recite and check" से अपना इम्तिहान लें: ज़बानी पढ़िए, फ़ोन ग़लतियां बताएगा।
 | • अपने शहर के नमाज़ के वक़्त देखें।
-| • आयतों पर बुकमार्क लगाएं और Google से साइन इन करके सब कुछ ऑनलाइन महफ़ूज़ रखें।
+| • आयतों पर बुकमार्क लगाएं; सब कुछ आपके अकाउंट में ऑनलाइन महफ़ूज़ रहता है।
 a.rhi = Hifz Vision Quran padhne, sunne aur yaad karne ki ek sukoon wali jagah hai, jo TalkBack ke saath achhe se chalti hai. Aap ye kar sakte hain:
 | • Poora Quran Arabic mein, ya tarjume mein padhein (English, Urdu, Hindi aur kai zabanein).
 | • Koi bhi surah ya para 21 qariyon ki awaz mein sunein, repeat, speed aur sleep timer ke saath.
@@ -347,7 +347,7 @@ a.rhi = Hifz Vision Quran padhne, sunne aur yaad karne ki ek sukoon wali jagah h
 | • "Memorize" tab mein apni ayaton aur rukuon ki list rakhein.
 | • "Recite and check" se apna test lein: zabani padhiye, phone galtiyan batayega.
 | • Apne shehar ke namaz ke waqt dekhein.
-| • Ayaton par bookmark lagayein aur Google se sign in karke sab kuch online safe rakhein.
+| • Ayaton par bookmark lagayein; sab kuch aapke account mein online safe rehta hai.
 a.ur = Hifz Vision قرآن پڑھنے، سننے اور یاد کرنے کی ایک پرسکون جگہ ہے، جو TalkBack کے ساتھ اچھی طرح چلتی ہے۔ آپ یہ کر سکتے ہیں:
 | • پورا قرآن عربی میں، یا ترجمے میں پڑھیں (انگریزی، اردو، ہندی اور کئی زبانیں)۔
 | • کوئی بھی سورہ یا پارہ 21 قاریوں کی آواز میں سنیں، دہرانے، رفتار اور سلیپ ٹائمر کے ساتھ۔
@@ -356,7 +356,7 @@ a.ur = Hifz Vision قرآن پڑھنے، سننے اور یاد کرنے کی ا
 | • "Memorize" ٹیب میں اپنی آیات اور رکوع کی فہرست رکھیں۔
 | • "Recite and check" سے اپنا امتحان لیں: زبانی پڑھیے، فون غلطیاں بتائے گا۔
 | • اپنے شہر کے نماز کے اوقات دیکھیں۔
-| • آیات پر بک مارک لگائیں اور Google سے سائن ان کر کے سب کچھ آن لائن محفوظ رکھیں۔
+| • آیات پر بک مارک لگائیں؛ سب کچھ آپ کے اکاؤنٹ میں آن لائن محفوظ رہتا ہے۔
 related = all_tabs, help_how, offline_what
 
 @topic all_tabs
@@ -383,7 +383,7 @@ a.en = At the bottom of the screen there are five tabs:
 | • "Read": open any surah or para to read.
 | • "Listen": play any surah or para.
 | • "Memorize": your own list of ayat and rukus to memorize, and "Recite and check".
-| • "You": your profile and Google account, and "Settings".
+| • "You": your profile and account, and "Settings".
 | Bookmarks are in the "Read" tab, and Prayer times are on "Home".
 a.hi = स्क्रीन के नीचे पांच टैब हैं:
 | • "Home": आज की हिजरी और आम तारीख़, पढ़ना या सुनना जारी रखना, आज की आयत, और Prayer times और Help के बटन।
@@ -397,7 +397,7 @@ a.rhi = Screen ke neeche paanch tabs hain:
 | • "Read": koi bhi surah ya para padhne ke liye.
 | • "Listen": koi bhi surah ya para sunne ke liye.
 | • "Memorize": yaad karne wali ayaton aur rukuon ki aapki list, aur "Recite and check".
-| • "You": aapki profile, Google account, aur "Settings".
+| • "You": aapki profile, account, aur "Settings".
 | Bookmarks "Read" tab mein hain, aur namaz ke waqt "Home" par.
 a.ur = اسکرین کے نیچے پانچ ٹیب ہیں:
 | • "Home": آج کی ہجری اور عام تاریخ، پڑھنا یا سننا جاری رکھنا، آج کی آیت، اور Prayer times اور Help کے بٹن۔
@@ -699,19 +699,19 @@ q = بک مارک کیسے ہٹائیں
 a.en = Open the "Read" tab and press "Bookmarks". Your bookmarks are listed in the order of the Quran, each with its reference (like "Al-Baqarah 2:255") and the Arabic text.
 | • Tap a bookmark to open the reader at that ayah.
 | • To remove one, long press it, or use the TalkBack action "Remove bookmark". Careful: a long press removes it straight away.
-| If you sign in with Google, your bookmarks are also saved online.
+| Your bookmarks are also saved online in your account.
 a.hi = "Read" टैब खोलिए और "Bookmarks" दबाइए। आपके बुकमार्क क़ुरआन की तरतीब में दिखते हैं, हर एक के साथ उसका हवाला (जैसे "Al-Baqarah 2:255") और अरबी टेक्स्ट।
 | • किसी बुकमार्क पर टैप करने से रीडर उसी आयत पर खुलेगा।
 | • हटाने के लिए उसे लंबा दबाइए, या TalkBack का action "Remove bookmark" चुनिए। ध्यान रहे: लंबा दबाते ही वह फ़ौरन हट जाता है।
-| Google से साइन इन करेंगे तो बुकमार्क ऑनलाइन भी महफ़ूज़ रहेंगे।
+| बुकमार्क आपके अकाउंट में ऑनलाइन भी महफ़ूज़ रहते हैं।
 a.rhi = "Read" tab kholiye aur "Bookmarks" dabaiye. Aapke bookmarks Quran ki tarteeb mein dikhte hain, har ek ke saath uska hawala (jaise "Al-Baqarah 2:255") aur Arabic text.
 | • Kisi bookmark par tap karne se reader usi ayat par khulega.
 | • Hatane ke liye use long press kijiye, ya TalkBack ka action "Remove bookmark" chuniye. Dhyaan rahe: long press karte hi wo foran hat jata hai.
-| Google se sign in karenge to bookmarks online bhi safe rahenge.
+| Bookmarks aapke account mein online bhi safe rehte hain.
 a.ur = "Read" ٹیب کھولیے اور "Bookmarks" دبائیے۔ آپ کے بک مارک قرآن کی ترتیب میں دکھتے ہیں، ہر ایک کے ساتھ اس کا حوالہ (جیسے "Al-Baqarah 2:255") اور عربی متن۔
 | • کسی بک مارک پر ٹیپ کرنے سے ریڈر اسی آیت پر کھلے گا۔
 | • ہٹانے کے لیے اسے لمبا دبائیے، یا TalkBack کا action "Remove bookmark" چنیے۔ دھیان رہے: لمبا دباتے ہی وہ فوراً ہٹ جاتا ہے۔
-| Google سے سائن ان کریں گے تو بک مارک آن لائن بھی محفوظ رہیں گے۔
+| بک مارک آپ کے اکاؤنٹ میں آن لائن بھی محفوظ رہتے ہیں۔
 related = bookmark_add, sign_in
 
 @topic continue_reading
@@ -1633,28 +1633,28 @@ a.en = Open the "Memorize" tab. It has two lists, "Ayat" and "Rukus".
 | • Each tap counts as one practice, so each row says "Not practised yet" or "Practised 3 times, last …".
 | • The "Sort" menu orders them by "Newest added", "Oldest added", "Recently practised" or "Mushaf order".
 | • To remove an item, long press it or use the TalkBack action "Remove from Memorize". A long press removes it straight away.
-| If you sign in with Google, the list and counts are saved online too.
+| The list and counts are saved online in your account too.
 a.hi = "Memorize" टैब खोलिए। इसमें दो लिस्ट हैं, "Ayat" और "Rukus"।
 | • आयत पर टैप: प्लेयर उसकी सूरह में उसी आयत से खुलेगा, "Repeat ayah" ऑन के साथ।
 | • रुकू पर टैप: प्लेयर सिर्फ़ वही रुकू चलाएगा, "Repeat whole ruku" ऑन के साथ।
 | • हर टैप एक अभ्यास गिना जाता है, इसलिए हर लाइन पर "Not practised yet" या "Practised 3 times, last …" लिखा होता है।
 | • "Sort" मेन्यू से तरतीब बदलिए: "Newest added", "Oldest added", "Recently practised" या "Mushaf order"।
 | • हटाने के लिए उसे लंबा दबाइए या TalkBack action "Remove from Memorize" चुनिए। लंबा दबाते ही वह फ़ौरन हट जाता है।
-| Google से साइन इन करेंगे तो लिस्ट और गिनती ऑनलाइन भी महफ़ूज़ रहेगी।
+| लिस्ट और गिनती आपके अकाउंट में ऑनलाइन भी महफ़ूज़ रहती है।
 a.rhi = "Memorize" tab kholiye. Ismein do list hain, "Ayat" aur "Rukus".
 | • Ayat par tap: player uski surah mein usi ayat se khulega, "Repeat ayah" on ke saath.
 | • Ruku par tap: player sirf wahi ruku chalayega, "Repeat whole ruku" on ke saath.
 | • Har tap ek practice gina jata hai, isliye har line par "Not practised yet" ya "Practised 3 times, last …" likha hota hai.
 | • "Sort" menu se tarteeb badaliye: "Newest added", "Oldest added", "Recently practised" ya "Mushaf order".
 | • Hatane ke liye use long press kijiye ya TalkBack action "Remove from Memorize" chuniye. Long press karte hi wo foran hat jata hai.
-| Google se sign in karenge to list aur ginti online bhi safe rahegi.
+| List aur ginti aapke account mein online bhi safe rehti hai.
 a.ur = "Memorize" ٹیب کھولیے۔ اس میں دو فہرستیں ہیں، "Ayat" اور "Rukus"۔
 | • آیت پر ٹیپ: پلیئر اس کی سورہ میں اسی آیت سے کھلے گا، "Repeat ayah" آن کے ساتھ۔
 | • رکوع پر ٹیپ: پلیئر صرف وہی رکوع چلائے گا، "Repeat whole ruku" آن کے ساتھ۔
 | • ہر ٹیپ ایک مشق گنی جاتی ہے، اس لیے ہر لائن پر "Not practised yet" یا "Practised 3 times, last …" لکھا ہوتا ہے۔
 | • "Sort" مینو سے ترتیب بدلیے: "Newest added"، "Oldest added"، "Recently practised" یا "Mushaf order"۔
 | • ہٹانے کے لیے اسے لمبا دبائیے یا TalkBack action "Remove from Memorize" چنیے۔ لمبا دباتے ہی وہ فوراً ہٹ جاتا ہے۔
-| Google سے سائن ان کریں گے تو فہرست اور گنتی آن لائن بھی محفوظ رہے گی۔
+| فہرست اور گنتی آپ کے اکاؤنٹ میں آن لائن بھی محفوظ رہتی ہے۔
 related = memorize_add, recite_check, hifz_revision
 
 @topic recite_check
@@ -2260,48 +2260,65 @@ related = profile, settings_where
 
 @topic sign_in
 section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
-title.en = Sign in with Google and keep your data safe
-title.hi = Google से साइन इन और अपना डेटा महफ़ूज़ रखना
-title.rhi = Google se sign in aur apna data safe rakhna
-title.ur = Google سے سائن ان اور اپنا ڈیٹا محفوظ رکھنا
+title.en = Signing in: with Google or your email, and your data kept safe
+title.hi = साइन इन: Google से या ईमेल से, और आपका डेटा महफ़ूज़
+title.rhi = Sign in: Google se ya email se, aur aapka data safe
+title.ur = سائن ان: Google سے یا ای میل سے، اور آپ کا ڈیٹا محفوظ
 q = how do I sign in
 q = login with google
+q = sign in with email
+q = I don't have a google account
+q = what is the password
+q = the email link does not work
+q = I did not get the email
 q = backup my bookmarks
 q = moving to a new phone
 q = will I lose my data
 q = sign in kaise kare
+q = email se sign in
+q = password kya hai
+q = email nahi aaya
 q = naye phone mein data kaise laye
 q = bookmarks ka backup
 q = data delete to nahi hoga
 q = साइन इन कैसे करें
+q = ईमेल से साइन इन
 q = नए फ़ोन में डेटा कैसे लाएं
 q = سائن ان کیسے کریں
+q = ای میل سے سائن ان
 q = نئے فون میں ڈیٹا کیسے لائیں
-open = you
-a.en = Open "You" → "Profile" and press "Sign in with Google", then pick your account.
-| Once signed in, your profile, bookmarks, Memorize list (with practice counts) and last reading and listening place are saved online. On a new phone, install the app and sign in with the same account, and they come back. Changes are saved a few seconds later, and wait if you're offline.
+a.en = Hifz Vision is used signed in. When you open the app signed out, the sign-in screen comes first, with two ways:
+| • "Sign in with Google", then pick your account.
+| • Or type your email address and press "Email me a sign-in link". Open that email on the same phone and tap the link: the app opens and you are signed in. There is no password. If the email does not come, look in your spam folder, or press "Send the link again". Only the newest link works.
+| Anything already on your phone, such as bookmarks and your Memorize list, is kept and moves into your account. Your profile, bookmarks, Memorize list (with practice counts) and last reading and listening place are then saved online. On a new phone, sign in with the same Google account or email, and they come back. Changes are saved a few seconds later, and wait if you're offline. You need internet to sign in; after that the app works offline as before.
 | Settings, downloads, translations and prayer settings stay on each phone.
-| "Sign out" keeps everything on this phone.
-a.hi = "You" → "Profile" खोलिए और "Sign in with Google" दबाइए, फिर अपना अकाउंट चुनिए।
-| साइन इन के बाद आपकी प्रोफ़ाइल, बुकमार्क, Memorize लिस्ट (अभ्यास की गिनती के साथ) और पढ़ने-सुनने की आख़िरी जगह ऑनलाइन महफ़ूज़ होती है। नए फ़ोन में ऐप डालकर उसी अकाउंट से साइन इन कीजिए, सब वापस आ जाएगा। बदलाव कुछ सेकंड बाद सेव होते हैं, और इंटरनेट न हो तो इंतज़ार करते हैं।
+| If signing in does not work, press "Problems signing in? Email us" on the sign-in screen.
+a.hi = Hifz Vision साइन इन करके इस्तेमाल होता है। साइन इन किए बिना ऐप खोलेंगे तो पहले साइन इन का पेज आएगा, जिसमें दो तरीक़े हैं:
+| • "Sign in with Google" दबाइए, फिर अपना अकाउंट चुनिए।
+| • या अपना ईमेल पता लिखिए और "Email me a sign-in link" दबाइए। वह ईमेल इसी फ़ोन पर खोलिए और लिंक दबाइए: ऐप खुलेगा और आप साइन इन हो जाएंगे। कोई पासवर्ड नहीं है। ईमेल न आए तो स्पैम फ़ोल्डर देखिए, या "Send the link again" दबाइए। सिर्फ़ सबसे नया लिंक काम करता है।
+| फ़ोन पर जो पहले से है, जैसे बुकमार्क और Memorize लिस्ट, वह रहता है और आपके अकाउंट में चला जाता है। फिर आपकी प्रोफ़ाइल, बुकमार्क, Memorize लिस्ट (अभ्यास की गिनती के साथ) और पढ़ने-सुनने की आख़िरी जगह ऑनलाइन महफ़ूज़ होती है। नए फ़ोन में उसी Google अकाउंट या ईमेल से साइन इन कीजिए, सब वापस आ जाएगा। साइन इन के लिए इंटरनेट चाहिए; उसके बाद ऐप पहले की तरह बिना इंटरनेट चलता है।
 | सेटिंग, डाउनलोड, तर्जुमे और नमाज़ की सेटिंग हर फ़ोन पर अलग रहती हैं।
-| "Sign out" करने पर भी सब कुछ इसी फ़ोन पर रहता है।
-a.rhi = "You" → "Profile" kholiye aur "Sign in with Google" dabaiye, phir apna account chuniye.
-| Sign in ke baad aapki profile, bookmarks, Memorize list (practice ki ginti ke saath) aur padhne-sunne ki aakhri jagah online safe hoti hai. Naye phone mein app daalkar usi account se sign in kijiye, sab wapas aa jayega. Badlav kuch second baad save hote hain, aur internet na ho to intezaar karte hain.
+| साइन इन न हो तो साइन इन के पेज पर "Problems signing in? Email us" दबाइए।
+a.rhi = Hifz Vision sign in karke istemal hota hai. Bina sign in ke app kholenge to pehle sign in ka page aayega, jismein do tareeqe hain:
+| • "Sign in with Google" dabaiye, phir apna account chuniye.
+| • Ya apna email address likhiye aur "Email me a sign-in link" dabaiye. Woh email isi phone par kholiye aur link dabaiye: app khulega aur aap sign in ho jayenge. Koi password nahi hai. Email na aaye to spam folder dekhiye, ya "Send the link again" dabaiye. Sirf sabse naya link kaam karta hai.
+| Phone par jo pehle se hai, jaise bookmarks aur Memorize list, woh rehta hai aur aapke account mein chala jata hai. Phir aapki profile, bookmarks, Memorize list (practice ki ginti ke saath) aur padhne-sunne ki aakhri jagah online safe hoti hai. Naye phone mein usi Google account ya email se sign in kijiye, sab wapas aa jayega. Sign in ke liye internet chahiye; uske baad app pehle ki tarah bina internet chalta hai.
 | Settings, downloads, tarjume aur namaz ki settings har phone par alag rehti hain.
-| "Sign out" karne par bhi sab kuch isi phone par rehta hai.
-a.ur = "You" → "Profile" کھولیے اور "Sign in with Google" دبائیے، پھر اپنا اکاؤنٹ چنیے۔
-| سائن ان کے بعد آپ کی پروفائل، بک مارک، Memorize فہرست (مشق کی گنتی کے ساتھ) اور پڑھنے سننے کی آخری جگہ آن لائن محفوظ ہوتی ہے۔ نئے فون میں ایپ ڈال کر اسی اکاؤنٹ سے سائن ان کیجیے، سب واپس آ جائے گا۔ تبدیلیاں کچھ سیکنڈ بعد محفوظ ہوتی ہیں، اور انٹرنیٹ نہ ہو تو انتظار کرتی ہیں۔
+| Sign in na ho to sign in ke page par "Problems signing in? Email us" dabaiye.
+a.ur = Hifz Vision سائن ان کر کے استعمال ہوتا ہے۔ سائن ان کیے بغیر ایپ کھولیں گے تو پہلے سائن ان کا صفحہ آئے گا، جس میں دو طریقے ہیں:
+| • "Sign in with Google" دبائیے، پھر اپنا اکاؤنٹ چنیے۔
+| • یا اپنا ای میل پتہ لکھیے اور "Email me a sign-in link" دبائیے۔ وہ ای میل اسی فون پر کھولیے اور لنک دبائیے: ایپ کھلے گی اور آپ سائن ان ہو جائیں گے۔ کوئی پاس ورڈ نہیں ہے۔ ای میل نہ آئے تو اسپام فولڈر دیکھیے، یا "Send the link again" دبائیے۔ صرف سب سے نیا لنک کام کرتا ہے۔
+| فون پر جو پہلے سے ہے، جیسے بک مارک اور Memorize فہرست، وہ رہتا ہے اور آپ کے اکاؤنٹ میں چلا جاتا ہے۔ پھر آپ کی پروفائل، بک مارک، Memorize فہرست (مشق کی گنتی کے ساتھ) اور پڑھنے سننے کی آخری جگہ آن لائن محفوظ ہوتی ہے۔ نئے فون میں اسی Google اکاؤنٹ یا ای میل سے سائن ان کیجیے، سب واپس آ جائے گا۔ سائن ان کے لیے انٹرنیٹ چاہیے؛ اس کے بعد ایپ پہلے کی طرح بغیر انٹرنیٹ چلتی ہے۔
 | سیٹنگز، ڈاؤن لوڈ، ترجمے اور نماز کی سیٹنگز ہر فون پر الگ رہتی ہیں۔
-| "Sign out" کرنے پر بھی سب کچھ اسی فون پر رہتا ہے۔
+| سائن ان نہ ہو تو سائن ان کے صفحے پر "Problems signing in? Email us" دبائیے۔
 related = delete_account, profile
 
 @topic delete_account
 section = Account and settings | अकाउंट और सेटिंग | Account aur settings | اکاؤنٹ اور سیٹنگز
-title.en = Delete your account and online data
-title.hi = अपना अकाउंट और ऑनलाइन डेटा मिटाना
-title.rhi = Apna account aur online data mitana
-title.ur = اپنا اکاؤنٹ اور آن لائن ڈیٹا مٹانا
+title.en = Sign out, or delete your account and online data
+title.hi = साइन आउट, या अपना अकाउंट और ऑनलाइन डेटा मिटाना
+title.rhi = Sign out, ya apna account aur online data mitana
+title.ur = سائن آؤٹ، یا اپنا اکاؤنٹ اور آن لائن ڈیٹا مٹانا
 q = delete my account
 q = remove my online data
 q = how do I sign out
@@ -2312,17 +2329,17 @@ q = अकाउंट कैसे डिलीट करें
 q = اکاؤنٹ کیسے ڈیلیٹ کریں
 open = you
 a.en = In "You" → "Profile":
-| • "Sign out" only signs you out; everything stays on this phone.
-| • "Delete my account and online data" deletes your profile, bookmarks and last place from the online database and removes your account. Google asks you to choose your account once more to confirm. Everything on this phone stays as it is.
+| • "Sign out" signs you out and brings back the sign-in screen. Everything stays on this phone.
+| • "Delete my account and online data" deletes your profile, bookmarks and last place from the online database and removes your account. With a Google account, Google asks you to choose it once more to confirm. With an email account, it must be done within four minutes of signing in: if it has been longer, sign out, sign in again with a new link, then delete. Everything on this phone stays as it is, and you need to sign in again to use the app.
 a.hi = "You" → "Profile" में:
-| • "Sign out" सिर्फ़ साइन आउट करता है; सब कुछ इसी फ़ोन पर रहता है।
-| • "Delete my account and online data" आपकी प्रोफ़ाइल, बुकमार्क और आख़िरी जगह ऑनलाइन डेटाबेस से मिटाता है और आपका अकाउंट हटा देता है। पक्का करने के लिए Google एक बार फिर अकाउंट चुनने को कहेगा। फ़ोन पर सब कुछ वैसा ही रहता है।
+| • "Sign out" साइन आउट करता है और साइन इन का पेज वापस आता है। सब कुछ इसी फ़ोन पर रहता है।
+| • "Delete my account and online data" आपकी प्रोफ़ाइल, बुकमार्क और आख़िरी जगह ऑनलाइन डेटाबेस से मिटाता है और आपका अकाउंट हटा देता है। Google अकाउंट हो तो पक्का करने के लिए Google एक बार फिर अकाउंट चुनने को कहेगा। ईमेल अकाउंट हो तो यह साइन इन के चार मिनट के अंदर करना होगा: ज़्यादा देर हो गई हो तो साइन आउट कीजिए, नए लिंक से फिर साइन इन कीजिए, फिर मिटाइए। फ़ोन पर सब कुछ वैसा ही रहता है, और ऐप इस्तेमाल करने के लिए फिर साइन इन करना होगा।
 a.rhi = "You" → "Profile" mein:
-| • "Sign out" sirf sign out karta hai; sab kuch isi phone par rehta hai.
-| • "Delete my account and online data" aapki profile, bookmarks aur aakhri jagah online database se mitata hai aur aapka account hata deta hai. Pakka karne ke liye Google ek baar phir account chunne ko kahega. Phone par sab kuch waisa hi rehta hai.
+| • "Sign out" sign out karta hai aur sign in ka page wapas aata hai. Sab kuch isi phone par rehta hai.
+| • "Delete my account and online data" aapki profile, bookmarks aur aakhri jagah online database se mitata hai aur aapka account hata deta hai. Google account ho to pakka karne ke liye Google ek baar phir account chunne ko kahega. Email account ho to yeh sign in ke chaar minute ke andar karna hoga: zyada der ho gayi ho to sign out kijiye, naye link se phir sign in kijiye, phir mitaiye. Phone par sab kuch waisa hi rehta hai, aur app istemal karne ke liye phir sign in karna hoga.
 a.ur = "You" → "Profile" میں:
-| • "Sign out" صرف سائن آؤٹ کرتا ہے؛ سب کچھ اسی فون پر رہتا ہے۔
-| • "Delete my account and online data" آپ کی پروفائل، بک مارک اور آخری جگہ آن لائن ڈیٹابیس سے مٹاتا ہے اور آپ کا اکاؤنٹ ہٹا دیتا ہے۔ پکا کرنے کے لیے Google ایک بار پھر اکاؤنٹ چننے کو کہے گا۔ فون پر سب کچھ ویسا ہی رہتا ہے۔
+| • "Sign out" سائن آؤٹ کرتا ہے اور سائن ان کا صفحہ واپس آتا ہے۔ سب کچھ اسی فون پر رہتا ہے۔
+| • "Delete my account and online data" آپ کی پروفائل، بک مارک اور آخری جگہ آن لائن ڈیٹابیس سے مٹاتا ہے اور آپ کا اکاؤنٹ ہٹا دیتا ہے۔ Google اکاؤنٹ ہو تو پکا کرنے کے لیے Google ایک بار پھر اکاؤنٹ چننے کو کہے گا۔ ای میل اکاؤنٹ ہو تو یہ سائن ان کے چار منٹ کے اندر کرنا ہوگا: زیادہ دیر ہو گئی ہو تو سائن آؤٹ کیجیے، نئے لنک سے پھر سائن ان کیجیے، پھر مٹائیے۔ فون پر سب کچھ ویسا ہی رہتا ہے، اور ایپ استعمال کرنے کے لیے پھر سائن ان کرنا ہوگا۔
 related = sign_in
 
 @topic profile
