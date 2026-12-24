@@ -1680,33 +1680,33 @@ open = memorize
 a.en = 1. Open the "Memorize" tab and press "Recite and check (test)".
 | 2. Press "Surah: …" and choose the surah you want to recite.
 | 3. Press "Start". The first time, it asks to download the recitation model (about 88 MB, once) and to use the microphone.
-| 4. Wait for the short vibration ("Listening. Recite now."), then recite from memory.
+| 4. Wait for the short sound and vibration ("Listening. Recite now."), then recite from memory. To have only one of them, go to the "You" tab, "Settings", "Signal when recording starts and ends".
 | 5. When it thinks you made a mistake, the phone vibrates once; just carry on. It tells you which ayah you're on.
-| 6. It stops by itself at the end of the surah, or press "Stop".
+| 6. It stops by itself at the end of the surah, or press "Stop". A falling sound and a longer vibration mean it is no longer listening.
 | Then it lists the mistakes ("Ayah 3, word 2: … was expected, heard …") and words to check, and what it heard.
 | Earphones help. This is a test version, so it can be wrong sometimes; treat it as a helper, not a teacher.
 a.hi = 1. "Memorize" टैब खोलिए और "Recite and check (test)" दबाइए।
 | 2. "Surah: …" दबाकर वह सूरह चुनिए जो सुनानी है।
 | 3. "Start" दबाइए। पहली बार यह recitation मॉडल डाउनलोड करने (लगभग 88 MB, एक बार) और माइक की इजाज़त मांगेगा।
-| 4. छोटी सी वाइब्रेशन ("Listening. Recite now.") का इंतज़ार कीजिए, फिर ज़बानी पढ़िए।
+| 4. छोटी सी आवाज़ और वाइब्रेशन ("Listening. Recite now.") का इंतज़ार कीजिए, फिर ज़बानी पढ़िए। सिर्फ़ एक चाहिए तो "You" टैब, "Settings", "Signal when recording starts and ends" में बदलिए।
 | 5. जब उसे लगे कि ग़लती हुई, फ़ोन एक बार वाइब्रेट करेगा; बस पढ़ते रहिए। वह बताता है कि आप किस आयत पर हैं।
-| 6. सूरह ख़त्म होने पर ख़ुद रुक जाता है, या "Stop" दबाइए।
+| 6. सूरह ख़त्म होने पर ख़ुद रुक जाता है, या "Stop" दबाइए। नीचे उतरती आवाज़ और लंबी वाइब्रेशन का मतलब है कि अब वह नहीं सुन रहा।
 | फिर वह ग़लतियों की लिस्ट देता है ("Ayah 3, word 2: … was expected, heard …"), जांचने वाले लफ़्ज़, और उसने क्या सुना।
 | ईयरफ़ोन से मदद मिलती है। यह टेस्ट वर्जन है, कभी-कभी ग़लत भी हो सकता है; इसे मददगार समझिए, उस्ताद नहीं।
 a.rhi = 1. "Memorize" tab kholiye aur "Recite and check (test)" dabaiye.
 | 2. "Surah: …" dabakar wo surah chuniye jo sunani hai.
 | 3. "Start" dabaiye. Pehli baar ye recitation model download karne (lagbhag 88 MB, ek baar) aur mic ki ijazat maangega.
-| 4. Chhoti si vibration ("Listening. Recite now.") ka intezaar kijiye, phir zabani padhiye.
+| 4. Chhoti si awaz aur vibration ("Listening. Recite now.") ka intezaar kijiye, phir zabani padhiye. Sirf ek chahiye to "You" tab, "Settings", "Signal when recording starts and ends" mein badliye.
 | 5. Jab use lage ki galti hui, phone ek baar vibrate karega; bas padhte rahiye. Wo batata hai ki aap kis ayat par hain.
-| 6. Surah khatam hone par khud ruk jata hai, ya "Stop" dabaiye.
+| 6. Surah khatam hone par khud ruk jata hai, ya "Stop" dabaiye. Neeche utarti awaz aur lambi vibration ka matlab hai ki ab wo nahi sun raha.
 | Phir wo galtiyon ki list deta hai ("Ayah 3, word 2: … was expected, heard …"), check karne wale lafz, aur usne kya suna.
 | Earphone se madad milti hai. Ye test version hai, kabhi kabhi galat bhi ho sakta hai; ise madadgar samjhiye, ustad nahi.
 a.ur = 1. "Memorize" ٹیب کھولیے اور "Recite and check (test)" دبائیے۔
 | 2. "Surah: …" دبا کر وہ سورہ چنیے جو سنانی ہے۔
 | 3. "Start" دبائیے۔ پہلی بار یہ recitation ماڈل ڈاؤن لوڈ کرنے (تقریباً 88 MB، ایک بار) اور مائیک کی اجازت مانگے گا۔
-| 4. چھوٹی سی وائبریشن ("Listening. Recite now.") کا انتظار کیجیے، پھر زبانی پڑھیے۔
+| 4. چھوٹی سی آواز اور وائبریشن ("Listening. Recite now.") کا انتظار کیجیے، پھر زبانی پڑھیے۔ صرف ایک چاہیے تو "You" ٹیب، "Settings"، "Signal when recording starts and ends" میں بدلیے۔
 | 5. جب اسے لگے کہ غلطی ہوئی، فون ایک بار وائبریٹ کرے گا؛ بس پڑھتے رہیے۔ وہ بتاتا ہے کہ آپ کس آیت پر ہیں۔
-| 6. سورہ ختم ہونے پر خود رک جاتا ہے، یا "Stop" دبائیے۔
+| 6. سورہ ختم ہونے پر خود رک جاتا ہے، یا "Stop" دبائیے۔ نیچے اترتی آواز اور لمبی وائبریشن کا مطلب ہے کہ اب وہ نہیں سن رہا۔
 | پھر وہ غلطیوں کی فہرست دیتا ہے ("Ayah 3, word 2: … was expected, heard …")، جانچنے والے الفاظ، اور اس نے کیا سنا۔
 | ایئرفون سے مدد ملتی ہے۔ یہ ٹیسٹ ورژن ہے، کبھی کبھی غلط بھی ہو سکتا ہے؛ اسے مددگار سمجھیے، استاد نہیں۔
 related = recite_results, recite_problem, memorize_add
@@ -1731,28 +1731,28 @@ a.en = After "Recite and check", under "Mistakes and words to check":
 | • "… was expected, heard …": a different word was heard in that place.
 | • "jumped ahead, leaving out … words": you skipped part of the ayah.
 | • "to check": it isn't sure. Your word was unclear, so listen to that ayah and check it yourself. These don't vibrate.
-| • "The microphone opened while you were already reciting": start after the vibration next time.
+| • "The microphone opened while you were already reciting": start after the sound or vibration next time.
 | Long press any mistake to add that ayah to your Memorize list. Under "What the app heard" you can see the Arabic it recognised.
 a.hi = "Recite and check" के बाद, "Mistakes and words to check" के नीचे:
 | • "skipped …": आपने वह लफ़्ज़, या कई लफ़्ज़, छोड़ दिए।
 | • "… was expected, heard …": उस जगह कोई दूसरा लफ़्ज़ सुनाई दिया।
 | • "jumped ahead, leaving out … words": आपने आयत का कुछ हिस्सा छोड़ दिया।
 | • "to check": उसे पक्का यक़ीन नहीं। आपका लफ़्ज़ साफ़ नहीं था, उस आयत को सुनकर ख़ुद जांच लीजिए। इन पर वाइब्रेशन नहीं होती।
-| • "The microphone opened while you were already reciting": अगली बार वाइब्रेशन के बाद शुरू कीजिए।
+| • "The microphone opened while you were already reciting": अगली बार आवाज़ या वाइब्रेशन के बाद शुरू कीजिए।
 | किसी ग़लती को लंबा दबाकर वह आयत Memorize लिस्ट में डाल सकते हैं। "What the app heard" में दिखता है कि उसने कौन सी अरबी पहचानी।
 a.rhi = "Recite and check" ke baad, "Mistakes and words to check" ke neeche:
 | • "skipped …": aapne wo lafz, ya kai lafz, chhod diye.
 | • "… was expected, heard …": us jagah koi doosra lafz sunai diya.
 | • "jumped ahead, leaving out … words": aapne ayat ka kuch hissa chhod diya.
 | • "to check": use pakka yakeen nahi. Aapka lafz saaf nahi tha, us ayat ko sunkar khud check kar lijiye. In par vibration nahi hoti.
-| • "The microphone opened while you were already reciting": agli baar vibration ke baad shuru kijiye.
+| • "The microphone opened while you were already reciting": agli baar awaz ya vibration ke baad shuru kijiye.
 | Kisi galti ko long press karke wo ayat Memorize list mein daal sakte hain. "What the app heard" mein dikhta hai ki usne kaunsi Arabic pehchani.
 a.ur = "Recite and check" کے بعد، "Mistakes and words to check" کے نیچے:
 | • "skipped …": آپ نے وہ لفظ، یا کئی الفاظ، چھوڑ دیے۔
 | • "… was expected, heard …": اس جگہ کوئی دوسرا لفظ سنائی دیا۔
 | • "jumped ahead, leaving out … words": آپ نے آیت کا کچھ حصہ چھوڑ دیا۔
 | • "to check": اسے پکا یقین نہیں۔ آپ کا لفظ صاف نہیں تھا، اس آیت کو سن کر خود جانچ لیجیے۔ ان پر وائبریشن نہیں ہوتی۔
-| • "The microphone opened while you were already reciting": اگلی بار وائبریشن کے بعد شروع کیجیے۔
+| • "The microphone opened while you were already reciting": اگلی بار آواز یا وائبریشن کے بعد شروع کیجیے۔
 | کسی غلطی کو لمبا دبا کر وہ آیت Memorize فہرست میں ڈال سکتے ہیں۔ "What the app heard" میں دکھتا ہے کہ اس نے کون سی عربی پہچانی۔
 related = recite_check, memorize_add
 
@@ -1775,28 +1775,28 @@ q = रिसाइट एंड चेक काम नहीं कर रह�
 q = माइक की इजाज़त
 q = مائیک کی اجازت
 a.en = • Recite in a quiet room, hold the phone close, or use earphones with a mic. If it says your voice is hard to hear over the room, move closer or recite a little louder.
-| • Start reciting only after the vibration.
+| • Start reciting only after the sound or vibration. The sound follows the media volume.
 | • If the model didn't download, check your internet. On mobile data, turn off "Download on Wi-Fi only" in Settings, then press "Start" again.
 | • If you refused the microphone, allow it in the phone's Settings, under Apps → Hifz Vision → Permissions.
 | • "Check the model" tests it with a built-in recitation, without the mic.
 | • Still wrong? Press "Copy test report" and send it to us with "Send feedback or a suggestion". It's a test version and your reports help improve it.
 | Your recitation is checked on the phone only; nothing is sent online. The last recording stays on your phone, only so you can share it yourself with "Share last recording".
 a.hi = • शांत कमरे में पढ़िए, फ़ोन पास रखिए, या माइक वाले ईयरफ़ोन इस्तेमाल कीजिए। अगर वह कहे कि आपकी आवाज़ कमरे के शोर में मुश्किल से सुनाई दे रही है, तो पास आइए या थोड़ा ऊंचा पढ़िए।
-| • वाइब्रेशन के बाद ही पढ़ना शुरू कीजिए।
+| • आवाज़ या वाइब्रेशन के बाद ही पढ़ना शुरू कीजिए। आवाज़ मीडिया वॉल्यूम के हिसाब से आती है।
 | • अगर मॉडल डाउनलोड नहीं हुआ, तो इंटरनेट देखिए। मोबाइल डेटा पर हैं तो Settings में "Download on Wi-Fi only" बंद कीजिए, फिर "Start" दबाइए।
 | • अगर माइक की इजाज़त मना कर दी थी, तो फ़ोन की Settings में Apps → Hifz Vision → Permissions में इजाज़त दीजिए।
 | • "Check the model" उसे बिना माइक, एक पहले से रखी तिलावत से जांचता है।
 | • फिर भी ग़लत? "Copy test report" दबाइए और "Send feedback or a suggestion" से हमें भेजिए। यह टेस्ट वर्जन है, आपकी रिपोर्ट इसे बेहतर बनाती है।
 | आपकी तिलावत सिर्फ़ फ़ोन पर जांची जाती है; कुछ भी ऑनलाइन नहीं भेजा जाता। आख़िरी रिकॉर्डिंग आपके फ़ोन में रहती है, सिर्फ़ इसलिए कि आप ख़ुद "Share last recording" से भेज सकें।
 a.rhi = • Shaant kamre mein padhiye, phone paas rakhiye, ya mic wale earphone use kijiye. Agar wo kahe ki aapki awaz kamre ke shor mein mushkil se sunai de rahi hai, to paas aaiye ya thoda ooncha padhiye.
-| • Vibration ke baad hi padhna shuru kijiye.
+| • Awaz ya vibration ke baad hi padhna shuru kijiye. Awaz media volume ke hisaab se aati hai.
 | • Agar model download nahi hua, to internet dekhiye. Mobile data par hain to Settings mein "Download on Wi-Fi only" band kijiye, phir "Start" dabaiye.
 | • Agar mic ki ijazat mana kar di thi, to phone ki Settings mein Apps → Hifz Vision → Permissions mein ijazat dijiye.
 | • "Check the model" use bina mic, ek pehle se rakhi tilawat se check karta hai.
 | • Phir bhi galat? "Copy test report" dabaiye aur "Send feedback or a suggestion" se humein bhejiye. Ye test version hai, aapki report ise behtar banati hai.
 | Aapki tilawat sirf phone par check hoti hai; kuch bhi online nahi bheja jata. Aakhri recording aapke phone mein rehti hai, sirf isliye ki aap khud "Share last recording" se bhej sakein.
 a.ur = • پرسکون کمرے میں پڑھیے، فون پاس رکھیے، یا مائیک والے ایئرفون استعمال کیجیے۔ اگر وہ کہے کہ آپ کی آواز کمرے کے شور میں مشکل سے سنائی دے رہی ہے تو پاس آئیے یا تھوڑا اونچا پڑھیے۔
-| • وائبریشن کے بعد ہی پڑھنا شروع کیجیے۔
+| • آواز یا وائبریشن کے بعد ہی پڑھنا شروع کیجیے۔ آواز میڈیا والیوم کے حساب سے آتی ہے۔
 | • اگر ماڈل ڈاؤن لوڈ نہیں ہوا تو انٹرنیٹ دیکھیے۔ موبائل ڈیٹا پر ہیں تو Settings میں "Download on Wi-Fi only" بند کیجیے، پھر "Start" دبائیے۔
 | • اگر مائیک کی اجازت منع کر دی تھی تو فون کی Settings میں Apps → Hifz Vision → Permissions میں اجازت دیجیے۔
 | • "Check the model" اسے بغیر مائیک، ایک پہلے سے رکھی تلاوت سے جانچتا ہے۔

@@ -1,8 +1,8 @@
 {
-    "versionCode":  29,
-    "versionName":  "0.0.28",
-    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.28-29.apk",
+    "versionCode":  30,
+    "versionName":  "0.0.29",
+    "apkUrl":  "https://raw.githubusercontent.com/mohammedtahadev/hifz_vision-releases/main/apk/hifz_vision-0.0.29-30.apk",
     "notes":  "A new update is available.",
     "mandatory":  false,
-    "releasedAt":  "2026-12-22"
+    "releasedAt":  "2026-12-24"
 }
